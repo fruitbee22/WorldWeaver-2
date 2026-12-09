@@ -87,3 +87,6 @@ Mobile tool hotbar and backpack grid; 12 visual slots minimum, unlimited invento
 
 ## 0.2.3
 Saturday market prototype, day 1 Monday, 08:00–17:00, temporary stall at 16,11, test prices seeds 4g / turnips 15g. Fennick patrol unchanged; stall art and stock temporary, no canonical market dialogue. Runtime test pending.
+
+## 0.2.4
+Market stall canopy hitbox and explicit trading modal. Browser verification pending.

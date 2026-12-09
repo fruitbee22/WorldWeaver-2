@@ -103,3 +103,6 @@ Replace farming dropdown with tool hotbar and inventory text with backpack grid.
 
 ## 0.2.3
 Weekly market prototype and weekday display.
+
+## 0.2.4
+Make market stall easier to tap and open trading in a popup.

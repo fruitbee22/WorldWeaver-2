@@ -88,3 +88,6 @@ Refresh portrait loading and improve dialogue button contrast.
 
 ## 0.1.8
 Fix portrait visibility regression.
+
+## 0.1.9
+Fennick custom animated sprite replaces placeholder.

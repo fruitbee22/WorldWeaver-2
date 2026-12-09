@@ -72,3 +72,6 @@ Versioned portrait URLs, hide previous portrait during loading, black text on li
 
 ## 0.1.8
 Replace portrait element on each expression; remove asynchronous visibility handlers that could leave images hidden. Live retest pending.
+
+## 0.1.9
+Fennick uses uploaded 144×216 merged sprite atlas, existing 24×36 frame renderer, left-facing side source assumed from reference. Removed placeholder rectangles. NPC remains stationary; direction and walking pose supported for future movement. Browser test pending.

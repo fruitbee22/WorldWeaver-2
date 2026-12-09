@@ -85,3 +85,6 @@ Fennick portrait expression preview.
 
 ## 0.1.7
 Refresh portrait loading and improve dialogue button contrast.
+
+## 0.1.8
+Fix portrait visibility regression.

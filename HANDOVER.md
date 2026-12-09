@@ -69,3 +69,6 @@ Fennick replaces Rowan in market test. Ten verified portrait paths, expression p
 
 ## 0.1.7
 Versioned portrait URLs, hide previous portrait during loading, black text on light dialogue buttons. Angry/sad/laughing/worried Git blob hashes match correctly labelled original ZIP. Root cause of reported display issue unconfirmed; live retest pending.
+
+## 0.1.8
+Replace portrait element on each expression; remove asynchronous visibility handlers that could leave images hidden. Live retest pending.

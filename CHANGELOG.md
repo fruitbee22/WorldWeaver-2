@@ -16,3 +16,6 @@
 ## 0.0.1 (development)
 - Mobile foundation preview, versioned state, local save and JSON import/export.
 - Automated save tests added; execution pending.
+
+## 0.0.5
+Pixel farm, movement and collision. Hide energy display; time-only design. Legacy save compatibility retained.

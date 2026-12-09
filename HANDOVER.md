@@ -3,3 +3,6 @@
 engine-dev v0.0.4 development. Pages enabled; latest deployment and automated tests unverified. Original repository untouched. Developer spoilers allowed. Fetch only relevant files.
 Static ES modules; npm test (Node 18+). index.html, ui/app.js, styles/game.css; engine/state.js/save.js schema 1, clock.js/travel.js/player.js/inventory.js. Dialogue: engine/dialogue.js, ui/dialogue.js, content/dialogue-demo.js (non-canon), content/portraits.js (empty registry). Active dialogue saved in state.dialogue. Portrait paths relative to page; never embed image data. Conditions use flags; choice next null ends, missing target rejected. No original narrative or artwork imported yet.
 Next: execute tests, browser smoke test, validate imported dialogue schema and add real portrait assets. Update handover each milestone.
+
+## v0.0.5
+Farm canvas and movement, saved position, energy hidden. Permanent design: no stamina restrictions; actions cost fixed game minutes, local walking free. Legacy energy fields retained for save compatibility; do not use for new actions. Other maps and real art pending. Browser and tests unverified.

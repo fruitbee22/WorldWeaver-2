@@ -55,3 +55,6 @@ Expanded farm and scenery scale; restored original character size.
 
 ## 0.0.9d
 Wider camera zoom and cottage garden decorations.
+
+## 0.0.9e
+Wider textured farm paths and courtyard.

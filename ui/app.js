@@ -1,5 +1,5 @@
-import {graphical} from "../content/maps.js?v=009c";import {objects} from "../content/objects.js?v=009c";
-import {move,findPath,position,walkable} from "../engine/movement.js?v=009c";import {drawWorld} from "./world.js?v=009d";
+import {graphical} from "../content/maps.js?v=009e";import {objects} from "../content/objects.js?v=009c";
+import {move,findPath,position,walkable} from "../engine/movement.js?v=009e";import {drawWorld} from "./world.js?v=009e";
 import {demo} from "../content/dialogue-demo.js";import {start,choose} from "../engine/dialogue.js";import {renderDialogue} from "./dialogue.js";
 import {sleep} from "../engine/player.js";
 import {formatClock,advance} from "../engine/clock.js";import {travel} from "../engine/travel.js";import {locations} from "../content/locations.js";

@@ -9,3 +9,6 @@ Farm canvas and movement, saved position, energy hidden. Permanent design: no st
 
 ## v0.0.6
 Joystick, BFS tap-to-walk, clamped following camera and zoom 1–3×; directional buttons retained. Walking free. DESIGN.md records user preferences. Browser and tests pending. Next: asset registry and object interactions.
+
+## v0.0.7
+Joystick removed per user. Arrows, tap walking, zoom retained. Farmhouse interior and adjacent/tap object interaction, bed sleep and placeholder chest. content/assets.js optional PNG registry (16px tiles, Venus 16x32). No actual art or chest storage yet. Browser/tests pending.

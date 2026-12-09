@@ -22,3 +22,6 @@ Pixel farm, movement and collision. Hide energy display; time-only design. Legac
 
 ## 0.0.6
 Joystick, tap-to-walk with collision-aware routing, following camera, adjustable zoom. Tests pending.
+
+## 0.0.7
+Remove joystick; add farmhouse interior, object interactions, optional PNG asset registry.

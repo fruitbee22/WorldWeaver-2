@@ -1,0 +1,2 @@
+// Optional PNG paths relative to the game page. Empty entries use procedural placeholders.
+export const assets={grass:null,path:null,tree:null,house:null,floor:null,wall:null,bed:null,chest:null,door:null,venus:null};

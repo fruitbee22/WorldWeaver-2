@@ -27,3 +27,6 @@ Pixel Crawler Body_A atlas (Anokolisa), cropped 24x36 cells, 6 columns, rows idl
 
 ## 0.0.9
 Cropped Pixel Crawler atlas for tree, roof, wall, path and furniture. Procedural matching grass and indoor floor. Existing map and collision retained. Rendering and depth sorting require further testing. Art by Anokolisa.
+
+## 0.0.9a
+World Build Casa1 example cropped and downscaled to 64x72 for cottage preview. Existing collision and terrain unchanged; entrance alignment and live rendering need testing.

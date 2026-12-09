@@ -43,3 +43,6 @@ Original Pixel Crawler animated body integrated. Artwork by Anokolisa.
 
 ## 0.0.9
 First woodland art pass with Pixel Crawler crops and matching terrain colors.
+
+## 0.0.9a
+Wooden cottage preview from Anokolisa World Build.

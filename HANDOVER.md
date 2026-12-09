@@ -105,3 +105,6 @@ Fishing resolves immediately, closes modal and displays result toast for 2.4 sec
 
 ## 0.2.9
 Fish journal tracks catches in save state; existing fish in inventory reveal entries but historical sold catches cannot be recovered. Runtime and save roundtrip verification pending.
+
+## 0.3.0
+Four daily renewable surface rocks in park, free test pickaxe, stone/copper/iron drops, 10 minutes and 10 XP each. Temporary art, prices and probabilities. No mine interior yet. Runtime/save testing pending.

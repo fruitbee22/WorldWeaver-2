@@ -121,3 +121,6 @@ Automatically close fishing popup after catch or miss.
 
 ## 0.2.9
 Add fish collection journal and catch counters.
+
+## 0.3.0
+Add surface mining and ore sales.

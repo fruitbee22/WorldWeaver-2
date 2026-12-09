@@ -91,3 +91,6 @@ Fix portrait visibility regression.
 
 ## 0.1.9
 Fennick custom animated sprite replaces placeholder.
+
+## 0.2.0
+Venus custom animated sprite.

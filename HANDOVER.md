@@ -75,3 +75,6 @@ Replace portrait element on each expression; remove asynchronous visibility hand
 
 ## 0.1.9
 Fennick uses uploaded 144×216 merged sprite atlas, existing 24×36 frame renderer, left-facing side source assumed from reference. Removed placeholder rectangles. NPC remains stationary; direction and walking pose supported for future movement. Browser test pending.
+
+## 0.2.0
+Venus uses uploaded 144×216 sprite atlas with left-facing side frames; existing movement pose drives animation. Browser test pending.

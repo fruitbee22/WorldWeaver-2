@@ -94,3 +94,6 @@ Fennick custom animated sprite replaces placeholder.
 
 ## 0.2.0
 Venus custom animated sprite.
+
+## 0.2.1
+Fennick test patrol and facing player.

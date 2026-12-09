@@ -84,3 +84,6 @@ Temporary plaza patrol, shared NPC module URL across renderer/collision/objects,
 
 ## 0.2.2
 Mobile tool hotbar and backpack grid; 12 visual slots minimum, unlimited inventory unchanged. Emoji placeholders, no equipment durability or capacity rules. Runtime test pending.
+
+## 0.2.3
+Saturday market prototype, day 1 Monday, 08:00–17:00, temporary stall at 16,11, test prices seeds 4g / turnips 15g. Fennick patrol unchanged; stall art and stock temporary, no canonical market dialogue. Runtime test pending.

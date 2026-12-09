@@ -100,3 +100,6 @@ Fennick test patrol and facing player.
 
 ## 0.2.2
 Replace farming dropdown with tool hotbar and inventory text with backpack grid.
+
+## 0.2.3
+Weekly market prototype and weekday display.

@@ -112,3 +112,6 @@ Add developer testing shortcuts.
 
 ## 0.2.6
 Add pond fishing minigame and fish sales.
+
+## 0.2.7
+Redesign fishing popup to match visual timing demo.

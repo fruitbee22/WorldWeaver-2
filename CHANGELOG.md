@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.3 (development)
+- Player XP, energy, inventory APIs and farm sleep action. Legacy saves default to zero XP. Tests added, not executed.
+
+
 ## 0.0.2 (development)
 - Calendar, action-based clock, provisional travel routes and wait action.
 - Restored README on development branch. Tests pending.

@@ -1,1 +1,3 @@
-export const objects={farm:[{id:"enter",name:"Farmhouse door",x:6,y:7}],village:[{id:"shop",name:"General store",x:7,y:7},{id:"futureHome",name:"Village house",x:22,y:7}],house:[{id:"exit",name:"Exit farmhouse",x:5,y:9},{id:"bed",name:"Bed",x:2,y:2},{id:"chest",name:"Chest",x:7,y:1}]};
+import {buildings} from "./town.js?v=013";
+export const objects={farm:[{id:"enter",name:"Farmhouse door",x:6,y:7}],house:[{id:"exit",name:"Exit farmhouse",x:5,y:9},{id:"bed",name:"Bed",x:2,y:2},{id:"chest",name:"Chest",x:7,y:1}]};
+for(const [id,bs] of Object.entries(buildings))objects[id]=bs.map(([x,y,w,h,name,id])=>({id,name,x:x+Math.floor(w/2),y:y+h-1}));

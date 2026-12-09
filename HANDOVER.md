@@ -54,3 +54,6 @@ Wallet defaults to 50g for old/new saves; village-only shop, seed 5g, turnip sal
 
 ## 0.1.2
 Walkable 30x22 village, two reused cottage sprites, shop accessible adjacent to entrance, second house placeholder. Travel resets arrival position. NPCs and unique buildings pending. Runtime tests not run.
+
+## 0.1.3
+Three 40x32 district maps with walking portals, four shop facades, six residential facades, park pond and benches. Reused cottage art; non-general-store interiors and NPCs pending. Live testing pending.

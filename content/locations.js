@@ -1,1 +1,1 @@
-export const locations={farm:{name:"Farm",routes:{road:10}},road:{name:"Hollowbrook road",routes:{farm:10,village:15}},village:{name:"Hollowbrook",routes:{road:15}}};
+export const locations={farm:{name:"Farm",routes:{road:10}},road:{name:"Hollowbrook road",routes:{farm:10,village:15}},village:{name:"Market plaza",routes:{road:15}},residential:{name:"Residential quarter",routes:{}},park:{name:"Community park",routes:{}}};

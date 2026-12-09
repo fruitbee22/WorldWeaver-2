@@ -18,3 +18,6 @@ User's first custom 16x16 flowered grass PNG added at assets/terrain/grass_flowe
 Base grass replaced with user's second texture; flower variant retained.
 
 Custom path PNG added; horizontal straight tiles rotate 90 degrees; corners use original tile pending dedicated art.
+
+## 0.0.8a
+Shared procedural character renderer, direction and walking frames, optional aligned cosmetic image layers. Pixel Crawler sheets inspected but not imported yet. NPC instances and actual sheet integration pending. Tests not run.

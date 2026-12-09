@@ -34,3 +34,6 @@ Custom base grass.
 
 ## 0.0.7c
 Custom path texture.
+
+## 0.0.8a
+Shared character rendering foundation and directional placeholder walking animation.

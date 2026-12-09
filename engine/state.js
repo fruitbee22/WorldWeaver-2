@@ -1,0 +1,3 @@
+export const SCHEMA=1;
+export function newGame(){return {schema:SCHEMA,player:{name:"Venus",level:1,energy:100},clock:{day:1,minute:480},location:"farm",inventory:{},relationships:{},quests:{},flags:{}}}
+export function validate(s){if(!s||s.schema!==SCHEMA||typeof s.player?.name!=="string"||!Number.isInteger(s.player.level)||s.player.level<1||!Number.isFinite(s.player.energy)||s.player.energy<0||!Number.isInteger(s.clock?.day)||s.clock.day<1||!Number.isInteger(s.clock.minute)||s.clock.minute<0||s.clock.minute>=1440||typeof s.location!=="string"||!["inventory","relationships","quests","flags"].every(k=>s[k]&&typeof s[k]==="object"&&!Array.isArray(s[k])))throw Error("Invalid or unsupported save");return s}

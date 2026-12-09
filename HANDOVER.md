@@ -1,11 +1,8 @@
-# WorldWeaver 2 — handover
+# WorldWeaver 2 handover
 
-Status: foundation planning; no playable release yet.
-Target: v0.0.1.
-Original repository fruitbee22/WorldWeaver-RPG remains untouched.
+Branch: engine-dev. Version 0.0.1 development; not deployed or runtime tested.
+Read this first; fetch only relevant files. Original WorldWeaver-RPG remains untouched. Developer spoilers allowed.
 
-Read this file first in every new development chat. Fetch only files relevant to the current task; never fetch binary portraits as text.
+Entry: index.html; UI: ui/app.js; CSS: styles/game.css; state: engine/state.js; saves: engine/save.js. Tests: npm test (Node 18+). Serve through HTTP, not file://. Native ES modules, no dependencies. Save schema 1; local storage plus JSON backup. Never embed portraits; use external image files and stable IDs. Keep narrative data separate from engine. Unknown story outcomes stay pending.
 
-Architecture: static mobile-first HTML/CSS, native JavaScript ES modules, versioned local saves with export/import, separate content JSON and image assets. No embedded base64 portraits, no client-side secrets. Dialogue uses stable node IDs, conditions and explicit effects; unknown outcomes stay pending. Developer spoilers allowed; gameplay reveals content only when unlocked.
-
-Next: create engine-dev from main, establish entry page, state and save modules, smoke tests, then enable Pages for tested releases. Keep original narrative and artwork for later migration. Update this handover after each milestone. Do not claim a release until tested.
+Next: execute tests and browser smoke test, then calendar/time/location systems. Deploy only tested releases. Update handover after each milestone.

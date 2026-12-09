@@ -60,3 +60,6 @@ Three 40x32 district maps with walking portals, four shop facades, six residenti
 
 ## 0.1.4
 Procedural distinct shop facades and home palettes, Rowan noncanon stationary test NPC at village 19,12, collision and tap/interact dialogue. No interiors, schedules, relationship changes or final sprite layers yet. Live testing pending.
+
+## 0.1.5
+Native modal NPC dialogue, expression-specific portrait lookup with neutral fallback, missing art hidden. Rowan test only; portrait registry empty pending original images. No live test.

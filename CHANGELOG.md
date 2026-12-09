@@ -76,3 +76,6 @@ Expanded Hollowbrook into three connected districts.
 
 ## 0.1.4
 Distinct building facades and first test NPC.
+
+## 0.1.5
+NPC dialogue popup with expression portrait support.

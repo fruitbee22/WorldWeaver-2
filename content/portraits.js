@@ -1,3 +1,1 @@
-// Explicit registry: add actual asset paths here when imported.
-export const portraits={};
-export function portrait(character,expression){return portraits[character]?.[expression]??portraits[character]?.neutral??null}
+export const portraits={};export function portrait(character,expression){return portraits[character]?.[expression]??portraits[character]?.neutral??null}export function showPortrait(img,character,expression){const path=portrait(character,expression);img.hidden=!path;img.onerror=()=>{img.hidden=true};if(path)img.src=path;else img.removeAttribute("src")}

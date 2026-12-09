@@ -115,3 +115,6 @@ Add pond fishing minigame and fish sales.
 
 ## 0.2.7
 Redesign fishing popup to match visual timing demo.
+
+## 0.2.8
+Automatically close fishing popup after catch or miss.

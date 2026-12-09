@@ -99,3 +99,6 @@ Pond fishing prototype, free starter rod, timing meter, three fish, 10 minutes p
 
 ## 0.2.7
 Fishing popup with water/bobber illustration, moving gold marker, fixed green target and inline catch result. Existing timing and rewards retained. Runtime test pending.
+
+## 0.2.8
+Fishing resolves immediately, closes modal and displays result toast for 2.4 seconds. Runtime test pending.

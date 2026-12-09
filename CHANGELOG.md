@@ -73,3 +73,6 @@ Explorable Hollowbrook and physical general store entrance.
 
 ## 0.1.3
 Expanded Hollowbrook into three connected districts.
+
+## 0.1.4
+Distinct building facades and first test NPC.

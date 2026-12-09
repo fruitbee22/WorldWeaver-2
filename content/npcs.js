@@ -1,0 +1,1 @@
+export const testNPC={id:"testNpc",name:"Rowan (test NPC)",location:"village",x:19,y:12};

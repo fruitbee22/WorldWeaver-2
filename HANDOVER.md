@@ -57,3 +57,6 @@ Walkable 30x22 village, two reused cottage sprites, shop accessible adjacent to 
 
 ## 0.1.3
 Three 40x32 district maps with walking portals, four shop facades, six residential facades, park pond and benches. Reused cottage art; non-general-store interiors and NPCs pending. Live testing pending.
+
+## 0.1.4
+Procedural distinct shop facades and home palettes, Rowan noncanon stationary test NPC at village 19,12, collision and tap/interact dialogue. No interiors, schedules, relationship changes or final sprite layers yet. Live testing pending.

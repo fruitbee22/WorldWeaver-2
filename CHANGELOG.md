@@ -109,3 +109,6 @@ Make market stall easier to tap and open trading in a popup.
 
 ## 0.2.5
 Add developer testing shortcuts.
+
+## 0.2.6
+Add pond fishing minigame and fish sales.

@@ -93,3 +93,6 @@ Market stall canopy hitbox and explicit trading modal. Browser verification pend
 
 ## 0.2.5
 Collapsible developer controls for market time jump, gold and seeds. Time jump deliberately bypasses crop growth. Remove controls before release. Runtime test pending.
+
+## 0.2.6
+Pond fishing prototype, free starter rod, timing meter, three fish, 10 minutes per resolved cast, 10 XP on catch. Temporary prices and catch probabilities. Runtime test pending.

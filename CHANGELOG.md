@@ -19,3 +19,6 @@
 
 ## 0.0.5
 Pixel farm, movement and collision. Hide energy display; time-only design. Legacy save compatibility retained.
+
+## 0.0.6
+Joystick, tap-to-walk with collision-aware routing, following camera, adjustable zoom. Tests pending.

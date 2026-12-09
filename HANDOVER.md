@@ -6,3 +6,6 @@ Next: execute tests, browser smoke test, validate imported dialogue schema and a
 
 ## v0.0.5
 Farm canvas and movement, saved position, energy hidden. Permanent design: no stamina restrictions; actions cost fixed game minutes, local walking free. Legacy energy fields retained for save compatibility; do not use for new actions. Other maps and real art pending. Browser and tests unverified.
+
+## v0.0.6
+Joystick, BFS tap-to-walk, clamped following camera and zoom 1–3×; directional buttons retained. Walking free. DESIGN.md records user preferences. Browser and tests pending. Next: asset registry and object interactions.

@@ -63,3 +63,6 @@ Procedural distinct shop facades and home palettes, Rowan noncanon stationary te
 
 ## 0.1.5
 Native modal NPC dialogue, expression-specific portrait lookup with neutral fallback, missing art hidden. Rowan test only; portrait registry empty pending original images. No live test.
+
+## 0.1.6
+Fennick replaces Rowan in market test. Ten verified portrait paths, expression preview only, noncanon lines. Live test pending.

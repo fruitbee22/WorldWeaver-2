@@ -79,3 +79,6 @@ Distinct building facades and first test NPC.
 
 ## 0.1.5
 NPC dialogue popup with expression portrait support.
+
+## 0.1.6
+Fennick portrait expression preview.

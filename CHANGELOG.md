@@ -64,3 +64,6 @@ Start at 0.6x zoom.
 
 ## 0.1.0
 First playable farming loop.
+
+## 0.1.1
+Village shop and gold economy.

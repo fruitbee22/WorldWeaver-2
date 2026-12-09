@@ -48,3 +48,6 @@ Default camera zoom 0.6x; live test pending.
 
 ## 0.1.0
 Starter 10 turnip seeds once per save, hoe/plant/water/harvest adjacent grass, 5 minutes per action, 3 watered nights to maturity, harvest 10 XP. Plot state saved. Procedural crop graphics; tool animations and shop pending. Growth on explicit sleep only. Tests not run.
+
+## 0.1.1
+Wallet defaults to 50g for old/new saves; village-only shop, seed 5g, turnip sale 12g, quantities 1/5. Text shop only; no village map yet. Runtime tests pending.

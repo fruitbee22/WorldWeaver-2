@@ -28,3 +28,6 @@ Remove joystick; add farmhouse interior, object interactions, optional PNG asset
 
 ## 0.0.7a
 First user-created grass texture.
+
+## 0.0.7b
+Custom base grass.

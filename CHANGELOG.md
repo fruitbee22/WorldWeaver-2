@@ -49,3 +49,6 @@ Wooden cottage preview from Anokolisa World Build.
 
 ## 0.0.9b
 Reduced character rendering scale to fit cottage.
+
+## 0.0.9c
+Expanded farm and scenery scale; restored original character size.

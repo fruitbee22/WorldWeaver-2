@@ -33,3 +33,6 @@ World Build Casa1 example cropped and downscaled to 64x72 for cottage preview. E
 
 ## 0.0.9b
 Shared character destination frame reduced from 24x36 to 16x24; foot anchor preserved. Collision unchanged. Live test pending.
+
+## 0.0.9c
+Farm expanded to 32x24, cottage doubled, trees enlarged, paths two tiles wide, original character scale restored. Dynamic camera bounds, entrance and exit adjusted. Existing valid save positions retained; invalid positions use new spawn. Live test pending.

@@ -90,3 +90,6 @@ Saturday market prototype, day 1 Monday, 08:00–17:00, temporary stall at 16,11
 
 ## 0.2.4
 Market stall canopy hitbox and explicit trading modal. Browser verification pending.
+
+## 0.2.5
+Collapsible developer controls for market time jump, gold and seeds. Time jump deliberately bypasses crop growth. Remove controls before release. Runtime test pending.

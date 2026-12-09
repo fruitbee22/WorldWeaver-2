@@ -45,3 +45,6 @@ Three-tile paths and six-tile-wide cottage courtyard; procedural dirt texture an
 
 ## 0.0.9f
 Default camera zoom 0.6x; live test pending.
+
+## 0.1.0
+Starter 10 turnip seeds once per save, hoe/plant/water/harvest adjacent grass, 5 minutes per action, 3 watered nights to maturity, harvest 10 XP. Plot state saved. Procedural crop graphics; tool animations and shop pending. Growth on explicit sleep only. Tests not run.

@@ -61,3 +61,6 @@ Wider textured farm paths and courtyard.
 
 ## 0.0.9f
 Start at 0.6x zoom.
+
+## 0.1.0
+First playable farming loop.

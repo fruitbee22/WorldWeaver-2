@@ -108,3 +108,6 @@ Fish journal tracks catches in save state; existing fish in inventory reveal ent
 
 ## 0.3.0
 Four daily renewable surface rocks in park, free test pickaxe, stone/copper/iron drops, 10 minutes and 10 XP each. Temporary art, prices and probabilities. No mine interior yet. Runtime/save testing pending.
+
+## 0.3.1
+Seven renewable park gathering nodes, free test axe, wood/berries/herbs, 5 minutes and 5 XP per action. Temporary graphics and prices; runtime/save verification pending.

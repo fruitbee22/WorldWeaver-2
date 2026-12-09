@@ -124,3 +124,6 @@ Add fish collection journal and catch counters.
 
 ## 0.3.0
 Add surface mining and ore sales.
+
+## 0.3.1
+Add woodcutting and foraging.

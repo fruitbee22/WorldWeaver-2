@@ -46,3 +46,6 @@ First woodland art pass with Pixel Crawler crops and matching terrain colors.
 
 ## 0.0.9a
 Wooden cottage preview from Anokolisa World Build.
+
+## 0.0.9b
+Reduced character rendering scale to fit cottage.

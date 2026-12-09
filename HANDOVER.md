@@ -30,3 +30,6 @@ Cropped Pixel Crawler atlas for tree, roof, wall, path and furniture. Procedural
 
 ## 0.0.9a
 World Build Casa1 example cropped and downscaled to 64x72 for cottage preview. Existing collision and terrain unchanged; entrance alignment and live rendering need testing.
+
+## 0.0.9b
+Shared character destination frame reduced from 24x36 to 16x24; foot anchor preserved. Collision unchanged. Live test pending.

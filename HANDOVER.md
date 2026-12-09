@@ -51,3 +51,6 @@ Starter 10 turnip seeds once per save, hoe/plant/water/harvest adjacent grass, 5
 
 ## 0.1.1
 Wallet defaults to 50g for old/new saves; village-only shop, seed 5g, turnip sale 12g, quantities 1/5. Text shop only; no village map yet. Runtime tests pending.
+
+## 0.1.2
+Walkable 30x22 village, two reused cottage sprites, shop accessible adjacent to entrance, second house placeholder. Travel resets arrival position. NPCs and unique buildings pending. Runtime tests not run.

@@ -67,3 +67,6 @@ First playable farming loop.
 
 ## 0.1.1
 Village shop and gold economy.
+
+## 0.1.2
+Explorable Hollowbrook and physical general store entrance.

@@ -102,3 +102,6 @@ Fishing popup with water/bobber illustration, moving gold marker, fixed green ta
 
 ## 0.2.8
 Fishing resolves immediately, closes modal and displays result toast for 2.4 seconds. Runtime test pending.
+
+## 0.2.9
+Fish journal tracks catches in save state; existing fish in inventory reveal entries but historical sold catches cannot be recovered. Runtime and save roundtrip verification pending.

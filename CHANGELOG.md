@@ -37,3 +37,6 @@ Custom path texture.
 
 ## 0.0.8a
 Shared character rendering foundation and directional placeholder walking animation.
+
+## 0.0.8b
+Original Pixel Crawler animated body integrated. Artwork by Anokolisa.

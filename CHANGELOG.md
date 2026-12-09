@@ -40,3 +40,6 @@ Shared character rendering foundation and directional placeholder walking animat
 
 ## 0.0.8b
 Original Pixel Crawler animated body integrated. Artwork by Anokolisa.
+
+## 0.0.9
+First woodland art pass with Pixel Crawler crops and matching terrain colors.

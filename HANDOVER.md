@@ -24,3 +24,6 @@ Shared procedural character renderer, direction and walking frames, optional ali
 
 ## 0.0.8b
 Pixel Crawler Body_A atlas (Anokolisa), cropped 24x36 cells, 6 columns, rows idle down/up/side then walk down/up/side. Four idle and six walk frames. Cosmetic layers use identical atlas geometry. Live testing pending.
+
+## 0.0.9
+Cropped Pixel Crawler atlas for tree, roof, wall, path and furniture. Procedural matching grass and indoor floor. Existing map and collision retained. Rendering and depth sorting require further testing. Art by Anokolisa.

@@ -31,3 +31,6 @@ First user-created grass texture.
 
 ## 0.0.7b
 Custom base grass.
+
+## 0.0.7c
+Custom path texture.

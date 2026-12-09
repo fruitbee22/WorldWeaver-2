@@ -16,3 +16,5 @@ Joystick removed per user. Arrows, tap walking, zoom retained. Farmhouse interio
 User's first custom 16x16 flowered grass PNG added at assets/terrain/grass_flowers_01.png. Deterministic decorative variant; base grass matched. Live preview unverified.
 
 Base grass replaced with user's second texture; flower variant retained.
+
+Custom path PNG added; horizontal straight tiles rotate 90 degrees; corners use original tile pending dedicated art.

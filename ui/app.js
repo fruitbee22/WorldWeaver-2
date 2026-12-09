@@ -1,4 +1,4 @@
-import {showPortrait} from "../content/portraits.js?v=016";
+import {showPortrait} from "../content/portraits.js?v=017";
 import {exits} from "../content/town.js?v=013";
 import {wallet,trade,goods} from "../engine/shop.js?v=011";
 import {starter,farmAction,grow} from "../engine/farming.js?v=010";

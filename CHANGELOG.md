@@ -82,3 +82,6 @@ NPC dialogue popup with expression portrait support.
 
 ## 0.1.6
 Fennick portrait expression preview.
+
+## 0.1.7
+Refresh portrait loading and improve dialogue button contrast.

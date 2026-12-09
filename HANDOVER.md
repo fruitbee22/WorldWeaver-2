@@ -66,3 +66,6 @@ Native modal NPC dialogue, expression-specific portrait lookup with neutral fall
 
 ## 0.1.6
 Fennick replaces Rowan in market test. Ten verified portrait paths, expression preview only, noncanon lines. Live test pending.
+
+## 0.1.7
+Versioned portrait URLs, hide previous portrait during loading, black text on light dialogue buttons. Angry/sad/laughing/worried Git blob hashes match correctly labelled original ZIP. Root cause of reported display issue unconfirmed; live retest pending.

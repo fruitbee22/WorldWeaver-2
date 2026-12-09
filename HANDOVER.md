@@ -12,3 +12,5 @@ Joystick, BFS tap-to-walk, clamped following camera and zoom 1–3×; directiona
 
 ## v0.0.7
 Joystick removed per user. Arrows, tap walking, zoom retained. Farmhouse interior and adjacent/tap object interaction, bed sleep and placeholder chest. content/assets.js optional PNG registry (16px tiles, Venus 16x32). No actual art or chest storage yet. Browser/tests pending.
+
+User's first custom 16x16 flowered grass PNG added at assets/terrain/grass_flowers_01.png. Deterministic decorative variant; base grass matched. Live preview unverified.

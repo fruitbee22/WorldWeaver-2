@@ -25,3 +25,6 @@ Joystick, tap-to-walk with collision-aware routing, following camera, adjustable
 
 ## 0.0.7
 Remove joystick; add farmhouse interior, object interactions, optional PNG asset registry.
+
+## 0.0.7a
+First user-created grass texture.

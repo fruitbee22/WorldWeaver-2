@@ -1,0 +1,3 @@
+export function available(node,state){return (node.choices??[]).filter(c=>Object.entries(c.requires??{}).every(([k,v])=>state.flags[k]===v))}
+export function choose(scene,state,id){const node=scene.nodes[state.dialogue?.node];if(!node||state.dialogue.scene!==scene.id)throw Error("No active dialogue");const c=available(node,state).find(c=>c.id===id);if(!c)throw Error("Choice unavailable");if(c.next!==null&&!Object.hasOwn(scene.nodes,c.next))throw Error("Unwritten outcome");return {...state,flags:{...state.flags,...c.flags},dialogue:c.next===null?null:{scene:scene.id,node:c.next}}}
+export function start(scene,state){if(!Object.hasOwn(scene.nodes,scene.start))throw Error("Missing opening node");return {...state,dialogue:{scene:scene.id,node:scene.start}}}

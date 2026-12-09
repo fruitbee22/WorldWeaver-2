@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.4 (development)
+- Branching dialogue, flag conditions, saved active node, portrait registry and non-canon technical demo. Tests pending.
+
+
 ## 0.0.3 (development)
 - Player XP, energy, inventory APIs and farm sleep action. Legacy saves default to zero XP. Tests added, not executed.
 

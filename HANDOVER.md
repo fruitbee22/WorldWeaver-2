@@ -1,5 +1,5 @@
 # WorldWeaver 2 handover
 
-engine-dev v0.0.3 development. User confirmed GitHub Pages works for v0.0.2; v0.0.3 deployment unverified. Original repository untouched. Developer spoilers allowed.
-Read only relevant files. Static ES modules, no dependencies. npm test (Node 18+). Entry index.html; UI ui/app.js; styles/game.css; engine/state.js and save.js (schema 1, legacy XP defaults to 0); clock.js; travel.js; player.js (energy, XP, sleep); inventory.js (quantity changes); content/locations.js. Tests in tests/. External portrait assets only; separate narrative content. Unwritten outcomes pending.
-Next: execute tests and browser smoke test, then farming or dialogue. No XP/item earning actions yet; sleep restores energy, no daily event hooks yet. Update handover each milestone.
+engine-dev v0.0.4 development. Pages enabled; latest deployment and automated tests unverified. Original repository untouched. Developer spoilers allowed. Fetch only relevant files.
+Static ES modules; npm test (Node 18+). index.html, ui/app.js, styles/game.css; engine/state.js/save.js schema 1, clock.js/travel.js/player.js/inventory.js. Dialogue: engine/dialogue.js, ui/dialogue.js, content/dialogue-demo.js (non-canon), content/portraits.js (empty registry). Active dialogue saved in state.dialogue. Portrait paths relative to page; never embed image data. Conditions use flags; choice next null ends, missing target rejected. No original narrative or artwork imported yet.
+Next: execute tests, browser smoke test, validate imported dialogue schema and add real portrait assets. Update handover each milestone.

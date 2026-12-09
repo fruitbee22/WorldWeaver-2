@@ -81,3 +81,6 @@ Venus uses uploaded 144×216 sprite atlas with left-facing side frames; existing
 
 ## 0.2.1
 Temporary plaza patrol, shared NPC module URL across renderer/collision/objects, pause near player and during player pathfinding/dialogue. Patrol resets on reload; not a canonical schedule. Runtime test pending.
+
+## 0.2.2
+Mobile tool hotbar and backpack grid; 12 visual slots minimum, unlimited inventory unchanged. Emoji placeholders, no equipment durability or capacity rules. Runtime test pending.

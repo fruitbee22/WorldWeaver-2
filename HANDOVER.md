@@ -42,3 +42,6 @@ Zoom range 0.4–3, step 0.3; procedural decorative flowerbeds and stepping ston
 
 ## 0.0.9e
 Three-tile paths and six-tile-wide cottage courtyard; procedural dirt texture and irregular edges. Live test pending.
+
+## 0.0.9f
+Default camera zoom 0.6x; live test pending.

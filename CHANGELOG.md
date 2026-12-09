@@ -58,3 +58,6 @@ Wider camera zoom and cottage garden decorations.
 
 ## 0.0.9e
 Wider textured farm paths and courtyard.
+
+## 0.0.9f
+Start at 0.6x zoom.

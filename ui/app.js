@@ -1,5 +1,6 @@
+import {formatClock,advance} from "../engine/clock.js";import {travel} from "../engine/travel.js";import {locations} from "../content/locations.js";
 import {newGame} from "../engine/state.js";import {save,load,encode,decode} from "../engine/save.js";
-let state=newGame();const el=id=>document.getElementById(id);function render(){el("status").textContent=state.player.name+" • Day "+state.clock.day+" • Level "+state.player.level+" • Energy "+state.player.energy+" • "+state.location}
+let state=newGame();const el=id=>document.getElementById(id);function render(){el("status").textContent=state.player.name+" • "+formatClock(state.clock)+" • Level "+state.player.level+" • Energy "+state.player.energy+" • "+(locations[state.location]?.name??state.location);const routes=el("routes");routes.replaceChildren();for(const [id,cost] of Object.entries(locations[state.location]?.routes??{})){const b=document.createElement("button");b.textContent=locations[id].name+" ("+cost+" min)";b.onclick=()=>run(()=>{state=travel(state,id)});routes.append(b)}const wait=document.createElement("button");wait.textContent="Wait 15 min";wait.onclick=()=>run(()=>{state={...state,clock:advance(state.clock,15)}});routes.append(wait)}
 function run(fn){try{fn();render()}catch(e){el("message").textContent=e.message}}
 run(()=>{state=load()??state});render();
 el("save").onclick=()=>run(()=>{save(state);el("message").textContent="Saved on this device."});

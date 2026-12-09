@@ -52,3 +52,6 @@ Reduced character rendering scale to fit cottage.
 
 ## 0.0.9c
 Expanded farm and scenery scale; restored original character size.
+
+## 0.0.9d
+Wider camera zoom and cottage garden decorations.

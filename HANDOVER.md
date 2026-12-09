@@ -36,3 +36,6 @@ Shared character destination frame reduced from 24x36 to 16x24; foot anchor pres
 
 ## 0.0.9c
 Farm expanded to 32x24, cottage doubled, trees enlarged, paths two tiles wide, original character scale restored. Dynamic camera bounds, entrance and exit adjusted. Existing valid save positions retained; invalid positions use new spawn. Live test pending.
+
+## 0.0.9d
+Zoom range 0.4–3, step 0.3; procedural decorative flowerbeds and stepping stones at cottage. Original cottage texture unchanged. Live test pending.

@@ -220,3 +220,6 @@ Procedural medieval general store exterior: steep green roof, timber framing, do
 
 ## 0.5.7b
 Align general store interaction and exit with right-hand door; medieval blacksmith exterior with stone walls, chimney and forge.
+
+## 0.5.7c
+Medieval bakery and tailor exteriors with centered entrances, bread displays and hanging textiles. Existing interactions unchanged.

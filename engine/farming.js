@@ -1,3 +1,4 @@
+import {toolMinutes,tier} from "./blacksmith.js?v=053";
 import {crops,cropOf} from "../content/crops.js?v=038";
 import {gainSkill} from "./skills.js?v=035";
 import {advance} from "./clock.js";import {mapFor} from "../content/maps.js?v=039b";import {position} from "./movement.js?v=039b";import {gainXP} from "./player.js";
@@ -7,5 +8,5 @@ if(action==="weed"){if(old||((x*17+y*31)%5!==0)||s.clearedWeeds?.[key])throw Err
 else if(action==="plant"||action.startsWith("plant:")){const crop=action.split(":")[1]??"turnip",seed=crop+"_seed";if(!crops[crop])throw Error("Unknown crop");if(!old||old.seed)throw Error("Choose empty tilled soil.");if(!inventory[seed])throw Error("No seeds left.");if(--inventory[seed]===0)delete inventory[seed];plots[key]={...old,seed:true,crop};}
 else if(action==="fertilise"){if(!old?.seed||old.fertilised||old.growth>=cropOf(old).days||!inventory.basic_fertiliser)throw Error("Choose an unfertilised growing crop");if(--inventory.basic_fertiliser===0)delete inventory.basic_fertiliser;plots[key]={...old,fertilised:true};}else if(action==="water"){if(!old?.seed||old.growth>=cropOf(old).days||old.watered===s.clock.day)throw Error("Choose an unwatered growing crop.");plots[key]={...old,watered:s.clock.day};}
 else if(action==="harvest"){if(!old?.seed||old.growth<cropOf(old).days)throw Error("Not ready yet.");plots[key]={growth:0,seed:false,watered:-1};const crop=old.crop??"turnip";inventory[crop]=(inventory[crop]??0)+1;s=gainXP(s,10);}
-else throw Error("Unknown action");return gainSkill({...s,plots,inventory,clock:advance(s.clock,cost)},"Farming",action==="harvest"?10:5)}
+else throw Error("Unknown action");return gainSkill({...s,plots,inventory,clock:advance(s.clock,action==='hoe'||action==='water'?toolMinutes(s,action,cost):cost)},"Farming",action==="harvest"?10:5)}
 export function grow(s){return {...s,plots:Object.fromEntries(Object.entries(s.plots??{}).map(([k,v])=>[k,{...v,fertilised:v.seed&&v.watered===s.clock.day?false:v.fertilised,growth:v.seed&&v.watered===s.clock.day?Math.min(cropOf(v).days,v.growth+(v.fertilised?2:1)):v.growth}]))}}

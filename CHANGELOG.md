@@ -202,3 +202,6 @@ Expand farmhouse into multiple rooms and upstairs.
 
 ## 0.5.2
 Add Bram NPC with independent patrol, sprite and noncanon test dialogue. Portraits pending.
+
+## 0.5.3
+Blacksmith menu at Bram and smith door. Copper and iron tool upgrades, saved per slot, faster farming and gathering, extra wood and ore. Initial balancing subject to playtesting.

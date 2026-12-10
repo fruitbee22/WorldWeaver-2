@@ -235,3 +235,6 @@ Wardrobe, saved outfit selection, upstairs sewing table, Sewing skill and three 
 
 ## 0.6.0
 Farmhouse chest with searchable sorted inventory, deposit and withdraw 1/5/all, saved storage and equipped garment protection.
+
+## 0.6.1
+Named purchasable chickens, individual care and affection, daily egg production, four-animal coop capacity. New chickens managed through coop care menu; individual sprites pending.

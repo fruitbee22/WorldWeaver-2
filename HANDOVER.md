@@ -114,3 +114,6 @@ Seven renewable park gathering nodes, free test axe, wood/berries/herbs, 5 minut
 
 ## 0.3.2
 Three peaceful mine floors connected to north park gate; six daily nodes each, deeper ore odds, provisional stone graphics. Runtime/save tests pending.
+
+## 0.3.3
+Farmhouse workbench at 9,2 with four material-processing recipes, 10 minutes and 5 XP each. Bars use temporary workbench recipes pending furnace. Runtime tests pending.

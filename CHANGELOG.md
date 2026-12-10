@@ -130,3 +130,6 @@ Add woodcutting and foraging.
 
 ## 0.3.2
 Add three explorable mine floors.
+
+## 0.3.3
+Add farmhouse crafting popup and material recipes.

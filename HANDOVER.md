@@ -156,3 +156,6 @@ Enlarge well art and tap hitbox; retain original inspection coordinates. Browser
 
 ## 0.4.2
 Compost bin converts three matching plant materials into one fertiliser after 24 in-game hours. Fertiliser adds one extra growth step at next watered sleep. Workbench herbal recipes chamomile infusion and mint tea. Provisional recipes, free bin, no consumption effects or knowledge gating yet. Browser testing pending.
+
+## 0.4.2
+Weed clearing, compost bin build and 24h processing, fertiliser crafting and accelerated growth, chamomile infusion crafting. Provisional recipes, costs and effects; knowledge gating pending. Browser testing pending.

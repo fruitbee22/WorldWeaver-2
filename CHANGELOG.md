@@ -172,3 +172,6 @@ Make old well visible and easier to interact with.
 
 ## 0.4.2
 Add compost processing, fertiliser and herbal recipes.
+
+## 0.4.2
+Add compost, fertiliser and herbalism foundation.

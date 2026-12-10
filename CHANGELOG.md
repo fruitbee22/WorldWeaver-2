@@ -244,3 +244,6 @@ Expose existing seasonal clock through calendar, deterministic daily weather, ra
 
 ## 0.6.3
 Seasonal terrain palette, autumn/winter tree variants, outdoor lighting, rain/snow particles and rain-darkened soil. Particles update on world redraw.
+
+## 0.6.4
+Craftable mayonnaise maker and preserves jar, farmhouse artisan station, persistent processing timers and saleable outputs. Fixed workbench proximity to current farmhouse layout.

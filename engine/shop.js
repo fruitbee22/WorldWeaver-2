@@ -11,3 +11,5 @@ goods.chicken_feed={name:"Chicken feed",buy:3};goods.egg={name:"Egg",sell:10};
 for(const [id,m] of Object.entries(meals))goods[id]={name:m.name,sell:m.sell};
 
 export const bakeryGoods={flour:{name:"Flour",buy:6},sugar:{name:"Sugar",buy:8},butter:{name:"Butter",buy:12},bread:{name:"Bread",buy:15}};export const tailorGoods={linen:{name:"Linen",buy:18},thread:{name:"Thread",buy:5},wool_cloth:{name:"Wool cloth",buy:25},linen_shirt:{name:"Linen shirt",buy:60},linen_pinafore:{name:"Linen pinafore",buy:85}};
+
+Object.assign(goods,{mayonnaise:{name:"Mayonnaise",sell:30},berry_preserves:{name:"Berry preserves",sell:24},strawberry_preserves:{name:"Strawberry preserves",sell:60},pickled_turnip:{name:"Pickled turnip",sell:32},pickled_carrot:{name:"Pickled carrot",sell:40}});

@@ -78,7 +78,7 @@
             },
             "appleConsumed": false
           },
-          "nextChoice": "pending"
+          "nextChoice": "Go back inside and look at the raised floorboard."
         }
       ]
     },
@@ -86,12 +86,39 @@
       "id": "002",
       "time": "06:41–06:53",
       "title": "Floorboard and appraisal",
-      "recovery": "pending",
+      "recovery": "floorboard transcript recovered; appraisal and apple outcomes pending",
       "effects": "key flower parchment",
       "prerequisites": [
         "001"
       ],
-      "note": "Chronological played route only; alternate branches pending."
+      "note": "Chronological played route only; alternate branches pending.",
+      "transcripts": [
+        {
+          "path": "scenes/002-01-under-the-floorboard.md",
+          "time": "06:46",
+          "status": "complete supplied chunk",
+          "prerequisites": [
+            "001",
+            "raised floorboard choice"
+          ],
+          "effects": {
+            "itemAcquired": "Brass Key",
+            "lock": "Unknown",
+            "discoveries": [
+              "pressed flower",
+              "parchment"
+            ],
+            "journalEntry": "Under the Floorboard",
+            "unknownTabLocked": true,
+            "elapsedMinutes": 5
+          },
+          "selectedActionOrder": [
+            4,
+            8
+          ],
+          "outcomes": "pending"
+        }
+      ]
     },
     {
       "id": "003",

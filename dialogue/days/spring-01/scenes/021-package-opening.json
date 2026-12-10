@@ -1,0 +1,52 @@
+{
+  "id": "021-package-opening",
+  "time": "22:55",
+  "selected": [
+    "Open the Mystery Seed Packet.",
+    "Open the Common Mystery Box.",
+    "Open the Basic Animal Care Kit."
+  ],
+  "narration": [
+    "You sit on the edge of your bed, arranging the three mysterious packages beside you.",
+    "You untie the golden thread around the packet. Inside are three smaller envelopes, each decorated with a botanical illustration.",
+    "Among the envelopes, one catches your attention. Its illustration looks remarkably familiar.",
+    "Moonbell.",
+    "The very same flower Marigold left beneath the floorboards.",
+    "Perhaps Odda will know how to cultivate it.",
+    "The wooden box is surprisingly heavy. You undo its ribbon and lift the lid.",
+    "That's certainly going to come in handy, considering you have only one gold left.",
+    "You can now catch fish for Nettie's request, sell your catches and document new species for Pip's field guide.",
+    "The final package contains exactly what the System advertised.",
+    "Spicy certainly won't be going hungry anytime soon.",
+    "The packages are empty, your new fishing rod rests against the wall, and the Moonbell seed packet sits among your belongings.",
+    "Outside, the farm is peaceful.",
+    "You've certainly earned some sleep."
+  ],
+  "choices": [
+    "Close the System interface.",
+    "Appraise the Moonbell Seeds further.",
+    "Read Chapter II — Feeding and Water.",
+    "Read Chapter III — Eggs and Incubation.",
+    "Read Chapter IV — Raising Chicks.",
+    "Say goodnight to Spicy.",
+    "Go to bed, finish Day 1 and save all development progress to GitHub."
+  ],
+  "effects": {
+    "consumePackages": 3,
+    "add": {
+      "Cabbage Seeds": 3,
+      "Strawberry Seeds": 2,
+      "Moonbell Seeds": 1,
+      "Simple Willow Rod": 1,
+      "Chicken Feed": 5,
+      "Straw Bundle": 2
+    },
+    "fishingUnlocked": true,
+    "timePaused": true
+  },
+  "prerequisites": [
+    "020-shop-purchase"
+  ],
+  "notes": "Narratively selected loot, no verified RNG. Replay reveal UI must not grant twice.",
+  "recovery": "Original visible narrative transcribed; presentation markup omitted; gameplay metadata normalized."
+}

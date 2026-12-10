@@ -1,0 +1,6 @@
+import {bond,gainBond} from "./relationships.js?v=037";
+const preferences={Bram:{love:["iron_bar","herb_omelette"],like:["copper_bar","vegetable_stew","wood"],dislike:["weeds"]},Fennick:{love:["strawberry_jam","golden_carp"],like:["berries","berry_compote","strawberry"],dislike:["weeds"]}};
+export const giftable=id=>!id.endsWith("_seed")&&!["basic_fertiliser","compost_material","chicken_feed"].includes(id);
+export function preference(name,id){const p=preferences[name];if(!p)return "neutral";return p.love.includes(id)?"love":p.like.includes(id)?"like":p.dislike.includes(id)?"dislike":"neutral";}
+export function canGift(s,name,id){return s.location==="village"&&Object.hasOwn(preferences,name)&&giftable(id)&&(s.inventory[id]??0)>0&&bond(s,name).lastGift!==s.clock.day;}
+export function giveGift(s,name,id){if(!canGift(s,name,id))throw Error("Gift unavailable or already given today.");const reaction=preference(name,id),xp={love:30,like:15,neutral:5,dislike:0}[reaction],inventory={...s.inventory};if(--inventory[id]===0)delete inventory[id];const n=gainBond({...s,inventory},name,xp),b=bond(n,name);return {...n,relationships:{...n.relationships,[name]:{...b,lastGift:s.clock.day,giftNotes:{...b.giftNotes,[id]:reaction}}}};}

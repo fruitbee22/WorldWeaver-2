@@ -208,3 +208,6 @@ Blacksmith menu at Bram and smith door. Copper and iron tool upgrades, saved per
 
 ## 0.5.4
 Kitchen interaction at (15,2), seven recipes, Cooking skill unlocks, prepared food sales and recipe discovery tracking. No stamina or hunger added.
+
+## 0.5.5
+Daily gifts for Bram and Fennick, independent preferences and persistent discovery notes. Provisional balancing and generic reactions, no canon changes.

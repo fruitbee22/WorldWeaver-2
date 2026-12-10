@@ -1,3 +1,4 @@
+import {patterns} from "./yarn.js?v=069";
 import {insects} from "./insects.js?v=068";
 import {meals} from "./cooking.js?v=054";
 import {crops} from "../content/crops.js?v=038";
@@ -15,3 +16,4 @@ export const bakeryGoods={flour:{name:"Flour",buy:6},sugar:{name:"Sugar",buy:8},
 
 Object.assign(goods,{mayonnaise:{name:"Mayonnaise",sell:30},berry_preserves:{name:"Berry preserves",sell:24},strawberry_preserves:{name:"Strawberry preserves",sell:60},pickled_turnip:{name:"Pickled turnip",sell:32},pickled_carrot:{name:"Pickled carrot",sell:40}});
 goods.bug_net={name:"Bug net",buy:75};for(const [id,v] of Object.entries(insects))goods[id]={name:v.name,sell:v.sell};
+Object.assign(tailorGoods,{yarn:{name:"Yarn",buy:8},crochet_hook:{name:"Crochet hook",buy:35},knitting_needles:{name:"Knitting needles",buy:35}});for(const [id,p] of Object.entries(patterns)){goods[id]={name:p.name,sell:p.sell};tailorGoods[id]={name:p.name,sell:p.sell}}

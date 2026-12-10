@@ -277,3 +277,6 @@ Automatic wooden crop labels above sprinkler sections, derived from planted crop
 
 ## 0.6.8d
 Seed season and growth duration labels in backpack and shop; out-of-season planting tools disabled and labelled. Seed purchases remain unrestricted.
+
+## 0.6.9
+Six yarn craft patterns, reusable tools, shared home storage materials, yarn XP and unlock levels, sale and shipping support. Menu-based crafting; no stitch minigame or equippable garments yet.

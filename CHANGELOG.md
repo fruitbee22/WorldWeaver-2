@@ -157,3 +157,6 @@ Relocate animal buildings away from existing northern crops.
 
 ## 0.3.9b
 Expand farm area without relocating crops or buildings.
+
+## 0.4.0
+Add Spicy and daily chicken care.

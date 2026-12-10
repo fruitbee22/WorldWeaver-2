@@ -4,3 +4,5 @@ export function wallet(s){return s.gold===undefined?{...s,gold:50}:s}
 export function trade(s,id,kind,n=1){s=wallet(s);if(s.location!=="village")throw Error("Visit Hollowbrook to trade.");if(!Number.isSafeInteger(n)||n<1)throw Error("Invalid quantity");const price=goods[id]?.[kind];if(!price||!["buy","sell"].includes(kind))throw Error("Unavailable trade");const inventory={...s.inventory},count=inventory[id]??0,total=n*price;if(!Number.isSafeInteger(total))throw Error("Invalid total");if(kind==="buy"){if(s.gold<total)throw Error("Not enough gold");inventory[id]=count+n;return {...s,inventory,gold:s.gold-total}}if(count<n)throw Error("Not enough items");if(count===n)delete inventory[id];else inventory[id]=count-n;return {...s,inventory,gold:s.gold+total}}
 
 for(const [id,c] of Object.entries(crops)){if(c.buy)goods[id+"_seed"]={name:c.name+" seeds",buy:c.buy};if(c.sell)goods[id]={name:c.name,sell:c.sell}}
+
+goods.chicken_feed={name:"Chicken feed",buy:3};goods.egg={name:"Egg",sell:10};

@@ -141,3 +141,6 @@ Move barn and coop to southern farm, north-side interaction markers, preserve ex
 
 ## 0.3.9b
 Expand farm to 48x40, preserve old interior coordinates and animal buildings, move perimeter trees to new boundary, extend paths. Browser verification pending.
+
+## 0.4.0
+Spicy in barn, daily care, trust, egg production at sleep, move to restored coop at trust 3. Provisional mechanics and prices; narrative discovery, incubation and other chickens pending. Browser testing pending.

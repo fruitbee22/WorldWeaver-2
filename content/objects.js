@@ -1,3 +1,4 @@
+import {inspectables} from "./inspect.js?v=041";
 import {testNPC} from "./npcs.js?v=021";
 import {buildings} from "./town.js?v=032";
 export const objects={farm:[{id:"enter",name:"Farmhouse door",x:6,y:7}],house:[{id:"exit",name:"Exit farmhouse",x:5,y:9},{id:"bed",name:"Bed",x:2,y:2},{id:"chest",name:"Chest",x:7,y:1}]};
@@ -10,3 +11,5 @@ objects.village.push({id:"noticeboard",name:"Village noticeboard",x:18,y:15});
 objects.farm.push({id:"barnDoor",name:"Barn door",x:13,y:22},{id:"coopDoor",name:"Chicken coop",x:21,y:22});objects.barn=[{id:"barnExit",name:"Exit barn",x:6,y:9}];objects.coop=[{id:"coopExit",name:"Exit coop",x:4,y:6}];
 
 export const spicyObject={id:"spicy",name:"Spicy",x:4,y:4};
+
+for(const [id,o] of Object.entries(inspectables))objects[o.location].push({...o,id,inspectable:true});

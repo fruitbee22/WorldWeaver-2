@@ -163,3 +163,6 @@ Add Spicy and daily chicken care.
 
 ## 0.4.0a
 Fix animal building entry interactions.
+
+## 0.4.1
+Add object inspection and discovery journal.

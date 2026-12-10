@@ -139,3 +139,6 @@ Add System interface foundation.
 
 ## 0.3.5
 Add independent skill progression.
+
+## 0.3.6
+Add noticeboard, quest acceptance, progress and delivery.

@@ -123,3 +123,6 @@ System modal foundation based on dialogue-dev Spring 1 save edc06167. Status, si
 
 ## 0.3.5
 Independent skill XP for farming, fishing, gathering, mining and crafting. Husbandry and herbalism await mechanics. Threshold level*100, provisional awards. Existing saves default to level 1. Runtime tests pending.
+
+## 0.3.6
+Quest foundation: noticeboard and bakery wood delivery (10 wood from Spring 1 narrative; provisional 40g/20XP reward). Other requests pending verified requirements. Browser tests pending.

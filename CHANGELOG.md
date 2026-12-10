@@ -193,3 +193,6 @@ Add save slots and improve System button contrast.
 
 ## 0.5.0
 Correct duplicated bed rendering.
+
+## 0.5.0a
+Fix low contrast System shop item labels.

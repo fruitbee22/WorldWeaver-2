@@ -19,3 +19,5 @@
 #systemcontent progress{width:100%;accent-color:#83b8df}#systemcontent section{padding:10px 0;border-bottom:1px solid #83b8df55}#systemcontent input{max-width:100%;color:#172d40;background:#e4f2ff}
 
 #systemdialog button,#slotsdialog button{color:#000!important;background:#f1dfbd!important;border:1px solid #a58b62}#systemdialog button:disabled{opacity:.55}#slotsdialog{width:min(90vw,480px);max-height:85dvh;overflow:auto;background:#fffdf6;color:#302a24;border:2px solid #a58b62;border-radius:12px;padding:16px}#slotsdialog::backdrop{background:#0009}#slotlist section{padding:10px;border-bottom:1px solid #d5c7ae}
+
+#systemcontent section,#systemcontent section h3,#systemcontent section p,#systemcontent section label{color:#000!important}#systemcontent section{padding:12px;background:#fffdf6}

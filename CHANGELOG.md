@@ -187,3 +187,6 @@ Add missing bookshelf artwork.
 
 ## 0.4.4
 Add System Shop and mystery packages.
+
+## 0.4.5
+Add save slots and improve System button contrast.

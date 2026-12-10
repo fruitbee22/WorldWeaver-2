@@ -171,3 +171,6 @@ Draw bookshelf at existing interaction tile (4,1). Browser verification pending.
 
 ## 0.4.4
 System Shop level2, 30 SP per player level gained, legacy balance inferred from level if absent, packages with provisional rewards. No stamina items. Browser pending.
+
+## 0.4.5
+Five local save slots, legacy save migration, save current before switching, active slot mirrored to legacy key, black System button text. Narrative integration pending. Browser testing pending.

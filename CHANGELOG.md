@@ -214,3 +214,6 @@ Daily gifts for Bram and Fennick, independent preferences and persistent discove
 
 ## 0.5.6
 NPC daily routines, overnight absence, blacksmith hours and routine panel. Phase transitions reposition NPCs.
+
+## 0.5.7a
+Procedural medieval general store exterior: steep green roof, timber framing, dormer and covered goods display. Existing footprint unchanged.

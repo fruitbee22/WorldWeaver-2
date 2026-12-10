@@ -265,3 +265,6 @@ Backpack sorting by name, quantity or seed grouping; location-specific leisure a
 
 ## 0.6.8
 Seven seasonal insects, 75g net, location/time/weather sightings, repeatable daily catching and persistent discovery journal. Menu-based catching, no roaming sprites or reflex minigame yet.
+
+## 0.6.8a
+Sleep before 8 AM wakes on the same calendar date; later sleep wakes next date. Both sleep routes process previous calendar day production once per wake date. Leisure can cross midnight. Existing morning time remains 8 AM.

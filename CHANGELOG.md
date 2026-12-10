@@ -223,3 +223,6 @@ Align general store interaction and exit with right-hand door; medieval blacksmi
 
 ## 0.5.7c
 Medieval bakery and tailor exteriors with centered entrances, bread displays and hanging textiles. Existing interactions unchanged.
+
+## 0.5.8
+Bakery and tailor interiors, counters, stock and opening hours. Bakery quest deliveries retained. Clothing inventory only; equipping pending.

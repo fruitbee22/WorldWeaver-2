@@ -1,0 +1,224 @@
+{
+  "schema": "proposed-narrative-save",
+  "year": 1,
+  "season": "Spring",
+  "day": 1,
+  "weekday": "Monday",
+  "time": "23:35",
+  "dayComplete": true,
+  "location": "farmhouse",
+  "player": {
+    "name": "Venus",
+    "age": 20,
+    "level": 2,
+    "xp": 120,
+    "nextXp": 250,
+    "energy": 59,
+    "gold": 1,
+    "sp": 10
+  },
+  "inventory": {
+    "Honey jars": 0.75,
+    "Mint Tea": 1,
+    "Salt": 1,
+    "Rusty Hand Axe": 1,
+    "Battered Hoe": 1,
+    "Dented Watering Can": 1,
+    "Wooden Scoop": 1,
+    "Iron Cooking Pot": 1,
+    "Second-hand Hammer": 1,
+    "Mortar and Pestle": 1,
+    "Simple Willow Rod": 1,
+    "Chicken Feed": 9,
+    "Straw Bundle": 3,
+    "Compost Material": 3,
+    "Weeds": 13,
+    "Wild Chamomile": 5,
+    "Plant Fibre": 2,
+    "Cabbage Seeds": 3,
+    "Strawberry Seeds": 2,
+    "Moonbell Seeds": 1,
+    "Brass Key": 1,
+    "Pressed Moonbell": 1,
+    "Keeper's Parchment": 1,
+    "Resident Certificate": 1,
+    "Hollowbrook District Map": 1,
+    "The Little Poultry Keeper": 1,
+    "Nettie's Blue Scarf": 1,
+    "Nettie's Empty Stew Dish": 1
+  },
+  "skills": {
+    "Farming": [
+      2,
+      108,
+      200
+    ],
+    "Husbandry": [
+      2,
+      0,
+      200
+    ],
+    "Foraging": [
+      1,
+      66,
+      100
+    ],
+    "Construction": [
+      1,
+      90,
+      100
+    ],
+    "Herbalism": [
+      1,
+      25,
+      100
+    ],
+    "Fishing": [
+      1,
+      0,
+      100
+    ]
+  },
+  "relationships": {
+    "Fennick": [
+      1,
+      4,
+      100
+    ],
+    "Nettie": [
+      1,
+      2,
+      100
+    ],
+    "Bram": [
+      0,
+      28,
+      50
+    ],
+    "Torren": [
+      0,
+      15,
+      50
+    ],
+    "Odda": [
+      0,
+      32,
+      50
+    ],
+    "Pip": [
+      0,
+      45,
+      50
+    ],
+    "Fenn": [
+      0,
+      28,
+      50
+    ],
+    "Posy": [
+      0,
+      37,
+      50
+    ],
+    "Mabel": [
+      0,
+      5,
+      50
+    ]
+  },
+  "nicknames": {
+    "FennickToVenus": "Starling",
+    "VenusToFennick": "Foxglove"
+  },
+  "farm": {
+    "fieldSize": 24,
+    "tiles": {
+      "0": "Turnip",
+      "1": "Turnip",
+      "2": "Turnip",
+      "3": "Turnip",
+      "4": "Turnip",
+      "5": "Carrot",
+      "6": "Carrot",
+      "7": "Carrot",
+      "8": "Strawberry",
+      "9": "Potato",
+      "10": "Strawberry",
+      "11": "Pea",
+      "12": "Chamomile",
+      "13": "Mint",
+      "14": "Lavender",
+      "15": "Pea"
+    },
+    "allPlantedSpring1": true,
+    "allWatered": true,
+    "wateringCan": 0,
+    "coop": {
+      "restored": true,
+      "capacity": 4,
+      "occupancy": 0
+    },
+    "spicy": {
+      "location": "barn",
+      "wild": true,
+      "trustLevel": 1,
+      "fed": true,
+      "watered": true,
+      "eggs": 3,
+      "hatchDate": null
+    },
+    "compost": {
+      "ready": "Spring 2 20:10",
+      "output": 1
+    },
+    "hearth": "clean unlit",
+    "barnInspectionBooked": false,
+    "wellLocked": true
+  },
+  "quests": {
+    "completed": [
+      "A New Beginning",
+      "First Steps",
+      "A Keeper's Foundations",
+      "Three Little Tour Guides",
+      "Wood for the Bakery",
+      "A Place in Hollowbrook"
+    ],
+    "active": {
+      "A Missing Scarf": "ready delivery",
+      "Spring Herbal Supplies": "5/5 ready delivery",
+      "The Keeper's Legacy": "2/4",
+      "A Place to Call Home": "awaiting relocation",
+      "Pip's Field Guide": "3/5",
+      "Roots of Tomorrow": "awaiting harvest",
+      "Something Fishy": "0/3"
+    }
+  },
+  "books": {
+    "The Little Poultry Keeper": {
+      "read": 4,
+      "total": 4,
+      "borrowed": true
+    }
+  },
+  "recipes": [
+    "Chamomile Infusion",
+    "Basic Compost Bin",
+    "Basic Fertiliser"
+  ],
+  "socialEvents": [
+    "A Visit to Spicy",
+    "Fox's Fortune",
+    "Friendly visits with Nettie"
+  ],
+  "flags": {
+    "registered": true,
+    "shopUnlocked": true,
+    "unknownTabLocked": true,
+    "moonbellEngraving": true,
+    "marigoldIdentified": true,
+    "packagesOpened": true
+  },
+  "nextDay": "Spring 2",
+  "notes": "Day-end snapshot before overnight rollover; tile layout reconciled to original six positions; no runtime validation."
+}

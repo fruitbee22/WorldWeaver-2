@@ -151,3 +151,6 @@ Add multiple crop varieties and seed selection.
 
 ## 0.3.9
 Add barn and repairable chicken coop.
+
+## 0.3.9a
+Relocate animal buildings away from existing northern crops.

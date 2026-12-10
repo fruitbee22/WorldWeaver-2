@@ -135,3 +135,6 @@ Ten crop definitions from Spring 1 save. Seed-specific hotbar, growth and harves
 
 ## 0.3.9
 Barn and coop exterior/interior maps, door interactions, persistent coop restoration. Provisional repair cost 10 wood/5 stone, 30 minutes, 25 Construction XP. Capacity 4; animals pending. Existing plots beneath new footprints may be inaccessible. Browser testing pending.
+
+## 0.3.9a
+Move barn and coop to southern farm, north-side interaction markers, preserve existing northern plots. Browser verification pending.

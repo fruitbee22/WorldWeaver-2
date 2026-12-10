@@ -253,3 +253,6 @@ Shared farmhouse storage access on both floors, automatic backpack-first materia
 
 ## 0.6.5
 Farm shipping bin, reversible queued sales, overnight settlement and last shipment receipt. Uses general store sell prices.
+
+## 0.6.5a
+Closed shop modal with opening hours and current in-game time for all four shops.

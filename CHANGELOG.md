@@ -259,3 +259,6 @@ Closed shop modal with opening hours and current in-game time for all four shops
 
 ## 0.6.6
 Craftable basic and quality sprinklers, reusable placement on empty grass, automatic crop watering and wet soil visuals. Coverage is evaluated continuously rather than only at dawn.
+
+## 0.6.7
+Backpack sorting by name, quantity or seed grouping; location-specific leisure and wait actions. No capacity restriction or new minigames yet. Leisure cannot cross midnight.

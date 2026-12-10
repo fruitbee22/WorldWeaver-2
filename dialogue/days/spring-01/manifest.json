@@ -86,7 +86,7 @@
       "id": "002",
       "time": "06:41–06:53",
       "title": "Floorboard and appraisal",
-      "recovery": "floorboard, appraisal and breakfast transcripts recovered through 06:49; remaining interval pending",
+      "recovery": "floorboard, appraisal, breakfast and unknown tab transcripts recovered through 06:50; remaining interval pending",
       "effects": "key flower parchment",
       "prerequisites": [
         "001"
@@ -156,7 +156,52 @@
               "location": "Farmhouse interior"
             }
           },
-          "nextChoice": "pending"
+          "nextChoice": "Investigate the mysterious ??? tab."
+        },
+        {
+          "path": "scenes/002-03-the-unknown-tab.md",
+          "time": "06:49–06:50",
+          "status": "complete supplied chunk",
+          "prerequisites": [
+            "scenes/002-02-appraisal-and-breakfast.md",
+            "Brass Key in possession for observed reaction"
+          ],
+          "selectedAction": "Investigate the mysterious ??? tab.",
+          "provenance": "new optional interaction according to supplied narrative note",
+          "effects": {
+            "elapsedMinutes": 1,
+            "inventoryDelta": {},
+            "energyDelta": 0,
+            "goldDelta": 0,
+            "unknownTab": {
+              "locked": true,
+              "unlockRequirements": "Unknown",
+              "progress": "Unknown",
+              "description": "Unavailable",
+              "observedReaction": "pale blue to soft gold briefly, then grey when brass key brought closer"
+            },
+            "journalUpdate": {
+              "entry": "Under the Floorboard",
+              "text": "The mysterious System tab appears to react to the brass key. Its purpose remains unknown."
+            },
+            "endState": {
+              "level": 1,
+              "energy": 100,
+              "gold": 50,
+              "location": "Farmhouse interior"
+            }
+          },
+          "offeredChoices": [
+            "Inspect the overgrown field.",
+            "Investigate the rustling inside the barn.",
+            "Examine the sealed well.",
+            "Examine the pressed flower and parchment more closely.",
+            "Inspect the chicken coop.",
+            "Begin tidying the farmhouse.",
+            "Follow the path towards the village road."
+          ],
+          "nextChoice": "pending",
+          "implementationNote": "Preserve optional interaction and visual reaction; do not unlock feature or invent alternate outcomes. Transcript contains player archival instruction, not in-world dialogue."
         }
       ]
     },

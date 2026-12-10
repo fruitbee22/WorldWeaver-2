@@ -174,3 +174,6 @@ System Shop level2, 30 SP per player level gained, legacy balance inferred from 
 
 ## 0.4.5
 Five local save slots, legacy save migration, save current before switching, active slot mirrored to legacy key, black System button text. Narrative integration pending. Browser testing pending.
+
+## 0.5.0
+Draw bed once over its two-tile footprint, preserving sleep interaction. Farmhouse renovation first pass; dialogue deferred.

@@ -196,3 +196,6 @@ Correct duplicated bed rendering.
 
 ## 0.5.0a
 Fix low contrast System shop item labels.
+
+## 0.5.1
+Expand farmhouse into multiple rooms and upstairs.

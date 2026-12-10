@@ -177,3 +177,6 @@ Five local save slots, legacy save migration, save current before switching, act
 
 ## 0.5.0
 Draw bed once over its two-tile footprint, preserving sleep interaction. Farmhouse renovation first pass; dialogue deferred.
+
+## 0.5.1
+Two 20x16 farmhouse floors with stairs, bedroom sleep, existing ground floor interactions. Provisional procedural furnishings. Browser pending.

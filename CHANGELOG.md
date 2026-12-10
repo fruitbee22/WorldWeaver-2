@@ -178,3 +178,6 @@ Add compost, fertiliser and herbalism foundation.
 
 ## 0.4.2a
 Fix compost startup failure.
+
+## 0.4.3
+Add reading and recipe knowledge.

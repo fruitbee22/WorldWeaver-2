@@ -162,3 +162,6 @@ Weed clearing, compost bin build and 24h processing, fertiliser crafting and acc
 
 ## 0.4.2a
 Remove stale compost imports and duplicate UI.
+
+## 0.4.3
+Bookshelf at house (4,1), reading progress, 10min/page, recipe unlocks. All text provisional test content, not original narrative; borrowing pending. Browser pending.

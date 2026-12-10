@@ -17,3 +17,5 @@ for(const [id,o] of Object.entries(inspectables))objects[o.location].push({...o,
 
 
 objects.farm.push({id:"compost",name:"Compost station",x:12,y:12});
+
+objects.house.push({id:"bookshelf",name:"Bookshelf",x:4,y:1});

@@ -268,3 +268,6 @@ Seven seasonal insects, 75g net, location/time/weather sightings, repeatable dai
 
 ## 0.6.8a
 Sleep before 8 AM wakes on the same calendar date; later sleep wakes next date. Both sleep routes process previous calendar day production once per wake date. Leisure can cross midnight. Existing morning time remains 8 AM.
+
+## 0.6.8b
+Dig up planted crops to recover original seed; restore empty tilled soil to grass. Both take five minutes, no materials or XP. Existing sprinkler placement supported.

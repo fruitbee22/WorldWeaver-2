@@ -111,3 +111,6 @@ Four daily renewable surface rocks in park, free test pickaxe, stone/copper/iron
 
 ## 0.3.1
 Seven renewable park gathering nodes, free test axe, wood/berries/herbs, 5 minutes and 5 XP per action. Temporary graphics and prices; runtime/save verification pending.
+
+## 0.3.2
+Three peaceful mine floors connected to north park gate; six daily nodes each, deeper ore odds, provisional stone graphics. Runtime/save tests pending.

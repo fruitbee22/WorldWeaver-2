@@ -127,3 +127,6 @@ Add surface mining and ore sales.
 
 ## 0.3.1
 Add woodcutting and foraging.
+
+## 0.3.2
+Add three explorable mine floors.

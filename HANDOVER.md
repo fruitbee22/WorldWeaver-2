@@ -168,3 +168,6 @@ Bookshelf at house (4,1), reading progress, 10min/page, recipe unlocks. All text
 
 ## 0.4.3a
 Draw bookshelf at existing interaction tile (4,1). Browser verification pending.
+
+## 0.4.4
+System Shop level2, 30 SP per player level gained, legacy balance inferred from level if absent, packages with provisional rewards. No stamina items. Browser pending.

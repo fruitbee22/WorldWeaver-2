@@ -184,3 +184,6 @@ Add reading and recipe knowledge.
 
 ## 0.4.3a
 Add missing bookshelf artwork.
+
+## 0.4.4
+Add System Shop and mystery packages.

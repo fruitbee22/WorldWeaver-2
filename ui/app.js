@@ -19,7 +19,7 @@ import {renderInventory} from "./inventory.js?v=042a";
 import {npcs,tickNPC,facePlayer,syncRoutines,routine} from "../content/npcs.js?v=056";
 import {showPortrait} from "../content/portraits.js?v=018";
 import {exits} from "../content/town.js?v=032";
-import {wallet,trade,goods,bakeryGoods,tailorGoods} from "../engine/shop.js?v=040";
+import {wallet,trade,goods,bakeryGoods,tailorGoods} from "../engine/shop.js?v=058a";
 import {starter,farmAction,grow} from "../engine/farming.js?v=053";
 import {graphical} from "../content/maps.js?v=058";import {objects,spicyObject} from "../content/objects.js?v=058";
 import {move,findPath,position,walkable} from "../engine/movement.js?v=058";import {drawWorld} from "./world.js?v=058";

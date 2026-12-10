@@ -274,3 +274,6 @@ Dig up planted crops to recover original seed; restore empty tilled soil to gras
 
 ## 0.6.8c
 Automatic wooden crop labels above sprinkler sections, derived from planted crops within each sprinkler's coverage. Mixed crops label for multiple varieties. No occupied tile or crafting cost.
+
+## 0.6.8d
+Seed season and growth duration labels in backpack and shop; out-of-season planting tools disabled and labelled. Seed purchases remain unrestricted.

@@ -159,3 +159,6 @@ Compost bin converts three matching plant materials into one fertiliser after 24
 
 ## 0.4.2
 Weed clearing, compost bin build and 24h processing, fertiliser crafting and accelerated growth, chamomile infusion crafting. Provisional recipes, costs and effects; knowledge gating pending. Browser testing pending.
+
+## 0.4.2a
+Remove stale compost imports and duplicate UI.

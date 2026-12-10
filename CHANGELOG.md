@@ -175,3 +175,6 @@ Add compost processing, fertiliser and herbal recipes.
 
 ## 0.4.2
 Add compost, fertiliser and herbalism foundation.
+
+## 0.4.2a
+Fix compost startup failure.

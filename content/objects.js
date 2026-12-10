@@ -24,3 +24,5 @@ objects.house.push({id:"bookshelf",name:"Bookshelf",x:4,y:1});
 objects.house=objects.house.filter(o=>o.id!=="bed").map(o=>o.id==="exit"?{...o,x:9,y:15}:o.id==="chest"?{...o,x:16,y:9}:o.id==="workbench"?{...o,x:16,y:11}:o);objects.house.push({id:"stairsUp",name:"Upstairs",x:10,y:2});objects.upstairs=[{id:"stairsDown",name:"Downstairs",x:10,y:2},{id:"bed",name:"Venus's bed",x:2,y:3}];
 
 objects.house.push(kitchen);
+
+objects.storeInterior=[{id:"storeCounter",name:"Shop counter",x:7,y:3},{id:"storeExit",name:"Exit shop",x:7,y:9}];objects.smithInterior=[{id:"smithCounter",name:"Forge counter",x:7,y:3},{id:"smithExit",name:"Exit blacksmith",x:7,y:9}];

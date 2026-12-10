@@ -1,0 +1,29 @@
+{
+  "id": "020-shop-purchase",
+  "time": "22:55",
+  "selected": [
+    "Purchase from the System Shop: 1 × Mystery Seed Packet, 1 × Common Mystery Box, 1 × Basic Animal Care Kit"
+  ],
+  "narration": "You confirm your selection. Three golden lights emerge from the shop window, materialising into neatly wrapped packages.",
+  "dialogue": "Your purchases have been delivered. Open them whenever you are ready, Keeper.",
+  "choices": [
+    "Open the Mystery Seed Packet.",
+    "Open the Common Mystery Box.",
+    "Open the Basic Animal Care Kit.",
+    "Open all three purchased packages.",
+    "Close the System Shop.",
+    "Read another chapter of The Little Poultry Keeper.",
+    "Say goodnight to Spicy.",
+    "Go to bed and save Day 1."
+  ],
+  "effects": {
+    "sp": -105,
+    "packages": 3,
+    "timePaused": true
+  },
+  "prerequisites": [
+    "shop open",
+    "105 SP"
+  ],
+  "recovery": "Original visible narrative transcribed; presentation markup omitted; gameplay metadata normalized."
+}

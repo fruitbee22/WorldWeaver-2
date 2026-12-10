@@ -1,3 +1,4 @@
+import {artefacts} from "./archaeology.js?v=071";
 import {bouquets} from "./bouquets.js?v=070";
 import {patterns} from "./yarn.js?v=069";
 import {insects} from "./insects.js?v=068";
@@ -19,3 +20,4 @@ Object.assign(goods,{mayonnaise:{name:"Mayonnaise",sell:30},berry_preserves:{nam
 goods.bug_net={name:"Bug net",buy:75};for(const [id,v] of Object.entries(insects))goods[id]={name:v.name,sell:v.sell};
 Object.assign(tailorGoods,{yarn:{name:"Yarn",buy:8},crochet_hook:{name:"Crochet hook",buy:35},knitting_needles:{name:"Knitting needles",buy:35}});for(const [id,p] of Object.entries(patterns)){goods[id]={name:p.name,sell:p.sell};tailorGoods[id]={name:p.name,sell:p.sell}}
 for(const [id,p] of Object.entries(bouquets))goods[id]={name:p.name,sell:p.sell};
+goods.trowel={name:"Archaeology trowel",buy:60};for(const [id,p] of Object.entries(artefacts))goods[id]={name:p.name,sell:p.sell};

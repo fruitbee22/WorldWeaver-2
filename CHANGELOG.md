@@ -283,3 +283,6 @@ Six yarn craft patterns, reusable tools, shared home storage materials, yarn XP 
 
 ## 0.7.0
 Five bouquet recipes, flower arranging levels, shared home inventory, sale and shipping support. Menu-based crafting; no decorative placement yet.
+
+## 0.7.1
+Daily area-based excavations, trowel, six hidden artefacts, discovery journal, archaeology XP, sales and shipping. Excavations are menu-based, not map tiles.

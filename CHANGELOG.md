@@ -241,3 +241,6 @@ Named purchasable chickens, individual care and affection, daily egg production,
 
 ## 0.6.2
 Expose existing seasonal clock through calendar, deterministic daily weather, rain-assisted growth and seasonal planting restrictions. Existing planted crops preserved across seasons. No weather graphics yet.
+
+## 0.6.3
+Seasonal terrain palette, autumn/winter tree variants, outdoor lighting, rain/snow particles and rain-darkened soil. Particles update on world redraw.

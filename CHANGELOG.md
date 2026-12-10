@@ -211,3 +211,6 @@ Kitchen interaction at (15,2), seven recipes, Cooking skill unlocks, prepared fo
 
 ## 0.5.5
 Daily gifts for Bram and Fennick, independent preferences and persistent discovery notes. Provisional balancing and generic reactions, no canon changes.
+
+## 0.5.6
+NPC daily routines, overnight absence, blacksmith hours and routine panel. Phase transitions reposition NPCs.

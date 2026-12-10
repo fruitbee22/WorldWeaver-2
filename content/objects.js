@@ -29,3 +29,5 @@ objects.storeInterior=[{id:"storeCounter",name:"Shop counter",x:7,y:3},{id:"stor
 objects.village.find(o=>o.id==="shop").x=10;
 
 for(const id of ["bakery","tailor"])objects[id+"Interior"]=[{id:id+"Counter",name:id==="bakery"?"Bakery counter":"Tailor counter",x:7,y:3},{id:id+"Exit",name:"Exit "+id,x:7,y:9},...(id==="bakery"?[{id:"bakeryRequests",name:"Deliver bakery requests",x:10,y:3}]:[])];
+
+objects.upstairs.push({id:"sewingTable",name:"Sewing table",x:5,y:3});

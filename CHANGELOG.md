@@ -229,3 +229,6 @@ Bakery and tailor interiors, counters, stock and opening hours. Bakery quest del
 
 ## 0.5.8a
 Fix stale shop module cache key causing missing named exports on startup.
+
+## 0.5.9
+Wardrobe, saved outfit selection, upstairs sewing table, Sewing skill and three recipes. Sprite outfit rendering pending.

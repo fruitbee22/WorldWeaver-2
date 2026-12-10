@@ -86,7 +86,7 @@
       "id": "002",
       "time": "06:41–06:53",
       "title": "Floorboard and appraisal",
-      "recovery": "floorboard, appraisal, breakfast and unknown tab transcripts recovered through 06:50; remaining interval pending",
+      "recovery": "complete supplied played transcript for 06:41–06:53",
       "effects": "key flower parchment",
       "prerequisites": [
         "001"
@@ -200,8 +200,52 @@
             "Begin tidying the farmhouse.",
             "Follow the path towards the village road."
           ],
-          "nextChoice": "pending",
+          "nextChoice": "Examine the pressed flower and parchment more closely.",
           "implementationNote": "Preserve optional interaction and visual reaction; do not unlock feature or invent alternate outcomes. Transcript contains player archival instruction, not in-world dialogue."
+        },
+        {
+          "path": "scenes/002-04-the-pressed-flower.md",
+          "time": "06:50–06:53",
+          "status": "complete supplied chunk",
+          "prerequisites": [
+            "scenes/002-03-the-unknown-tab.md",
+            "flower and parchment discovered beneath floorboard"
+          ],
+          "selectedAction": "Examine the pressed flower and parchment more closely.",
+          "provenance": "newly authored flower appraisal according to supplied note",
+          "effects": {
+            "elapsedMinutes": 3,
+            "inventoryDelta": {
+              "Pressed Blue Flower": 1,
+              "Keeper's Parchment": 1
+            },
+            "appraisal": {
+              "item": "Pressed Blue Flower",
+              "species": "Unidentified",
+              "condition": "Delicate",
+              "age": "Unknown",
+              "origin": "Previous Keeper"
+            },
+            "journalUpdate": "The flower found beneath the floorboard remains unidentified. A knowledgeable villager may be able to help.",
+            "endState": {
+              "level": 1,
+              "energy": 100,
+              "gold": 50,
+              "exp": 100,
+              "expToNextLevel": 150,
+              "location": "Farmhouse interior"
+            }
+          },
+          "offeredChoices": [
+            "Inspect the overgrown field.",
+            "Investigate the rustling inside the barn.",
+            "Examine the sealed well.",
+            "Inspect the chicken coop.",
+            "Begin tidying the farmhouse.",
+            "Follow the path towards the village road."
+          ],
+          "nextChoice": "pending",
+          "implementationNote": "Grant both items at this examination, not initial discovery; no identification or quest reward inferred. Development instructions, timing UI and checkpoint link are archival metadata, not in-world dialogue."
         }
       ]
     },

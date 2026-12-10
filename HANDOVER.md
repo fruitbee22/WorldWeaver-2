@@ -129,3 +129,6 @@ Quest foundation: noticeboard and bakery wood delivery (10 wood from Spring 1 na
 
 ## 0.3.7
 Relationship XP, level thresholds 50 then level*100, once-per-day Fennick greeting +5 provisional XP, editable player-to-NPC nickname. Preview expression cycling does not award XP. NPC-to-player nicknames and narrative events pending. Browser tests pending.
+
+## 0.3.8
+Ten crop definitions from Spring 1 save. Seed-specific hotbar, growth and harvest, shop stock except Moonbell, mature crop colors. Prices and growth durations provisional. Legacy plots default turnip. Browser testing pending.

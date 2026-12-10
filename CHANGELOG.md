@@ -145,3 +145,6 @@ Add noticeboard, quest acceptance, progress and delivery.
 
 ## 0.3.7
 Add persistent friendship progression and nicknames.
+
+## 0.3.8
+Add multiple crop varieties and seed selection.

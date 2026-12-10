@@ -1,3 +1,4 @@
+import {meals} from "./cooking.js?v=054";
 import {crops} from "../content/crops.js?v=038";
 export const goods={wood:{name:'Wood',sell:4},berries:{name:'Berries',sell:8},herbs:{name:'Herbs',sell:10},stone:{name:'Stone',sell:3},copper_ore:{name:'Copper ore',sell:12},iron_ore:{name:'Iron ore',sell:25},pond_carp:{name:"Pond carp",sell:18},perch:{name:"Perch",sell:30},golden_carp:{name:"Golden carp",sell:80},turnip_seed:{name:"Turnip seeds",buy:5},turnip:{name:"Turnip",sell:12}};
 export function wallet(s){return s.gold===undefined?{...s,gold:50}:s}
@@ -6,3 +7,5 @@ export function trade(s,id,kind,n=1){s=wallet(s);if(s.location!=="village")throw
 for(const [id,c] of Object.entries(crops)){if(c.buy)goods[id+"_seed"]={name:c.name+" seeds",buy:c.buy};if(c.sell)goods[id]={name:c.name,sell:c.sell}}
 
 goods.chicken_feed={name:"Chicken feed",buy:3};goods.egg={name:"Egg",sell:10};
+
+for(const [id,m] of Object.entries(meals))goods[id]={name:m.name,sell:m.sell};

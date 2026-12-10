@@ -165,3 +165,6 @@ Remove stale compost imports and duplicate UI.
 
 ## 0.4.3
 Bookshelf at house (4,1), reading progress, 10min/page, recipe unlocks. All text provisional test content, not original narrative; borrowing pending. Browser pending.
+
+## 0.4.3a
+Draw bookshelf at existing interaction tile (4,1). Browser verification pending.

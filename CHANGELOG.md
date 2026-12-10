@@ -181,3 +181,6 @@ Fix compost startup failure.
 
 ## 0.4.3
 Add reading and recipe knowledge.
+
+## 0.4.3a
+Add missing bookshelf artwork.

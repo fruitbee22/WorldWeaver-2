@@ -244,7 +244,7 @@
             "Begin tidying the farmhouse.",
             "Follow the path towards the village road."
           ],
-          "nextChoice": "pending",
+          "nextChoice": "Inspect the overgrown field.",
           "implementationNote": "Grant both items at this examination, not initial discovery; no identification or quest reward inferred. Development instructions, timing UI and checkpoint link are archival metadata, not in-world dialogue."
         }
       ]
@@ -253,12 +253,74 @@
       "id": "003",
       "time": "06:53–07:43",
       "title": "Field barn well coop",
-      "recovery": "original archive partial; played transcript pending",
+      "recovery": "North Field inspection recovered through 07:03; subsequent selected action outcomes pending",
       "effects": "discoveries",
       "prerequisites": [
         "002"
       ],
-      "note": "Chronological played route only; alternate branches pending."
+      "note": "Chronological played route only; alternate branches pending.",
+      "transcripts": [
+        {
+          "path": "scenes/003-01-the-overgrown-field.md",
+          "time": "06:53–07:03",
+          "status": "complete supplied chunk",
+          "prerequisites": [
+            "002",
+            "Inspect the overgrown field."
+          ],
+          "effects": {
+            "elapsedMinutes": 10,
+            "soilScan": {
+              "quality": "Good (neglected)",
+              "weeds": "Heavy",
+              "rocks": "Light",
+              "potentialTiles": 24,
+              "clearedTiles": 0
+            },
+            "discoveries": [
+              "hare",
+              "wild chamomile",
+              "old tree stump near northern fence",
+              "partially collapsed eastern boundary wall"
+            ],
+            "journalUpdate": {
+              "entry": "North Field",
+              "text": "Fertile but neglected soil. Approximately 24 planting tiles available after clearing."
+            },
+            "activeQuest": "First Steps",
+            "seedsAvailable": 6,
+            "inventoryDelta": {},
+            "endState": {
+              "level": 1,
+              "energy": 100,
+              "gold": 50,
+              "exp": 100,
+              "expToNextLevel": 150,
+              "location": "North Field"
+            }
+          },
+          "offeredChoices": [
+            "Begin clearing six planting tiles.",
+            "Gather the wild chamomile.",
+            "Investigate the old tree stump.",
+            "Inspect the eastern boundary wall.",
+            "Examine the starter seed pouch.",
+            "Watch the hare quietly.",
+            "Investigate the barn.",
+            "Examine the sealed well.",
+            "Inspect the chicken coop.",
+            "Follow the path towards the village."
+          ],
+          "selectedActionOrder": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "outcomes": "pending",
+          "implementationNote": "Tile layout illustrative; no exact coordinates supplied. Inspection does not clear land, gather items or complete quest."
+        }
+      ]
     },
     {
       "id": "004",

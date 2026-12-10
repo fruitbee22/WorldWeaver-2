@@ -35,3 +35,4 @@ objects.upstairs.push({id:"sewingTable",name:"Sewing table",x:5,y:3});
 objects.coop.push({id:"flock",name:"Chicken care",x:2,y:2});
 
 objects.house.push({id:"artisanStation",name:"Artisan station",x:15,y:12});
+objects.farm.push({id:"shippingBin",name:"Shipping bin",x:8,y:8});

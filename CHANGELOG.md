@@ -250,3 +250,6 @@ Craftable mayonnaise maker and preserves jar, farmhouse artisan station, persist
 
 ## 0.6.4a
 Shared farmhouse storage access on both floors, automatic backpack-first material consumption for crafting, cooking, sewing and artisan machines, combined recipe counts and wardrobe access.
+
+## 0.6.5
+Farm shipping bin, reversible queued sales, overnight settlement and last shipment receipt. Uses general store sell prices.

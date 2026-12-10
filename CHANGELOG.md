@@ -256,3 +256,6 @@ Farm shipping bin, reversible queued sales, overnight settlement and last shipme
 
 ## 0.6.5a
 Closed shop modal with opening hours and current in-game time for all four shops.
+
+## 0.6.6
+Craftable basic and quality sprinklers, reusable placement on empty grass, automatic crop watering and wet soil visuals. Coverage is evaluated continuously rather than only at dawn.

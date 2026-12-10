@@ -150,3 +150,6 @@ Align barn/coop doors to south edge, whole building tap hitboxes, prioritize obj
 
 ## 0.4.1
 Inspection registry, proximity validation, persistent discovery journal, well/pantry/stalls. Descriptions and positions provisional; no canonical clue rewards or hidden outcomes implemented. Browser testing pending.
+
+## 0.4.1a
+Enlarge well art and tap hitbox; retain original inspection coordinates. Browser verification pending.

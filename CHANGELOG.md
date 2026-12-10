@@ -166,3 +166,6 @@ Fix animal building entry interactions.
 
 ## 0.4.1
 Add object inspection and discovery journal.
+
+## 0.4.1a
+Make old well visible and easier to interact with.

@@ -271,3 +271,6 @@ Sleep before 8 AM wakes on the same calendar date; later sleep wakes next date. 
 
 ## 0.6.8b
 Dig up planted crops to recover original seed; restore empty tilled soil to grass. Both take five minutes, no materials or XP. Existing sprinkler placement supported.
+
+## 0.6.8c
+Automatic wooden crop labels above sprinkler sections, derived from planted crops within each sprinkler's coverage. Mixed crops label for multiple varieties. No occupied tile or crafting cost.

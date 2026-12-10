@@ -232,3 +232,6 @@ Fix stale shop module cache key causing missing named exports on startup.
 
 ## 0.5.9
 Wardrobe, saved outfit selection, upstairs sewing table, Sewing skill and three recipes. Sprite outfit rendering pending.
+
+## 0.6.0
+Farmhouse chest with searchable sorted inventory, deposit and withdraw 1/5/all, saved storage and equipped garment protection.

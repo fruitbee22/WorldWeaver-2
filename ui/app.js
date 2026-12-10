@@ -1,4 +1,5 @@
-import {ship,shippingTotal,settleShipping} from "../engine/shipping.js?v=065";
+import {insects,sightings,catchBug} from "../engine/insects.js?v=068";
+import {ship,shippingTotal,settleShipping} from "../engine/shipping.js?v=068";
 import {available,atHome} from "../engine/home-inventory.js?v=067";
 import {machines,now,install,process,collect} from "../engine/artisan.js?v=064a";
 import {weather} from "../engine/weather.js?v=062";import {calendar} from "../engine/clock.js";
@@ -21,11 +22,11 @@ import {nearbyGather,gather} from "../engine/gathering.js?v=053";
 import {nearbyRock,mine} from "../engine/mining.js?v=053";
 import {canFish,finishFishing} from "../engine/fishing.js?v=035";
 import {weekday,marketOpen,stall,marketGoods,marketTrade} from "../engine/market.js?v=023";
-import {renderInventory} from "./inventory.js?v=066";
+import {renderInventory} from "./inventory.js?v=068";
 import {npcs,tickNPC,facePlayer,syncRoutines,routine} from "../content/npcs.js?v=056";
 import {showPortrait} from "../content/portraits.js?v=018";
 import {exits} from "../content/town.js?v=032";
-import {wallet,trade,goods,bakeryGoods,tailorGoods} from "../engine/shop.js?v=064";
+import {wallet,trade,goods,bakeryGoods,tailorGoods} from "../engine/shop.js?v=068";
 import {starter,farmAction,grow} from "../engine/farming.js?v=066";
 import {graphical} from "../content/maps.js?v=058";import {objects,spicyObject} from "../content/objects.js?v=065";
 import {move,findPath,position,walkable} from "../engine/movement.js?v=058";import {drawWorld} from "./world.js?v=066";
@@ -106,3 +107,4 @@ function showShipping(){const root=el("shippingitems");root.replaceChildren();el
 
 function closedShop(name,hours){stopWalk();el("closedtitle").textContent=name+" is closed";el("closedhours").textContent="Opening hours: "+hours;el("closedtime").textContent=formatClock(state.clock);if(!el("closeddialog").open)el("closeddialog").showModal()}el("closedok").onclick=()=>el("closeddialog").close();
 const leisureActivities=[{name:"Read a book",minutes:30,places:["house","upstairs"]},{name:"Relax with a cup of tea",minutes:20,places:["house"]},{name:"Take a relaxing stroll",minutes:30,places:["farm","village","park","residential"]},{name:"Watch the pond",minutes:45,places:["park"]},{name:"Write in your journal",minutes:30,places:["house","upstairs"]},{name:"Wait",minutes:15},{name:"Wait",minutes:60}];function showLeisure(){const root=el("leisurelist");root.replaceChildren();for(const a of leisureActivities.filter(a=>!a.places||a.places.includes(state.location))){const b=document.createElement("button");b.textContent=a.name+" · "+a.minutes+" min";b.disabled=state.clock.minute+a.minutes>=1440;b.onclick=()=>{run(()=>{state={...state,clock:advance(state.clock,a.minutes)};el("message").textContent=a.name+" — "+a.minutes+" minutes passed."});showLeisure()};root.append(b)}if(!el("leisuredialog").open)el("leisuredialog").showModal()}el("leisureopen").onclick=()=>{stopWalk();showLeisure()};el("leisureclose").onclick=()=>el("leisuredialog").close();
+function showBugs(){const root=el("buglist");root.replaceChildren();const found=sightings(state);const p=document.createElement("p");p.textContent=!state.inventory.bug_net?"Buy a bug net at the general store (75g).":found.length?"Insects nearby — choose one to catch (10 min).":"No insects nearby right now. Try another area or time.";root.append(p);for(const [id,v] of found){const b=document.createElement("button");b.textContent="Catch "+v.name;b.onclick=()=>{run(()=>{state=catchBug(state,id);el("message").textContent="Caught "+v.name+"!"});showBugs()};root.append(b)}const j=el("bugjournal");j.replaceChildren();for(const [id,v] of Object.entries(insects)){const row=document.createElement("p");row.textContent=state.insectJournal?.[id]?v.name+" · caught "+state.insectJournal[id]:"??? · undiscovered";j.append(row)}if(!el("bugdialog").open)el("bugdialog").showModal()}el("bugopen").onclick=()=>{stopWalk();showBugs()};el("bugclose").onclick=()=>el("bugdialog").close();

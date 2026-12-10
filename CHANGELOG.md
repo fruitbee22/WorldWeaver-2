@@ -262,3 +262,6 @@ Craftable basic and quality sprinklers, reusable placement on empty grass, autom
 
 ## 0.6.7
 Backpack sorting by name, quantity or seed grouping; location-specific leisure and wait actions. No capacity restriction or new minigames yet. Leisure cannot cross midnight.
+
+## 0.6.8
+Seven seasonal insects, 75g net, location/time/weather sightings, repeatable daily catching and persistent discovery journal. Menu-based catching, no roaming sprites or reflex minigame yet.

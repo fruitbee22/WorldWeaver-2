@@ -293,3 +293,7 @@ Museum collection menu, 16 unique donations, hidden discoveries, village donatio
 
 ## 0.7.3
 Outdoor terrain art pass: deterministic seasonal grass texture, varied dirt paths, irregular visual edges, small flowers and tree canopy layering. Existing maps, collision and save coordinates unchanged. Browser verification pending.
+
+
+## 0.7.4
+Park pond visual overhaul: textured blue water, irregular shore pixels, reeds, lily pads and south-bank wooden boardwalk on existing path. No collision or fishing changes. New rivers and crossing bridges deferred. Browser verification pending.

@@ -184,3 +184,7 @@ Two 20x16 farmhouse floors with stairs, bedroom sleep, existing ground floor int
 
 ## 0.7.3
 Visual terrain overhaul only; no crop or sprinkler relocation. New ui/terrain.js, outdoor ground pass and separate tree pass. Existing custom spring grass blended into seasonal terrain. Museum remains in code; physical museum deferred. v0.7.2 Pages deployment was queued after failure; v0.7.3 browser and automated tests unverified. Next: water and bridges after checking map/save constraints.
+
+
+## 0.7.4
+New ui/water.js draws existing park pond Q tiles and boardwalk on existing P tiles. No map geometry, collision, fishing or save changes. Farm rivers and actual crossing bridges deferred until layout pass. Browser and automated tests pending.

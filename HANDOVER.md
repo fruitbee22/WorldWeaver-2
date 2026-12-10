@@ -144,3 +144,6 @@ Expand farm to 48x40, preserve old interior coordinates and animal buildings, mo
 
 ## 0.4.0
 Spicy in barn, daily care, trust, egg production at sleep, move to restored coop at trust 3. Provisional mechanics and prices; narrative discovery, incubation and other chickens pending. Browser testing pending.
+
+## 0.4.0a
+Align barn/coop doors to south edge, whole building tap hitboxes, prioritize object interaction over farm tools. Browser confirmation pending.

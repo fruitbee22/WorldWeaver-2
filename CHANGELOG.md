@@ -160,3 +160,6 @@ Expand farm area without relocating crops or buildings.
 
 ## 0.4.0
 Add Spicy and daily chicken care.
+
+## 0.4.0a
+Fix animal building entry interactions.

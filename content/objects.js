@@ -26,3 +26,4 @@ objects.house=objects.house.filter(o=>o.id!=="bed").map(o=>o.id==="exit"?{...o,x
 objects.house.push(kitchen);
 
 objects.storeInterior=[{id:"storeCounter",name:"Shop counter",x:7,y:3},{id:"storeExit",name:"Exit shop",x:7,y:9}];objects.smithInterior=[{id:"smithCounter",name:"Forge counter",x:7,y:3},{id:"smithExit",name:"Exit blacksmith",x:7,y:9}];
+objects.village.find(o=>o.id==="shop").x=10;

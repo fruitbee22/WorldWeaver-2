@@ -289,3 +289,7 @@ Daily area-based excavations, trowel, six hidden artefacts, discovery journal, a
 
 ## 0.7.2
 Museum collection menu, 16 unique donations, hidden discoveries, village donation hours and automatic gold milestones. Physical museum building pending.
+
+
+## 0.7.3
+Outdoor terrain art pass: deterministic seasonal grass texture, varied dirt paths, irregular visual edges, small flowers and tree canopy layering. Existing maps, collision and save coordinates unchanged. Browser verification pending.

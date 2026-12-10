@@ -86,7 +86,7 @@
       "id": "002",
       "time": "06:41–06:53",
       "title": "Floorboard and appraisal",
-      "recovery": "floorboard transcript recovered; appraisal and apple outcomes pending",
+      "recovery": "floorboard, appraisal and breakfast transcripts recovered through 06:49; remaining interval pending",
       "effects": "key flower parchment",
       "prerequisites": [
         "001"
@@ -116,7 +116,47 @@
             4,
             8
           ],
-          "outcomes": "pending"
+          "outcomes": "recorded in scenes/002-02-appraisal-and-breakfast.md"
+        },
+        {
+          "path": "scenes/002-02-appraisal-and-breakfast.md",
+          "time": "06:46–06:49",
+          "status": "complete supplied chunk",
+          "prerequisites": [
+            "scenes/002-01-under-the-floorboard.md"
+          ],
+          "selectedActionOrder": [
+            4,
+            8
+          ],
+          "provenance": "supplied narrative development; appraisal newly authored according to transcript note",
+          "effects": {
+            "appraisal": {
+              "item": "Brass Key",
+              "material": "Brass",
+              "condition": "Tarnished",
+              "lock": "Unknown",
+              "status": "Incomplete"
+            },
+            "inventoryDelta": {
+              "Dried Apple": -1
+            },
+            "driedAppleRemaining": 2,
+            "nominalEnergyGain": 5,
+            "actualEnergyGain": 0,
+            "elapsedMinutes": 3,
+            "endState": {
+              "level": 1,
+              "energy": 100,
+              "gold": 50,
+              "exp": 100,
+              "expToNextLevel": 150,
+              "activeQuest": "First Steps",
+              "relationships": "None",
+              "location": "Farmhouse interior"
+            }
+          },
+          "nextChoice": "pending"
         }
       ]
     },

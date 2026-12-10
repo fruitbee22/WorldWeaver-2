@@ -126,3 +126,6 @@ Independent skill XP for farming, fishing, gathering, mining and crafting. Husba
 
 ## 0.3.6
 Quest foundation: noticeboard and bakery wood delivery (10 wood from Spring 1 narrative; provisional 40g/20XP reward). Other requests pending verified requirements. Browser tests pending.
+
+## 0.3.7
+Relationship XP, level thresholds 50 then level*100, once-per-day Fennick greeting +5 provisional XP, editable player-to-NPC nickname. Preview expression cycling does not award XP. NPC-to-player nicknames and narrative events pending. Browser tests pending.

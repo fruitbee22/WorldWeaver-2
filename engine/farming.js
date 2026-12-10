@@ -1,6 +1,6 @@
 import {crops,cropOf} from "../content/crops.js?v=038";
 import {gainSkill} from "./skills.js?v=035";
-import {advance} from "./clock.js";import {mapFor} from "../content/maps.js?v=039a";import {position} from "./movement.js?v=039a";import {gainXP} from "./player.js";
+import {advance} from "./clock.js";import {mapFor} from "../content/maps.js?v=039b";import {position} from "./movement.js?v=039b";import {gainXP} from "./player.js";
 export function starter(s){return s.flags.farmStarter?s:{...s,flags:{...s.flags,farmStarter:true},inventory:{...s.inventory,turnip_seed:(s.inventory.turnip_seed??0)+10},plots:s.plots??{}}}
 export function farmAction(s,x,y,action){const p=position(s);if(s.location!=="farm"||mapFor(s)[y]?.[x]!=="G"||Math.abs(p.x-x)+Math.abs(p.y-y)>1)throw Error("Stand beside a grass tile.");const key=x+","+y,old=s.plots?.[key],plots={...s.plots},inventory={...s.inventory};let cost=5;
 if(action==="hoe"){if(old)throw Error("Already tilled.");plots[key]={growth:0,seed:false,watered:-1};}

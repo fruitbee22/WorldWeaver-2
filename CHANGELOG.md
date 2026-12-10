@@ -154,3 +154,6 @@ Add barn and repairable chicken coop.
 
 ## 0.3.9a
 Relocate animal buildings away from existing northern crops.
+
+## 0.3.9b
+Expand farm area without relocating crops or buildings.

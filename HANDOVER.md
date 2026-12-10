@@ -117,3 +117,6 @@ Three peaceful mine floors connected to north park gate; six daily nodes each, d
 
 ## 0.3.3
 Farmhouse workbench at 9,2 with four material-processing recipes, 10 minutes and 5 XP each. Bars use temporary workbench recipes pending furnace. Runtime tests pending.
+
+## 0.3.4
+System modal foundation based on dialogue-dev Spring 1 save edc06167. Status, six skill placeholders, quest/relationship views, journal pointer, level 2 shop gate. No narrative save import, skill progression or quest logic yet. Time-only engine retained. Browser testing pending.

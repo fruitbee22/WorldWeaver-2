@@ -133,3 +133,6 @@ Add three explorable mine floors.
 
 ## 0.3.3
 Add farmhouse crafting popup and material recipes.
+
+## 0.3.4
+Add System interface foundation.

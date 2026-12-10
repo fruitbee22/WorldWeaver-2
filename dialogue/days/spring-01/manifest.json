@@ -1,0 +1,251 @@
+{
+  "status": "partial recovery; not ready for complete dialogue integration",
+  "order": [
+    {
+      "id": "001",
+      "time": "06:12–06:41",
+      "title": "Awakening and farmhouse",
+      "recovery": "original archive exists; played transcript pending",
+      "effects": "starter quest and items",
+      "prerequisites": [
+        "new game"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "002",
+      "time": "06:41–06:53",
+      "title": "Floorboard and appraisal",
+      "recovery": "pending",
+      "effects": "key flower parchment",
+      "prerequisites": [
+        "001"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "003",
+      "time": "06:53–07:43",
+      "title": "Field barn well coop",
+      "recovery": "original archive partial; played transcript pending",
+      "effects": "discoveries",
+      "prerequisites": [
+        "002"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "004",
+      "time": "07:43–09:53",
+      "title": "Hen and farm preparation",
+      "recovery": "pending",
+      "effects": "trust materials six tiles",
+      "prerequisites": [
+        "003"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "005",
+      "time": "09:53–11:03",
+      "title": "Feed plant gather rest",
+      "recovery": "pending",
+      "effects": "level2",
+      "prerequisites": [
+        "004"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "006",
+      "time": "11:03–11:38",
+      "title": "Shop water trust",
+      "recovery": "pending",
+      "effects": "shop and trust milestone",
+      "prerequisites": [
+        "005"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "007",
+      "time": "11:38–12:58",
+      "title": "Stream and farmhouse",
+      "recovery": "pending",
+      "effects": "materials and key reaction",
+      "prerequisites": [
+        "006"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "008",
+      "time": "12:58–13:23",
+      "title": "Children",
+      "recovery": "original archive differs; played transcript pending",
+      "effects": "introductions",
+      "prerequisites": [
+        "007"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "009",
+      "time": "13:23–14:08",
+      "title": "Tour and field guide",
+      "recovery": "pending",
+      "effects": "quests",
+      "prerequisites": [
+        "008"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "010",
+      "time": "14:08–14:13",
+      "title": "Noticeboard",
+      "recovery": "pending",
+      "effects": "requests",
+      "prerequisites": [
+        "009"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "011",
+      "time": "14:13–14:55",
+      "title": "Bram",
+      "recovery": "pending",
+      "effects": "hammer tutorial trade",
+      "prerequisites": [
+        "010"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "012",
+      "time": "14:55–15:03",
+      "title": "Mabel",
+      "recovery": "pending",
+      "effects": "wood delivery",
+      "prerequisites": [
+        "011"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "013",
+      "time": "15:03–15:55",
+      "title": "Odda",
+      "recovery": "pending",
+      "effects": "herbalism and seeds",
+      "prerequisites": [
+        "012"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "014",
+      "time": "15:55–16:55",
+      "title": "Fennick",
+      "recovery": "pending",
+      "effects": "trade cards nicknames",
+      "prerequisites": [
+        "013"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "015",
+      "time": "16:55–17:25",
+      "title": "Torren",
+      "recovery": "pending",
+      "effects": "registration",
+      "prerequisites": [
+        "014"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "016",
+      "time": "17:25–18:15",
+      "title": "Nettie",
+      "recovery": "pending",
+      "effects": "Keeper identity book recipes",
+      "prerequisites": [
+        "015"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "017",
+      "time": "18:15–19:00",
+      "title": "Reedbank and return",
+      "recovery": "pending",
+      "effects": "scarf and herbs",
+      "prerequisites": [
+        "016"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "018",
+      "time": "19:00–22:45",
+      "title": "Evening farm and reading",
+      "recovery": "pending transcription",
+      "effects": "coop crops compost hearth",
+      "prerequisites": [
+        "017"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "019",
+      "time": "22:45–22:55",
+      "title": "Well and shop",
+      "recovery": "pending transcription",
+      "effects": "engraving",
+      "prerequisites": [
+        "018"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "020",
+      "time": "22:55",
+      "title": "Shop purchase",
+      "recovery": "scenes/020-shop-purchase.json",
+      "effects": "105 SP spent",
+      "prerequisites": [
+        "019"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "021",
+      "time": "22:55",
+      "title": "Packages",
+      "recovery": "scenes/021-package-opening.json",
+      "effects": "loot once",
+      "prerequisites": [
+        "020"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    },
+    {
+      "id": "022",
+      "time": "22:55–23:35",
+      "title": "Bedtime",
+      "recovery": "scenes/022-bedtime.json",
+      "effects": "book completion and day end",
+      "prerequisites": [
+        "021"
+      ],
+      "note": "Chronological played route only; alternate branches pending."
+    }
+  ],
+  "originalArchive": "../../archive/original/",
+  "save": "save.json",
+  "summary": "003-day-complete.md",
+  "warning": "Pending entries are placeholders, not playable scenes. Do not substitute archive dialogue for played canon without review."
+}

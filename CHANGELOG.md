@@ -286,3 +286,6 @@ Five bouquet recipes, flower arranging levels, shared home inventory, sale and s
 
 ## 0.7.1
 Daily area-based excavations, trowel, six hidden artefacts, discovery journal, archaeology XP, sales and shipping. Excavations are menu-based, not map tiles.
+
+## 0.7.2
+Museum collection menu, 16 unique donations, hidden discoveries, village donation hours and automatic gold milestones. Physical museum building pending.

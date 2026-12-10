@@ -1,7 +1,8 @@
+import {bouquets,flowerLevel,canArrange,arrange} from "../engine/bouquets.js?v=070";
 import {patterns,yarnLevel,canMake,makeYarn} from "../engine/yarn.js?v=069";
 import {crops as seedCrops,cropSeasons as seedSeasons} from "../content/crops.js?v=068d";
 import {insects,sightings,catchBug} from "../engine/insects.js?v=068";
-import {ship,shippingTotal,settleShipping} from "../engine/shipping.js?v=069";
+import {ship,shippingTotal,settleShipping} from "../engine/shipping.js?v=070";
 import {available,atHome} from "../engine/home-inventory.js?v=068d";
 import {machines,now,install,process,collect} from "../engine/artisan.js?v=064a";
 import {weather} from "../engine/weather.js?v=062";import {calendar} from "../engine/clock.js";
@@ -28,7 +29,7 @@ import {renderInventory} from "./inventory.js?v=068d";
 import {npcs,tickNPC,facePlayer,syncRoutines,routine} from "../content/npcs.js?v=056";
 import {showPortrait} from "../content/portraits.js?v=018";
 import {exits} from "../content/town.js?v=032";
-import {wallet,trade,goods,bakeryGoods,tailorGoods} from "../engine/shop.js?v=069";
+import {wallet,trade,goods,bakeryGoods,tailorGoods} from "../engine/shop.js?v=070";
 import {starter,farmAction,grow} from "../engine/farming.js?v=068b";
 import {graphical} from "../content/maps.js?v=058";import {objects,spicyObject} from "../content/objects.js?v=065";
 import {move,findPath,position,walkable} from "../engine/movement.js?v=058";import {drawWorld} from "./world.js?v=068c";
@@ -112,3 +113,4 @@ const leisureActivities=[{name:"Read a book",minutes:30,places:["house","upstair
 function showBugs(){const root=el("buglist");root.replaceChildren();const found=sightings(state);const p=document.createElement("p");p.textContent=!state.inventory.bug_net?"Buy a bug net at the general store (75g).":found.length?"Insects nearby — choose one to catch (10 min).":"No insects nearby right now. Try another area or time.";root.append(p);for(const [id,v] of found){const b=document.createElement("button");b.textContent="Catch "+v.name;b.onclick=()=>{run(()=>{state=catchBug(state,id);el("message").textContent="Caught "+v.name+"!"});showBugs()};root.append(b)}const j=el("bugjournal");j.replaceChildren();for(const [id,v] of Object.entries(insects)){const row=document.createElement("p");row.textContent=state.insectJournal?.[id]?v.name+" · caught "+state.insectJournal[id]:"??? · undiscovered";j.append(row)}if(!el("bugdialog").open)el("bugdialog").showModal()}el("bugopen").onclick=()=>{stopWalk();showBugs()};el("bugclose").onclick=()=>el("bugdialog").close();
 function overnight(s){const early=s.clock.minute<480,day=s.clock.day+(early?0:1);let next=s;if(s.lastMorning!==day){const previous={...s,clock:{day:day-1,minute:1439}};next=settleShipping(grow(animalDay(previous)));next={...next,clock:s.clock,lastMorning:day}}return {...sleep({...next,location:"farm"}),location:s.location}}
 function showYarn(){const root=el("yarnlist");root.replaceChildren();el("yarnstatus").textContent="Yarn craft level "+yarnLevel(state)+" · "+available(state,"yarn")+" yarn available"+(atHome(state)?"":" · Return home to craft");for(const [id,p] of Object.entries(patterns)){const row=document.createElement("section"),label=document.createElement("p"),b=document.createElement("button");label.textContent=p.name+" · "+p.yarn+" yarn · "+p.minutes+" min · Level "+p.level+" · "+p.sell+"g";b.textContent="Make";b.disabled=!canMake(state,id);b.onclick=()=>{run(()=>{state=makeYarn(state,id);el("message").textContent="Finished "+p.name+"!"});showYarn()};row.append(label,b);root.append(row)}if(!el("yarndialog").open)el("yarndialog").showModal()}el("yarnopen").onclick=()=>{stopWalk();showYarn()};el("yarnclose").onclick=()=>el("yarndialog").close();
+function showFlowers(){const root=el("flowerlist");root.replaceChildren();el("flowerstatus").textContent="Flower arranging level "+flowerLevel(state)+(atHome(state)?"":" · Return home to arrange");for(const [id,p] of Object.entries(bouquets)){const row=document.createElement("section"),label=document.createElement("p"),b=document.createElement("button");label.textContent=p.name+" · "+Object.entries(p.needs).map(([k,n])=>k+" "+available(state,k)+"/"+n).join(", ")+" · "+p.minutes+" min · Level "+p.level+" · "+p.sell+"g";b.textContent="Arrange";b.disabled=!canArrange(state,id);b.onclick=()=>{run(()=>{state=arrange(state,id);el("message").textContent="Finished "+p.name+"!"});showFlowers()};row.append(label,b);root.append(row)}if(!el("flowerdialog").open)el("flowerdialog").showModal()}el("floweropen").onclick=()=>{stopWalk();showFlowers()};el("flowerclose").onclick=()=>el("flowerdialog").close();

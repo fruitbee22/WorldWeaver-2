@@ -280,3 +280,6 @@ Seed season and growth duration labels in backpack and shop; out-of-season plant
 
 ## 0.6.9
 Six yarn craft patterns, reusable tools, shared home storage materials, yarn XP and unlock levels, sale and shipping support. Menu-based crafting; no stitch minigame or equippable garments yet.
+
+## 0.7.0
+Five bouquet recipes, flower arranging levels, shared home inventory, sale and shipping support. Menu-based crafting; no decorative placement yet.

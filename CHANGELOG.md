@@ -247,3 +247,6 @@ Seasonal terrain palette, autumn/winter tree variants, outdoor lighting, rain/sn
 
 ## 0.6.4
 Craftable mayonnaise maker and preserves jar, farmhouse artisan station, persistent processing timers and saleable outputs. Fixed workbench proximity to current farmhouse layout.
+
+## 0.6.4a
+Shared farmhouse storage access on both floors, automatic backpack-first material consumption for crafting, cooking, sewing and artisan machines, combined recipe counts and wardrobe access.

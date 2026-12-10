@@ -13,3 +13,5 @@ objects.farm.push({id:"barnDoor",name:"Barn door",x:13,y:22},{id:"coopDoor",name
 export const spicyObject={id:"spicy",name:"Spicy",x:4,y:4};
 
 for(const [id,o] of Object.entries(inspectables))objects[o.location].push({...o,id,inspectable:true});
+
+objects.farm.push({id:"compost",name:"Compost bin",x:12,y:12});

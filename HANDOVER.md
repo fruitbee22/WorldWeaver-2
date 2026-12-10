@@ -153,3 +153,6 @@ Inspection registry, proximity validation, persistent discovery journal, well/pa
 
 ## 0.4.1a
 Enlarge well art and tap hitbox; retain original inspection coordinates. Browser verification pending.
+
+## 0.4.2
+Compost bin converts three matching plant materials into one fertiliser after 24 in-game hours. Fertiliser adds one extra growth step at next watered sleep. Workbench herbal recipes chamomile infusion and mint tea. Provisional recipes, free bin, no consumption effects or knowledge gating yet. Browser testing pending.

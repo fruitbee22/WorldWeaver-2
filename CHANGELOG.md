@@ -169,3 +169,6 @@ Add object inspection and discovery journal.
 
 ## 0.4.1a
 Make old well visible and easier to interact with.
+
+## 0.4.2
+Add compost processing, fertiliser and herbal recipes.

@@ -199,3 +199,6 @@ Fix low contrast System shop item labels.
 
 ## 0.5.1
 Expand farmhouse into multiple rooms and upstairs.
+
+## 0.5.2
+Add Bram NPC with independent patrol, sprite and noncanon test dialogue. Portraits pending.

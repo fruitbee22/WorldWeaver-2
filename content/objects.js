@@ -6,3 +6,5 @@ objects.village.push(testNPC);
 objects.house.push({id:"workbench",name:"Workbench",x:9,y:2});
 
 objects.village.push({id:"noticeboard",name:"Village noticeboard",x:18,y:15});
+
+objects.farm.push({id:"barnDoor",name:"Barn door",x:18,y:7},{id:"coopDoor",name:"Chicken coop",x:27,y:7});objects.barn=[{id:"barnExit",name:"Exit barn",x:6,y:9}];objects.coop=[{id:"coopExit",name:"Exit coop",x:4,y:6}];

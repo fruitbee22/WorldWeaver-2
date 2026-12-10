@@ -132,3 +132,6 @@ Relationship XP, level thresholds 50 then level*100, once-per-day Fennick greeti
 
 ## 0.3.8
 Ten crop definitions from Spring 1 save. Seed-specific hotbar, growth and harvest, shop stock except Moonbell, mature crop colors. Prices and growth durations provisional. Legacy plots default turnip. Browser testing pending.
+
+## 0.3.9
+Barn and coop exterior/interior maps, door interactions, persistent coop restoration. Provisional repair cost 10 wood/5 stone, 30 minutes, 25 Construction XP. Capacity 4; animals pending. Existing plots beneath new footprints may be inaccessible. Browser testing pending.

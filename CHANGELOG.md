@@ -148,3 +148,6 @@ Add persistent friendship progression and nicknames.
 
 ## 0.3.8
 Add multiple crop varieties and seed selection.
+
+## 0.3.9
+Add barn and repairable chicken coop.

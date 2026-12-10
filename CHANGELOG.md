@@ -136,3 +136,6 @@ Add farmhouse crafting popup and material recipes.
 
 ## 0.3.4
 Add System interface foundation.
+
+## 0.3.5
+Add independent skill progression.

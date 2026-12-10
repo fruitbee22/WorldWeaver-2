@@ -120,3 +120,6 @@ Farmhouse workbench at 9,2 with four material-processing recipes, 10 minutes and
 
 ## 0.3.4
 System modal foundation based on dialogue-dev Spring 1 save edc06167. Status, six skill placeholders, quest/relationship views, journal pointer, level 2 shop gate. No narrative save import, skill progression or quest logic yet. Time-only engine retained. Browser testing pending.
+
+## 0.3.5
+Independent skill XP for farming, fishing, gathering, mining and crafting. Husbandry and herbalism await mechanics. Threshold level*100, provisional awards. Existing saves default to level 1. Runtime tests pending.

@@ -1,0 +1,65 @@
+{
+  "id": "022-bedtime",
+  "time": "22:55–23:35",
+  "selected": [
+    "Close the System interface.",
+    "Appraise the Moonbell Seeds further.",
+    "Read Chapter II — Feeding and Water.",
+    "Read Chapter III — Eggs and Incubation.",
+    "Read Chapter IV — Raising Chicks.",
+    "Say goodnight to Spicy.",
+    "Go to bed, finish Day 1 and save all development progress to GitHub."
+  ],
+  "narration": [
+    "You close the System interface and carefully examine the rare seed.",
+    "It's small and silvery blue, with a delicate crescent-shaped marking along its surface.",
+    "You activate Appraisal.",
+    "You carefully return the seed to its envelope. It would be a shame to waste your only specimen.",
+    "You settle beneath the patchwork quilt and open Nettie's book.",
+    "Spicy's eggs may already have been incubating for several days before you arrived. Their precise hatch date remains unknown.",
+    "You make one final visit to the barn.",
+    "Spicy is tucked comfortably into her nest, her feathers fluffed around her three eggs.",
+    "\"Goodnight, Spicy.\"",
+    "She opens one eye.",
+    "Brrrp.",
+    "Then she settles again.",
+    "You quietly close the barn door and return to the farmhouse.",
+    "You climb into bed and pull the patchwork quilt over yourself.",
+    "This morning, you woke in an unfamiliar world with nothing but a neglected farm and a mysterious System.",
+    "Now you have a garden, a restored chicken coop, a rather opinionated hen, new friends and the beginnings of a mystery.",
+    "For the first time, the little farmhouse truly feels like home.",
+    "Your eyes drift shut."
+  ],
+  "book": [
+    {
+      "chapter": 2,
+      "text": "Provide fresh water every day and suitable feed for the age of your birds. Keep dishes clean and position them where a brooding hen can easily reach them.",
+      "note": "A hungry chicken is a very persuasive creature. Don't let her convince you she's never been fed."
+    },
+    {
+      "chapter": 3,
+      "text": "A brooding hen keeps her eggs warm and turns them regularly. Ordinary chicken eggs generally hatch after approximately twenty-one days of incubation. Avoid unnecessary disturbance.",
+      "note": "Patience! Looking underneath her every hour won't make the chicks arrive any sooner."
+    },
+    {
+      "chapter": 4,
+      "text": "Newly hatched chicks require warmth, suitable chick feed, shallow drinking dishes and protection from hazards. A healthy mother hen will guide her chicks as they explore.",
+      "note": "Count them before shutting the coop at night. The smallest ones are surprisingly good at hiding."
+    }
+  ],
+  "effects": {
+    "minutes": 40,
+    "husbandryXp": 45,
+    "husbandryLevel": 2,
+    "sp": 10,
+    "bookComplete": true,
+    "dayComplete": true
+  },
+  "choices": [
+    "Begin Spring 2, Day 2, from the completed Day 1 save."
+  ],
+  "prerequisites": [
+    "021-package-opening"
+  ],
+  "recovery": "Original visible narrative transcribed; presentation markup omitted; gameplay metadata normalized."
+}

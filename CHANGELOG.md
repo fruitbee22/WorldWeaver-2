@@ -238,3 +238,6 @@ Farmhouse chest with searchable sorted inventory, deposit and withdraw 1/5/all, 
 
 ## 0.6.1
 Named purchasable chickens, individual care and affection, daily egg production, four-animal coop capacity. New chickens managed through coop care menu; individual sprites pending.
+
+## 0.6.2
+Expose existing seasonal clock through calendar, deterministic daily weather, rain-assisted growth and seasonal planting restrictions. Existing planted crops preserved across seasons. No weather graphics yet.

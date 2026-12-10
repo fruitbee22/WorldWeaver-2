@@ -1,0 +1,1 @@
+import {calendar} from "./clock.js";export function weather(clock){const season=calendar(clock).season;if(clock.day===1)return "Sunny";const n=((Math.imul(clock.day,1664525)+1013904223)>>>0)%100;return season==="Winter"?(n<30?"Snow":"Clear"):n<22?"Rain":n<40?"Cloudy":"Sunny"}export const rainy=clock=>weather(clock)==="Rain";

@@ -297,3 +297,6 @@ Garden paths retain walkable P tiles but render grass and individual procedural 
 
 ### 0.8.3c
 Garden path is now grass with procedural stepping stones; original pond area has additional seasonal trees. Visual testing pending.
+
+### 0.8.3d
+Village pond uses sprite only; collision unchanged. Visual verification pending.

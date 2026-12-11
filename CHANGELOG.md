@@ -406,3 +406,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.3c
 - Replace garden paving with scattered stepping stones on grass; restore seasonal grove between shops.
+
+## 0.8.3d
+- Remove duplicate procedural village pond rendering; retain collision tiles and illustrated pond.

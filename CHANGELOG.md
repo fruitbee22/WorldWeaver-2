@@ -301,3 +301,7 @@ Park pond visual overhaul: textured blue water, irregular shore pixels, reeds, l
 
 ## 0.7.5
 Original procedural woodland art: conifers and broadleaf trees, seasonal foliage, layered highlights, roots, shadows and small flowering undergrowth. Viewport culling for woodland rendering. Existing tile positions and collision unchanged. Browser tests pending.
+
+
+## 0.7.6
+Eastern farm expansion (48 to 72 tiles wide): winding river, walkable wooden crossing, meadow and woodland clusters. Original cultivable tiles and structures preserved. Browser verification pending.

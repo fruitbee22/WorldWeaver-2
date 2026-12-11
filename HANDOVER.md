@@ -192,3 +192,7 @@ New ui/water.js draws existing park pond Q tiles and boardwalk on existing P til
 
 ## 0.7.5
 Woodland renderer in ui/woodland.js replaces outdoor tree atlas pass with original seasonal pixel sprites. Existing tree tiles only; no save or collision changes. Runtime and deployment unverified. Next: farm layout planning and save backup before geometry changes.
+
+
+## 0.7.6
+Farm expands east; existing G tiles unchanged, three former boundary T tiles become path. New Q river tiles block movement; P bridge tiles remain walkable. Existing crop coordinates unchanged. No new fishing or animal mechanics. Browser/cache and automated tests pending.

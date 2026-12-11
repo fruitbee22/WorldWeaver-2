@@ -216,3 +216,7 @@ East connector now three tiles wide, matching bridge. Existing plot/sprinkler pr
 
 ## 0.7.6e
 Internal tree wall broken into groves around x47–51; outer boundaries unchanged, connector preserved. Occupied new tree tiles stay grass. Browser testing pending.
+
+
+## 0.7.6f
+Annotated screenshot approximated by woodland polygons and shrub ellipses in maps.js. U shrubs rendered by woodland.js, nonwalkable under existing movement rules. East path x64 extends to y38; no new exit. Existing occupied grass protected. Browser verification pending.

@@ -12,19 +12,25 @@ for(let y=0;y<farm.length;y++){
  row.push(t);
  }farm[y]=row.join("");
 }
-export const barn=Array.from({length:10},(_,y)=>y===0||y===9?"WWWWWWWWWWWWWW":"WGGGGGGGGGGGGW");export const coop=Array.from({length:7},(_,y)=>y===0||y===6?"WWWWWWWWW":"WGGGGGGGW");// Break the former eastern boundary into irregular woodland groves.
-for(let y=1;y<39;y++){
- const row=farm[y].split("");
- row[47]="G";
- if(y<14||y>16){
- const groves=[[2,5,48],[8,11,49],[20,23,48],[27,32,49],[35,38,48]];
- for(const [lo,hi,cx] of groves)if(y>=lo&&y<=hi){
- for(let x=47;x<=cx+2;x++)if(row[x]==="G"&&Math.abs(x-cx)+Math.abs(y-(lo+hi)/2)<3.5)row[x]="T";
- }
- }
- farm[y]=row.join("");
-}
-const connectedFarm=farm.map((row,y)=>y>=14&&y<=16?row.slice(0,25)+"P".repeat(23)+row.slice(48):row);
-function farmFor(s){return connectedFarm.map((row,y)=>{let out=row.split("");for(let x=47;x<=51;x++)if(out[x]==="T"&&(s.plots?.[x+","+y]||s.sprinklers?.[x+","+y]))out[x]="G";if(y<14||y>16)return out.join("");for(let x=25;x<47;x++)if(farm[y][x]==="G"&&(s.plots?.[x+","+y]||s.sprinklers?.[x+","+y]))out[x]="G";return out.join("");});}
+export const barn=Array.from({length:10},(_,y)=>y===0||y===9?"WWWWWWWWWWWWWW":"WGGGGGGGGGGGGW");export const coop=Array.from({length:7},(_,y)=>y===0||y===6?"WWWWWWWWW":"WGGGGGGGW");// Woodland outlines traced approximately from player annotated overview.
+const baseFarm=farm.slice();
+const groves=[[[40,1],[52,1],[55,4],[54,8],[54,12],[51,13],[48,12],[46,14],[43,12],[42,9],[41,7]],[[62,1],[70,1],[70,10],[67,9],[65,7],[65,5],[63,4]],[[46,17],[50,18],[51,21],[49,24],[44,24],[41,23],[42,21]],[[48,25],[51,27],[52,32],[54,36],[54,38],[40,38],[41,35],[44,31],[46,29]],[[60,38],[61,34],[63,31],[66,30],[70,30],[70,38]]];
+const shrubs=[[55,5,1,2],[59,11,1,2],[55,21,1,2],[51,24,1,1],[59,33,1,3],[68,27,2,2]];
+function inside(x,y,p){let hit=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const [a,b]=p[i],[c,d]=p[j];if((b>y)!==(d>y)&&x<(c-a)*(y-b)/(d-b)+a)hit=!hit;}return hit;}
+const connectedFarm=farm.map((row,y)=>Array.from(row,(t,x)=>{
+ if(y===0||y===39||x===0||x===71)return t;
+ if(y>=14&&y<=16&&x>=25&&x<=47)return "P";
+ if(x===64&&y>=17&&y<=38)return "P";
+ if(t==="Q"||t==="P"||t==="W"||t==="H")return t;
+ if(x>=40){if(groves.some(p=>inside(x+.5,y+.5,p)))return "T";
+ if(shrubs.some(([a,b,w,h])=>((x-a)/w)**2+((y-b)/h)**2<=1))return "U";
+ if(t==="T")return "G";}
+ return t;
+}).join(""));
+function farmFor(s){return connectedFarm.map((row,y)=>Array.from(row,(t,x)=>{
+ const k=x+","+y;
+ if((s.plots?.[k]||s.sprinklers?.[k])&&["T","U","P"].includes(t)&&baseFarm[y][x]==="G")return "G";
+ return t;
+}).join(""));}
 export const mapFor=s=>['storeInterior',"bakeryInterior","tailorInterior",'smithInterior'].includes(s.location)?shopRoom:s.location==="barn"?barn:s.location==="coop"?coop:s.location==="house"?house:s.location==="upstairs"?upstairs:townMaps[s.location]??farmFor(s);export const graphical=s=>["storeInterior","bakeryInterior","tailorInterior","smithInterior","farm","house","upstairs","barn","coop","village","residential","park","mine1","mine2","mine3"].includes(s.location);
 const shopRoom=Array.from({length:10},(_,y)=>y===0||y===9?"WWWWWWWWWWWWWW":"WGGGGGGGGGGGGW");

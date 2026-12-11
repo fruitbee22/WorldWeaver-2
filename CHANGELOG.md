@@ -325,3 +325,7 @@ Widen east connector to three tiles (rows 14–16), preserving occupied grass ti
 
 ## 0.7.6e
 Replace former straight internal tree boundary with staggered woodland groves and open gaps; preserve occupied crop and sprinkler tiles.
+
+
+## 0.7.6f
+Player-marked woodland polygons, six shrub clusters and southward eastern path. Existing occupied grass protected. Shrubs are solid decorative tiles. Browser verification pending.

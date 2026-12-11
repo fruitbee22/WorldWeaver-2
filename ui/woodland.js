@@ -5,6 +5,12 @@ export function woodland(c,map,season,ox,oy,width,height){
  const r=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
  for(let y=0;y<map.length;y++)for(let x=0;x<map[y].length;x++){
  const a=x*16,b=y*16;if(a<ox-48||a>ox+width+48||b<oy-48||b>oy+height+64)continue;
+ if(map[y][x]==="U"){
+ r(a+1,b+12,15,3,"rgba(35,50,25,.22)");
+ for(const [u,v,w,h] of [[1,5,9,9],[6,2,9,12],[10,7,6,7]]){r(a+u,b+v,w,h,p[0]);r(a+u+1,b+v+1,w-2,h-3,p[1]);r(a+u+2,b+v+2,w-4,3,p[2]);}
+ if((x+y)%3===0&&season!=="Winter"){r(a+5,b+7,2,2,"#d6a6b8");r(a+11,b+9,2,2,"#e4c6a0");}
+ continue;
+ }
  if(map[y][x]!=="T")continue;
  const n=(x*17+y*31+x*y)%7;
  r(a-5,b+10,26,4,"rgba(35,50,25,.22)");

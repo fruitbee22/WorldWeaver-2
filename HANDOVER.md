@@ -204,3 +204,7 @@ Version label sourced from VERSION.json in index.html; update VERSION.json on ev
 
 ## 0.7.6b
 Map cache identifiers refreshed in main renderer, movement and farming imports; live browser verification pending. East opening at x47, y14–16.
+
+
+## 0.7.6c
+State-aware farm connector preserves occupied grass tiles until cleared. Zoom minimum 0.15; canvas capped to map bounds. Browser verification pending.

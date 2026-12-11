@@ -313,3 +313,7 @@ Visible game version now reads VERSION.json with no-store fetch instead of a har
 
 ## 0.7.6b
 Refresh map, movement, farming and renderer module URLs to prevent stale cached farm dimensions.
+
+
+## 0.7.6c
+Connect east farm dirt paths on rows 15–16; existing saved plots and sprinklers on connector retain grass. Minimum zoom 0.15, fine zoom steps below 0.6, viewport capped to map dimensions.

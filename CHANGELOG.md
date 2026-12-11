@@ -317,3 +317,7 @@ Refresh map, movement, farming and renderer module URLs to prevent stale cached 
 
 ## 0.7.6c
 Connect east farm dirt paths on rows 15–16; existing saved plots and sprinklers on connector retain grass. Minimum zoom 0.15, fine zoom steps below 0.6, viewport capped to map dimensions.
+
+
+## 0.7.6d
+Widen east connector to three tiles (rows 14–16), preserving occupied grass tiles.

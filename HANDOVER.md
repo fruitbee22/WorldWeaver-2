@@ -208,3 +208,7 @@ Map cache identifiers refreshed in main renderer, movement and farming imports; 
 
 ## 0.7.6c
 State-aware farm connector preserves occupied grass tiles until cleared. Zoom minimum 0.15; canvas capped to map bounds. Browser verification pending.
+
+
+## 0.7.6d
+East connector now three tiles wide, matching bridge. Existing plot/sprinkler protection retained. Browser verification pending.

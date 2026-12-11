@@ -329,3 +329,7 @@ Replace former straight internal tree boundary with staggered woodland groves an
 
 ## 0.7.6f
 Player-marked woodland polygons, six shrub clusters and southward eastern path. Existing occupied grass protected. Shrubs are solid decorative tiles. Browser verification pending.
+
+
+## 0.7.6g
+Depth-sort woodland relative to player row: foreground trees and bushes render after Venus, background vegetation before. Existing solid trunk and shrub tile collision retained.

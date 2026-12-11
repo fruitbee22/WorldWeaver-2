@@ -1,9 +1,9 @@
 // Original pixel vegetation, deterministic and purely decorative.
 const palettes={Spring:["#294e35","#426e39","#608e43","#86ad55"],Summer:["#244a32","#365f35","#4f8239","#75a04a"],Autumn:["#69442e","#9a5830","#c48038","#e0ac52"],Winter:["#405c59","#648078","#9bb6aa","#e3ece5"]};
-export function woodland(c,map,season,ox,oy,width,height){
+export function woodland(c,map,season,ox,oy,width,height,minRow=0,maxRow=Infinity){
  const p=palettes[season]??palettes.Spring;
  const r=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
- for(let y=0;y<map.length;y++)for(let x=0;x<map[y].length;x++){
+ for(let y=Math.max(0,minRow);y<map.length&&y<=maxRow;y++)for(let x=0;x<map[y].length;x++){
  const a=x*16,b=y*16;if(a<ox-48||a>ox+width+48||b<oy-48||b>oy+height+64)continue;
  if(map[y][x]==="U"){
  r(a+1,b+12,15,3,"rgba(35,50,25,.22)");

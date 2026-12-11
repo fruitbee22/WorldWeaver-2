@@ -220,3 +220,7 @@ Internal tree wall broken into groves around x47–51; outer boundaries unchange
 
 ## 0.7.6f
 Annotated screenshot approximated by woodland polygons and shrub ellipses in maps.js. U shrubs rendered by woodland.js, nonwalkable under existing movement rules. East path x64 extends to y38; no new exit. Existing occupied grass protected. Browser verification pending.
+
+
+## 0.7.6g
+Woodland row bounds enable two-pass player-relative depth rendering. NPC depth sorting not changed. Browser verification pending.

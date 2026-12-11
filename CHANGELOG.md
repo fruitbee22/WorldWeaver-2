@@ -357,3 +357,7 @@ Seeded seasonal tree selection, varied scale and small visual offsets to reduce 
 
 ## 0.8.0
 Illustrated dirt and village cobble paths with neighbor-aware quadrant autotiling. Seasonal green edges limited to spring/summer. Existing map and saves unchanged. Browser testing pending.
+
+
+## 0.8.0a
+Village paths use irregular stone autotiles rather than rectangular cobble bricks, with deterministic rotated center tiles. Visual testing pending.

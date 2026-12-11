@@ -1,16 +1,17 @@
 const pathArt={};
-if(typeof Image!=="undefined")for(const kind of ["dirt","cobble"])for(const row of ["top","middle","bottom"])for(const col of ["left","center","right"]){const name=kind+"_auto_"+row+"_"+col;const im=new Image();im.src=new URL("../assets/environment/paths/"+name+".png",import.meta.url).href;pathArt[name]=im;}
+if(typeof Image!=="undefined")for(const kind of ["dirt","cobble","stone"])for(const row of ["top","middle","bottom"])for(const col of ["left","center","right"]){const name=kind+"_auto_"+row+"_"+col;const im=new Image();im.src=new URL("../assets/environment/paths/"+name+".png",import.meta.url).href;pathArt[name]=im;}
 function drawPath(c,map,x,y,kind,season){
  const a=x*16,b=y*16,connected=(dx,dy)=>map[y+dy]?.[x+dx]==="P"||map[y+dy]?.[x+dx]==="B";
  const edges=[!connected(0,-1),!connected(1,0),!connected(0,1),!connected(-1,0)];
  const center=pathArt[kind+"_auto_middle_center"];
  if(!center?.complete||!center.naturalWidth)return false;
- c.save();c.imageSmoothingEnabled=false;c.drawImage(center,a,b,16,16);
+ c.save();c.imageSmoothingEnabled=false;if(kind==="stone"){c.save();c.translate(a+8,b+8);c.rotate((hash(x,y,211)%4)*Math.PI/2);c.drawImage(center,-8,-8,16,16);c.restore();}else c.drawImage(center,a,b,16,16);
  // Split into quadrants so opposite edges and narrow paths connect correctly.
  if(season==="Spring"||season==="Summer")for(let q=0;q<4;q++){
  const right=q%2===1,bottom=q>=2;
  const row=edges[bottom?2:0]?(bottom?"bottom":"top"):"middle";
  const col=edges[right?1:3]?(right?"right":"left"):"center";
+ if(kind==="stone"&&row==="middle"&&col==="center")continue;
  const im=pathArt[kind+"_auto_"+row+"_"+col];
  if(im?.complete&&im.naturalWidth){const sx=right?im.naturalWidth/2:0,sy=bottom?im.naturalHeight/2:0;c.drawImage(im,sx,sy,im.naturalWidth/2,im.naturalHeight/2,a+(right?8:0),b+(bottom?8:0),8,8);}
  }

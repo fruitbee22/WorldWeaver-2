@@ -248,3 +248,7 @@ Woodland uses mixed coordinate hash, seasonal pools, 38–55px tree heights and 
 
 ## 0.8.0
 Path PNG pack present in assets/environment/paths (72 files). Terrain renderer uses dirt and cobble 3x3 autotiles with quadrant selection, retaining fallback. Bridges, decals and stone assets reserved for later. No collision or save changes. Visual seams and deployment pending verification.
+
+
+## 0.8.0a
+Village P tiles use stone autotiles; rotate center texture per coordinate, preserve oriented grass edges. No map or save changes. Visual seams pending testing.

@@ -288,3 +288,6 @@ Village map 40x32; blacksmith northwest, bakery and store northeast, tailor sout
 
 ## 0.8.3a
 Pond Q and vegetation T/U behind bakery/store and along plaza edge. Existing collision blocks these tiles. Pond uses existing procedural water renderer, no boardwalk. Narrow gap limits pond width; visual testing pending.
+
+### 0.8.3b
+Garden annex extends east of shops to retain existing coordinates. Bench interaction opens leisure menu; fishing uses existing pond minigame. Sprite alignment and browser testing pending.

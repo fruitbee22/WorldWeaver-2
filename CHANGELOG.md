@@ -397,3 +397,6 @@ Rearrange plaza shops, northern lane and door paths; update NPC routes and shop 
 
 ## 0.8.3a
 Shopping garden pond, seasonal trees and shrub clusters based on annotated screenshot; grass-only placement preserves paths and buildings.
+
+## 0.8.3b
+- Market pond garden annex, sprite paths and benches, fishing from southern shore. Existing shop coordinates retained. Browser visual validation pending.

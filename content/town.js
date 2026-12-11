@@ -15,3 +15,13 @@ garden("Q",[[27,2],[28,2],[29,2],[30,2],[26,3],[27,3],[28,3],[29,3],[30,3],[30,4
 garden("T",[[23,2],[25,2],[22,3],[20,5],[22,7],[33,2],[35,2],[37,2],[38,3]]);
 garden("U",[[26,1],[28,1],[30,1],[29,4],[30,8],[30,9],[28,11],[29,11],[30,11],[31,11]]);
 townMaps.village=grid.map(row=>row.join(""));
+
+// Pond garden annex: preserve all existing shop, NPC and exit coordinates.
+for(let y=0;y<grid.length;y++){for(let x=40;x<53;x++)grid[y][x]=(y===0||y===31||x===52)?"T":"G";if(y>=2&&y<=12)grid[y][39]="G";}
+for(let y=1;y<=12;y++)for(let x=40;x<=51;x++)grid[y][x]="G";
+for(let y=2;y<=8;y++)for(let x=42;x<=50;x++)if(((x-46)/4.6)**2+((y-5)/3.7)**2<=1)grid[y][x]="Q";
+for(let y=1;y<=11;y++)for(let x=40;x<=51;x++)if(grid[y][x]==="G"&&((x===41&&y>=5)||(y===9&&x>=41&&x<=50)||(x===50&&y>=9)))grid[y][x]="P";
+for(const [x,y] of [[38,11],[39,11],[40,11],[41,11],[41,10]])grid[y][x]="P";
+for(const [x,y] of [[42,10],[49,10]])grid[y][x]="B";
+for(const [x,y] of [[27,2],[28,2],[29,2],[30,2],[26,3],[27,3],[28,3],[29,3],[30,3],[30,4],[30,5],[30,6],[30,7]])if(grid[y][x]==="Q")grid[y][x]="G";
+townMaps.village=grid.map(row=>row.join(""));

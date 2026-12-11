@@ -300,3 +300,6 @@ Garden path is now grass with procedural stepping stones; original pond area has
 
 ### 0.8.3d
 Village pond uses sprite only; collision unchanged. Visual verification pending.
+
+### 0.8.3e
+Decorative foliage anchors in ui/woodland.js; no collision changes. Browser visual validation pending.

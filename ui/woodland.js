@@ -36,3 +36,12 @@ export function woodland(c,map,season,ox,oy,width,height,minRow=0,maxRow=Infinit
  if(n%3===0){r(a-5,b+10,10,5,p[0]);r(a-3,b+7,7,5,p[2]);if(season!=="Winter"){r(a-3,b+8,2,2,"#d6b86b");r(a+1,b+10,2,2,"#e6c8a2")}}
  }
 }
+
+// Hand-placed village foliage: fractional anchors, independent of collision grid.
+const plazaFoliage=[];
+function hedge(x1,y1,x2,y2){const n=Math.ceil(Math.hypot(x2-x1,y2-y1)/.48);for(let i=0;i<=n;i++){const t=i/Math.max(1,n),x=x1+(x2-x1)*t,y=y1+(y2-y1)*t;plazaFoliage.push({x,y:y+Math.sin(i*2.4)*.14,kind:"bush",i:plazaFoliage.length});}}
+for(const [a,b] of [[22,38],[41,50]])for(let x=a;x<=b;x+=.85)plazaFoliage.push({x,y:1.5+Math.sin(x*2)*.45,kind:"tree",i:plazaFoliage.length});
+for(let x=22.5;x<=38;x+=1.35)plazaFoliage.push({x,y:3.1+Math.sin(x*1.7)*.3,kind:"tree",i:plazaFoliage.length});
+hedge(22,2.6,38,2.6);hedge(41,1.7,50,1.7);hedge(21.6,5,21.6,9);hedge(22,10.6,23,10.6);hedge(27,10.7,31,10.7);hedge(39.6,4.5,39.6,8);hedge(50.8,8.4,51.4,9.2);
+plazaFoliage.sort((a,b)=>a.y-b.y);
+export function plazaGreenery(c,season,playerY,front){const trees=seasonalTrees[season]??seasonalTrees.Spring;for(const o of plazaFoliage){if((o.y>playerY)!==front)continue;const k=randomAt(o.i,7,91),j=randomAt(o.i,8,92);const name=o.kind==="tree"?trees[Math.floor(k*trees.length)]:season==="Winter"?"snow_berries":k<.58?"green_shrub":k<.76?"white_flowers":k<.92?"pink_flowers":"cream_flowers";sprite(c,name,o.x*16,o.y*16,o.kind==="tree"?42+j*17:15+j*8);}}

@@ -196,3 +196,7 @@ Woodland renderer in ui/woodland.js replaces outdoor tree atlas pass with origin
 
 ## 0.7.6
 Farm expands east; existing G tiles unchanged, three former boundary T tiles become path. New Q river tiles block movement; P bridge tiles remain walkable. Existing crop coordinates unchanged. No new fishing or animal mechanics. Browser/cache and automated tests pending.
+
+
+## 0.7.6a
+Version label sourced from VERSION.json in index.html; update VERSION.json on every release. Fetch failure displays Version unavailable, not a stale hardcoded version. Deployment/runtime verification pending.

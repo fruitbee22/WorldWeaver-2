@@ -305,3 +305,7 @@ Original procedural woodland art: conifers and broadleaf trees, seasonal foliage
 
 ## 0.7.6
 Eastern farm expansion (48 to 72 tiles wide): winding river, walkable wooden crossing, meadow and woodland clusters. Original cultivable tiles and structures preserved. Browser verification pending.
+
+
+## 0.7.6a
+Visible game version now reads VERSION.json with no-store fetch instead of a hardcoded heading. Future releases must update VERSION.json. Browser verification pending.

@@ -260,3 +260,7 @@ Farm artwork in assets/buildings/farm; drawFarmAsset preserves aspect ratio and 
 
 ## 0.8.1a
 Farmhouse width 160, barn 192, coop 88 logical px; farmhouse source label masked at render time. Footprints expanded conservatively to avoid path/well/crop conflicts; existing occupied plots remain accessible. Door alignment and visual overlap require browser testing.
+
+
+## 0.8.2
+28 plaza PNGs verified in assets/buildings/market_plaza. Four shop sprites drawn at existing footprints with aspect ratio preserved; preliminary decorative sprites are visual only. Door alignment and visual testing pending. Next: relocate shops around northern residential lane, add fountain and stalls with collision.

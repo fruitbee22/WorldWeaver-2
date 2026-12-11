@@ -369,3 +369,7 @@ Illustrated farmhouse, barn, coop and well; proportional sizing and existing foo
 
 ## 0.8.1a
 Enlarge farmhouse and barn within available space, mask stray farmhouse label, expand collision footprints, protect existing plots and sprinklers. Coop entrance adjusted. Visual testing pending.
+
+
+## 0.8.2
+Illustrated four village shops and preliminary edge decorations. Existing shop locations, collision and interaction logic unchanged. Plaza relocation and fountain pending.

@@ -34,7 +34,7 @@ import {exits} from "../content/town.js?v=032";
 import {wallet,trade,goods,bakeryGoods,tailorGoods} from "../engine/shop.js?v=071";
 import {starter,farmAction,grow} from "../engine/farming.js?v=081a";
 import {graphical} from "../content/maps.js?v=081a";import {objects,spicyObject} from "../content/objects.js?v=081a";
-import {move,findPath,position,walkable} from "../engine/movement.js?v=081a";import {drawWorld} from "./world.js?v=081a";
+import {move,findPath,position,walkable} from "../engine/movement.js?v=081a";import {drawWorld} from "./world.js?v=082";
 import {demo} from "../content/dialogue-demo.js";import {start,choose} from "../engine/dialogue.js";import {renderDialogue} from "./dialogue.js";
 import {sleep} from "../engine/player.js?v=068a";
 import {formatClock,advance} from "../engine/clock.js";import {travel} from "../engine/travel.js";import {locations} from "../content/locations.js";

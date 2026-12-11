@@ -276,3 +276,7 @@ Front-door paths added without relocating shops. Bakery door x28, tailor x32. Da
 
 ## 0.8.2c
 Bakery asset cache-busted; temporary backing removed. Door column 29, continuous path rows 9–11. Browser visual verification pending.
+
+
+## 0.8.2d
+Bakery image cache key now matches replacement blob revision 357dbe97112c. Deployment and visual verification pending.

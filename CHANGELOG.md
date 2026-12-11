@@ -385,3 +385,7 @@ Connect all four shop entrances to plaza paths, adjust bakery and tailor interac
 
 ## 0.8.2c
 Replacement bakery PNG cache refresh, remove temporary chalkboard backing, connect doorstep to plaza and align interaction column.
+
+
+## 0.8.2d
+Refresh bakery image URL using replacement asset revision.

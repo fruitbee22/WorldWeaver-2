@@ -1,5 +1,5 @@
 const plazaArt={};
-if(typeof Image!=="undefined")for(const name of ["general_store","bakery","blacksmith","tailor","noticeboard","flower_planter","bench_front","street_lamp"]){const im=new Image();im.src=new URL("../assets/buildings/market_plaza/"+name+".png"+(name==="bakery"?"?v=082c":""),import.meta.url).href;plazaArt[name]=im;}
+if(typeof Image!=="undefined")for(const name of ["general_store","bakery","blacksmith","tailor","noticeboard","flower_planter","bench_front","street_lamp"]){const im=new Image();im.src=new URL("../assets/buildings/market_plaza/"+name+".png"+(name==="bakery"?"?v=357dbe97112c":""),import.meta.url).href;plazaArt[name]=im;}
 export function drawPlazaAsset(c,name,x,base,w){const im=plazaArt[name];if(!im?.complete||!im.naturalWidth)return false;const h=w*im.naturalHeight/im.naturalWidth;c.save();c.imageSmoothingEnabled=true;c.imageSmoothingQuality="high";
  // Restore opaque interior regions lost during sprite extraction.
  c.fillStyle="#30251f";

@@ -403,3 +403,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.3c
 - Grass-backed irregular stepping stones and additional seasonal trees behind shops.
+
+## 0.8.3c
+- Replace garden paving with scattered stepping stones on grass; restore seasonal grove between shops.

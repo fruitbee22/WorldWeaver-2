@@ -28,3 +28,8 @@ townMaps.village=grid.map(row=>row.join(""));
 
 // Restore the original shopping garden as a wooded pocket.
 garden("T",[[26,1],[27,2],[29,2],[30,3],[30,5],[30,7],[32,1],[34,2],[36,1]]);garden("U",[[26,3],[28,2],[30,4],[30,8],[32,2]]);townMaps.village=grid.map(row=>row.join(""));
+
+// Restore a natural grove in the original pond area.
+for(const [x,y] of [[26,1],[27,2],[29,2],[30,1],[30,3],[30,5],[30,7],[34,1],[36,2],[38,1]])if(["G","U"].includes(grid[y]?.[x]))grid[y][x]="T";
+for(let y=5;y<=11;y++)for(let x=39;x<=50;x++)if(grid[y][x]==="P")grid[y][x]="G";
+townMaps.village=grid.map(row=>row.join(""));

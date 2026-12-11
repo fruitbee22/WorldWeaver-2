@@ -294,3 +294,6 @@ Garden annex extends east of shops to retain existing coordinates. Bench interac
 
 ### 0.8.3c
 Garden paths retain walkable P tiles but render grass and individual procedural stones. Added trees and shrubs to original pond pocket. Visual testing pending.
+
+### 0.8.3c
+Garden path is now grass with procedural stepping stones; original pond area has additional seasonal trees. Visual testing pending.

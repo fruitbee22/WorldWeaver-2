@@ -309,3 +309,7 @@ Eastern farm expansion (48 to 72 tiles wide): winding river, walkable wooden cro
 
 ## 0.7.6a
 Visible game version now reads VERSION.json with no-store fetch instead of a hardcoded heading. Future releases must update VERSION.json. Browser verification pending.
+
+
+## 0.7.6b
+Refresh map, movement, farming and renderer module URLs to prevent stale cached farm dimensions.

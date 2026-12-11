@@ -200,3 +200,7 @@ Farm expands east; existing G tiles unchanged, three former boundary T tiles bec
 
 ## 0.7.6a
 Version label sourced from VERSION.json in index.html; update VERSION.json on every release. Fetch failure displays Version unavailable, not a stale hardcoded version. Deployment/runtime verification pending.
+
+
+## 0.7.6b
+Map cache identifiers refreshed in main renderer, movement and farming imports; live browser verification pending. East opening at x47, y14–16.

@@ -37,3 +37,5 @@ objects.coop.push({id:"flock",name:"Chicken care",x:2,y:2});
 objects.house.push({id:"artisanStation",name:"Artisan station",x:15,y:12});
 objects.farm.push({id:"shippingBin",name:"Shipping bin",x:8,y:8});
 objects.village.push({id:"gardenBench1",name:"Pond garden bench",x:42,y:10},{id:"gardenBench2",name:"Pond garden bench",x:49,y:10});
+
+objects.storeInterior=[{id:"storeCounter",name:"Shop counter",x:18,y:4},{id:"storeExit",name:"Exit shop",x:12,y:17},{id:"storeSeeds",name:"Seed rack",x:3,y:8},{id:"storeProduce",name:"Fresh produce",x:8,y:10},{id:"storeFood",name:"Groceries",x:17,y:11}];

@@ -312,3 +312,6 @@ Targeted visual tree suppression between bakery and store; collision unchanged; 
 
 ### 0.8.3h
 Restore 0.8.3f foliage density; background pass precedes grid trees. Verify marked overlap visually.
+
+### 0.8.4
+Store layout defined in content/store.js; furniture renderer ui/store.js. Existing shop inventory reused. Browser testing and sprite alignment pending.

@@ -421,3 +421,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.3h
 - Restore removed trees and render background greenery before foreground grid trees.
+
+## 0.8.4
+- General store 25×18 interior, textured flooring, illustrated furniture, collision and shopping interactions.

@@ -415,3 +415,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.3f
 - Suppress duplicate grid trees behind shops in favor of depth-sorted layered foliage; add soft ground shadows.
+
+## 0.8.3g
+- Remove conflicting foreground trees in the narrow shop gap.

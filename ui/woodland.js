@@ -9,7 +9,7 @@ export function woodland(c,map,season,ox,oy,width,height,minRow=0,maxRow=Infinit
  const p=palettes[season]??palettes.Spring;
  const r=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
  for(let y=Math.max(0,minRow);y<map.length&&y<=maxRow;y++)for(let x=0;x<map[y].length;x++){
- if(extra&&y<=3&&x>=22&&x<=38)continue;
+ if(extra&&((y<=3&&x>=22&&x<=38)||(x>=29&&x<=30&&y>=4&&y<=8)))continue;
  const a=x*16,b=y*16;if(a<ox-48||a>ox+width+48||b<oy-48||b>oy+height+64)continue;
  if(map[y][x]==="U"){
  const shrubs=["green_shrub","white_flowers","pink_flowers","purple_flowers","yellow_flowers","cream_flowers","red_berries","rose_berries","lavender"];
@@ -45,6 +45,6 @@ for(const [a,b] of [[22,38],[41,50]])for(let x=a;x<=b;x+=.85)plazaFoliage.push({
 for(let x=22.5;x<=38;x+=1.35)plazaFoliage.push({x,y:3.1+Math.sin(x*1.7)*.3,kind:"tree",i:plazaFoliage.length});
 hedge(22,2.6,38,2.6);hedge(41,1.7,50,1.7);hedge(21.6,5,21.6,9);hedge(22,10.6,23,10.6);hedge(27,10.7,31,10.7);hedge(39.6,4.5,39.6,8);hedge(50.8,8.4,51.4,9.2);
 plazaFoliage.sort((a,b)=>a.y-b.y);
-export function plazaGreenery(c,season,playerY,front){const trees=seasonalTrees[season]??seasonalTrees.Spring;for(const o of plazaFoliage){if((o.y>playerY)!==front)continue;const k=randomAt(o.i,7,91),j=randomAt(o.i,8,92);const name=o.kind==="tree"?trees[Math.floor(k*trees.length)]:season==="Winter"?"snow_berries":k<.58?"green_shrub":k<.76?"white_flowers":k<.92?"pink_flowers":"cream_flowers";sprite(c,name,o.x*16,o.y*16,o.kind==="tree"?42+j*17:15+j*8);}}
+export function plazaGreenery(c,season,playerY,front){const trees=seasonalTrees[season]??seasonalTrees.Spring;for(const o of plazaFoliage){if(o.kind==="tree"&&o.x>=28.5&&o.x<=31.5&&o.y>=2.5)continue;if((o.y>playerY)!==front)continue;const k=randomAt(o.i,7,91),j=randomAt(o.i,8,92);const name=o.kind==="tree"?trees[Math.floor(k*trees.length)]:season==="Winter"?"snow_berries":k<.58?"green_shrub":k<.76?"white_flowers":k<.92?"pink_flowers":"cream_flowers";sprite(c,name,o.x*16,o.y*16,o.kind==="tree"?42+j*17:15+j*8);}}
 
 export function plazaShadows(c,map,buildings){function shade(x,y,rx,ry,alpha){c.save();c.translate(x,y);c.scale(rx,ry);const g=c.createRadialGradient(0,0,.15,0,0,1);g.addColorStop(0,"rgba(27,39,23,"+alpha+")");g.addColorStop(1,"rgba(27,39,23,0)");c.fillStyle=g;c.fillRect(-1,-1,2,2);c.restore();}for(let y=0;y<map.length;y++)for(let x=0;x<map[y].length;x++){if(map[y][x]==="T")shade(x*16+11,y*16+16,21,10,.24);if(map[y][x]==="U")shade(x*16+9,y*16+15,12,6,.18);}for(const o of plazaFoliage)shade(o.x*16+10,o.y*16+16,o.kind==="tree"?19:11,o.kind==="tree"?9:5,o.kind==="tree"?.18:.12);for(const [x,y,w,h] of buildings)shade((x+w/2)*16,(y+h)*16,w*8+8,13,.24);}

@@ -306,3 +306,6 @@ Decorative foliage anchors in ui/woodland.js; no collision changes. Browser visu
 
 ### 0.8.3f
 Village-only ground shadows and duplicate tree suppression; collision unchanged. Visual validation pending.
+
+### 0.8.3g
+Targeted visual tree suppression between bakery and store; collision unchanged; verify in browser.

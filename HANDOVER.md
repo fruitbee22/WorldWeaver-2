@@ -272,3 +272,7 @@ Village canvas uses 3x backing resolution with logical camera and tap coordinate
 
 ## 0.8.2b
 Front-door paths added without relocating shops. Bakery door x28, tailor x32. Dark backing behind blacksmith lettering and bakery chalkboard is a provisional renderer repair, not a source PNG edit; visual alignment pending.
+
+
+## 0.8.2c
+Bakery asset cache-busted; temporary backing removed. Door column 29, continuous path rows 9–11. Browser visual verification pending.

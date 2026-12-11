@@ -381,3 +381,7 @@ Triple-resolution village canvas, corrected tap coordinates, player-relative bui
 
 ## 0.8.2b
 Connect all four shop entrances to plaza paths, adjust bakery and tailor interaction columns, add provisional dark backing to damaged sprite regions.
+
+
+## 0.8.2c
+Replacement bakery PNG cache refresh, remove temporary chalkboard backing, connect doorstep to plaza and align interaction column.

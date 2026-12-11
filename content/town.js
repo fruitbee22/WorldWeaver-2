@@ -3,3 +3,5 @@ for(let floor=1;floor<=3;floor++){const id="mine"+floor;townMaps[id]=Array.from(
 
 // Front-door paths, connected to the central plaza without altering building footprints.
 for(const [x1,x2,y1,y2] of [[9,11,9,14],[27,29,9,14],[7,9,24,27],[31,33,24,27],[7,32,26,27]])for(let y=y1;y<=y2;y++)for(let x=x1;x<=x2;x++){const row=townMaps.village[y];if(row[x]==="G")townMaps.village[y]=row.slice(0,x)+"P"+row.slice(x+1);}
+
+for(let y=9;y<=11;y++)for(let x=20;x<=29;x++){const row=townMaps.village[y];if(row[x]==="G")townMaps.village[y]=row.slice(0,x)+"P"+row.slice(x+1);}

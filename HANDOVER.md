@@ -309,3 +309,6 @@ Village-only ground shadows and duplicate tree suppression; collision unchanged.
 
 ### 0.8.3g
 Targeted visual tree suppression between bakery and store; collision unchanged; verify in browser.
+
+### 0.8.3h
+Restore 0.8.3f foliage density; background pass precedes grid trees. Verify marked overlap visually.

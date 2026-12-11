@@ -418,3 +418,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.3g
 - Remove conflicting foreground trees in the narrow shop gap.
+
+## 0.8.3h
+- Restore removed trees and render background greenery before foreground grid trees.

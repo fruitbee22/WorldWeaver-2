@@ -337,3 +337,7 @@ Depth-sort woodland relative to player row: foreground trees and bushes render a
 
 ## 0.7.7
 Shared procedural pixel exterior renderer for village shops, homes, barn and coop: tiled roofs, masonry, timber, windows, flowers and signs. Existing cottage artwork retained. No map or interaction changes. Browser testing pending.
+
+
+## 0.7.7a
+Distinct exterior heights and architectural features for shops, barn, coop and homes. Existing collision footprints retained.

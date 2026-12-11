@@ -349,3 +349,7 @@ Use uploaded grass PNGs for spring/summer outdoor terrain with deterministic spa
 
 ## 0.7.9
 Illustrated seasonal woodland sprites, deterministic shrub variety, existing depth passes and collision retained. Browser visual testing pending.
+
+
+## 0.7.9a
+Seeded seasonal tree selection, varied scale and small visual offsets to reduce grid appearance; unchanged collision tiles.

@@ -240,3 +240,7 @@ Grass PNG assets in assets/environment/grass loaded by terrain.js; 64px source s
 
 ## 0.7.9
 Woodland renderer loads uploaded tree and shrub PNGs, scales proportionally to 44–50 logical pixels for trees and 17 for shrubs, anchors at tile base. Existing procedural fallback and player depth passes retained. Special fruit trees, saplings and logs reserved for later mechanics. No save or map changes. Browser testing pending.
+
+
+## 0.7.9a
+Woodland uses mixed coordinate hash, seasonal pools, 38–55px tree heights and offsets within existing tiles. Map layout and collision unchanged; visual test pending.

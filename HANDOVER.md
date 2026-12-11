@@ -232,3 +232,7 @@ Shared exterior renderer in ui/buildings.js; barn and coop now use it. Existing 
 
 ## 0.7.7a
 Exterior silhouettes varied by building type; original map footprints retained. Procedural artwork, browser testing pending.
+
+
+## 0.7.8
+Grass PNG assets in assets/environment/grass loaded by terrain.js; 64px source scaled to existing 16px logical tiles. Plain grass dominates, decorative variants sparse. Existing fallback and autumn/winter palettes retained. Transition textures not yet used; seams and browser rendering pending verification.

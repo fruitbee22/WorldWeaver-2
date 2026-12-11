@@ -1,3 +1,5 @@
+const grassNames=["plain","sparse_tufts","long_tufts","clover","sparse_pink_flowers","daisies","mixed_flowers","orange_flowers","pink_flowers","white_orange_flowers","rocks"];
+const grassArt=typeof Image==="undefined"?[]:grassNames.map(name=>{const im=new Image();im.src=new URL("../assets/environment/grass/grass_"+name+".png",import.meta.url).href;return im;});
 // Deterministic pixel terrain; visual only, never changes tile collision or saves.
 const hash=(x,y,k=0)=>((Math.imul(x+101,374761393)^Math.imul(y+103,668265263)^Math.imul(k+17,1274126177))>>>0)%997;
 const palettes={Spring:["#769b48","#83a950","#62873d","#a4bd64","#d8d99a"],Summer:["#608d40","#72a04a","#4f7936","#91ad56","#e2d98a"],Autumn:["#a48c4b","#b39b55","#90753d","#c5ad66","#e5bd79"],Winter:["#d5e0df","#e5ece8","#b9ceca","#c8d9d5","#f5f4e9"]};
@@ -6,6 +8,12 @@ export function terrain(c,map,x,y,t,season,images){
  const r=(u,v,w,h,color)=>{c.fillStyle=color;c.fillRect(a+u,b+v,w,h)};
  const path=t==="P",base=path?"#c4a16a":p[0];
  r(0,0,16,16,base);
+ if(!path&&(season==="Spring"||season==="Summer")){
+ const roll=hash(x,y,123)%100;
+ const index=t!=="G"?0:roll<72?0:roll<85?1:roll<91?2:roll<94?3:roll<97?4:5+hash(x,y,124)%6;
+ const art=grassArt[index]?.naturalWidth?grassArt[index]:grassArt[0];
+ if(art?.complete&&art.naturalWidth){c.save();c.imageSmoothingEnabled=false;c.drawImage(art,a,b,16,16);c.restore();return;}
+ }
  const im=images?.grass;
  if(!path&&season==="Spring"&&im?.complete&&im.naturalWidth){c.save();c.globalAlpha=.32;c.drawImage(im,a,b,16,16);c.restore()}
  for(let i=0;i<9;i++){const u=hash(x,y,i*3)%16,v=hash(x,y,i*3+1)%16;r(u,v,1+(i%3===0&&u<15?1:0),1,path?(i%2?"#d3b580":"#b38e59"):p[1+i%3]);}

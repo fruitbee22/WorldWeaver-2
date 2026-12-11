@@ -341,3 +341,7 @@ Shared procedural pixel exterior renderer for village shops, homes, barn and coo
 
 ## 0.7.7a
 Distinct exterior heights and architectural features for shops, barn, coop and homes. Existing collision footprints retained.
+
+
+## 0.7.8
+Use uploaded grass PNGs for spring/summer outdoor terrain with deterministic sparse variants. Keep existing autumn/winter and path rendering. Transition assets reserved for future autotiling. No map/save changes. Browser testing pending.

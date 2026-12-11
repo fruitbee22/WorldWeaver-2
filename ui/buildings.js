@@ -1,6 +1,6 @@
 const farmArt={};
 if(typeof Image!=="undefined")for(const name of ["farmhouse","barn","chicken_coop","well","shipping_bin"]){const im=new Image();im.src=new URL("../assets/buildings/farm/"+name+".png",import.meta.url).href;farmArt[name]=im;}
-export function drawFarmAsset(c,name,x,base,w){const im=farmArt[name];if(!im?.complete||!im.naturalWidth)return false;const h=w*im.naturalHeight/im.naturalWidth;c.save();c.imageSmoothingEnabled=false;c.drawImage(im,x,base-h,w,h);c.restore();return true;}
+export function drawFarmAsset(c,name,x,base,w){const im=farmArt[name];if(!im?.complete||!im.naturalWidth)return false;const h=w*im.naturalHeight/im.naturalWidth;c.save();c.imageSmoothingEnabled=false;if(name==="farmhouse"){c.beginPath();c.rect(x,base-h,w,h);c.rect(x,base-h,w*100/418,h*130/282);c.clip("evenodd");}c.drawImage(im,x,base-h,w,h);c.restore();return true;}
 // Original pixel-art exterior renderer. Coordinates remain aligned to existing footprints.
 function coreBuilding(c,b){
  const [x,y,w,h,name,id]=b,W=w*16,H=h*16,base=(y+h)*16;
@@ -29,7 +29,7 @@ function coreBuilding(c,b){
 export function drawBuilding(c,b){
  const [x,y,w,h,name,id]=b, W=w*16, H=h*16, base=(y+h)*16;
  const R=(x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))};
- if((id==="barn"||id==="coop")&&drawFarmAsset(c,id==="coop"?"chicken_coop":id,x*16,base,W))return;
+ if((id==="barn"||id==="coop")&&drawFarmAsset(c,id==="coop"?"chicken_coop":id,x*16,base,id==="coop"?W+8:W))return;
  const variant=id.startsWith("home")?Number(id.slice(-1)):0;
  const height=({bakery:4,smith:3.5,tailor:6.5,shop:5.5,barn:6,coop:3})[id]??[5,4,6,4.5,5.5,3.5][(variant+5)%6];
  coreBuilding(c,[x,y+h-height,w,height,name,id]);

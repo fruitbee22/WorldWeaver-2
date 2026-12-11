@@ -365,3 +365,7 @@ Village paths use irregular stone autotiles rather than rectangular cobble brick
 
 ## 0.8.1
 Illustrated farmhouse, barn, coop and well; proportional sizing and existing footprint anchors. Shipping bin and other farm assets reserved pending placement verification. No gameplay or save changes.
+
+
+## 0.8.1a
+Enlarge farmhouse and barn within available space, mask stray farmhouse label, expand collision footprints, protect existing plots and sprinklers. Coop entrance adjusted. Visual testing pending.

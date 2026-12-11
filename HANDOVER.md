@@ -256,3 +256,7 @@ Village P tiles use stone autotiles; rotate center texture per coordinate, prese
 
 ## 0.8.1
 Farm artwork in assets/buildings/farm; drawFarmAsset preserves aspect ratio and anchors to existing base. Farmhouse, barn, coop and well integrated with fallback. Shipping bin not yet integrated; verify interaction alignment and collision visually before further changes.
+
+
+## 0.8.1a
+Farmhouse width 160, barn 192, coop 88 logical px; farmhouse source label masked at render time. Footprints expanded conservatively to avoid path/well/crop conflicts; existing occupied plots remain accessible. Door alignment and visual overlap require browser testing.

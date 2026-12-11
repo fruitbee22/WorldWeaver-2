@@ -333,3 +333,7 @@ Player-marked woodland polygons, six shrub clusters and southward eastern path. 
 
 ## 0.7.6g
 Depth-sort woodland relative to player row: foreground trees and bushes render after Venus, background vegetation before. Existing solid trunk and shrub tile collision retained.
+
+
+## 0.7.7
+Shared procedural pixel exterior renderer for village shops, homes, barn and coop: tiled roofs, masonry, timber, windows, flowers and signs. Existing cottage artwork retained. No map or interaction changes. Browser testing pending.

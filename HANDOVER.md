@@ -224,3 +224,7 @@ Annotated screenshot approximated by woodland polygons and shrub ellipses in map
 
 ## 0.7.6g
 Woodland row bounds enable two-pass player-relative depth rendering. NPC depth sorting not changed. Browser verification pending.
+
+
+## 0.7.7
+Shared exterior renderer in ui/buildings.js; barn and coop now use it. Existing cottage sprite retained; bespoke sprites, interiors and building depth sorting remain pending. No collision or save changes. Browser verification pending.

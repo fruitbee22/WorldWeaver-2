@@ -361,3 +361,7 @@ Illustrated dirt and village cobble paths with neighbor-aware quadrant autotilin
 
 ## 0.8.0a
 Village paths use irregular stone autotiles rather than rectangular cobble bricks, with deterministic rotated center tiles. Visual testing pending.
+
+
+## 0.8.1
+Illustrated farmhouse, barn, coop and well; proportional sizing and existing footprint anchors. Shipping bin and other farm assets reserved pending placement verification. No gameplay or save changes.

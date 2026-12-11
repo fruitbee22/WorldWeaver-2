@@ -252,3 +252,7 @@ Path PNG pack present in assets/environment/paths (72 files). Terrain renderer u
 
 ## 0.8.0a
 Village P tiles use stone autotiles; rotate center texture per coordinate, preserve oriented grass edges. No map or save changes. Visual seams pending testing.
+
+
+## 0.8.1
+Farm artwork in assets/buildings/farm; drawFarmAsset preserves aspect ratio and anchors to existing base. Farmhouse, barn, coop and well integrated with fallback. Shipping bin not yet integrated; verify interaction alignment and collision visually before further changes.

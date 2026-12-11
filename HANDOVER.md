@@ -291,3 +291,6 @@ Pond Q and vegetation T/U behind bakery/store and along plaza edge. Existing col
 
 ### 0.8.3b
 Garden annex extends east of shops to retain existing coordinates. Bench interaction opens leisure menu; fishing uses existing pond minigame. Sprite alignment and browser testing pending.
+
+### 0.8.3c
+Garden paths retain walkable P tiles but render grass and individual procedural stones. Added trees and shrubs to original pond pocket. Visual testing pending.

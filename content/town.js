@@ -25,3 +25,6 @@ for(const [x,y] of [[38,11],[39,11],[40,11],[41,11],[41,10]])grid[y][x]="P";
 for(const [x,y] of [[42,10],[49,10]])grid[y][x]="B";
 for(const [x,y] of [[27,2],[28,2],[29,2],[30,2],[26,3],[27,3],[28,3],[29,3],[30,3],[30,4],[30,5],[30,6],[30,7]])if(grid[y][x]==="Q")grid[y][x]="G";
 townMaps.village=grid.map(row=>row.join(""));
+
+// Restore the original shopping garden as a wooded pocket.
+garden("T",[[26,1],[27,2],[29,2],[30,3],[30,5],[30,7],[32,1],[34,2],[36,1]]);garden("U",[[26,3],[28,2],[30,4],[30,8],[32,2]]);townMaps.village=grid.map(row=>row.join(""));

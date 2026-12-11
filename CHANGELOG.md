@@ -400,3 +400,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.3b
 - Market pond garden annex, sprite paths and benches, fishing from southern shore. Existing shop coordinates retained. Browser visual validation pending.
+
+## 0.8.3c
+- Grass-backed irregular stepping stones and additional seasonal trees behind shops.

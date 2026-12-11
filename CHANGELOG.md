@@ -377,3 +377,7 @@ Illustrated four village shops and preliminary edge decorations. Existing shop l
 
 ## 0.8.2a
 Triple-resolution village canvas, corrected tap coordinates, player-relative building layering, temporarily hide damaged lantern sprites. Source artwork repair pending.
+
+
+## 0.8.2b
+Connect all four shop entrances to plaza paths, adjust bakery and tailor interaction columns, add provisional dark backing to damaged sprite regions.

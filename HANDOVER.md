@@ -244,3 +244,7 @@ Woodland renderer loads uploaded tree and shrub PNGs, scales proportionally to 4
 
 ## 0.7.9a
 Woodland uses mixed coordinate hash, seasonal pools, 38–55px tree heights and offsets within existing tiles. Map layout and collision unchanged; visual test pending.
+
+
+## 0.8.0
+Path PNG pack present in assets/environment/paths (72 files). Terrain renderer uses dirt and cobble 3x3 autotiles with quadrant selection, retaining fallback. Bridges, decals and stone assets reserved for later. No collision or save changes. Visual seams and deployment pending verification.

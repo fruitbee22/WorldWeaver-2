@@ -353,3 +353,7 @@ Illustrated seasonal woodland sprites, deterministic shrub variety, existing dep
 
 ## 0.7.9a
 Seeded seasonal tree selection, varied scale and small visual offsets to reduce grid appearance; unchanged collision tiles.
+
+
+## 0.8.0
+Illustrated dirt and village cobble paths with neighbor-aware quadrant autotiling. Seasonal green edges limited to spring/summer. Existing map and saves unchanged. Browser testing pending.

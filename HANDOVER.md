@@ -236,3 +236,7 @@ Exterior silhouettes varied by building type; original map footprints retained. 
 
 ## 0.7.8
 Grass PNG assets in assets/environment/grass loaded by terrain.js; 64px source scaled to existing 16px logical tiles. Plain grass dominates, decorative variants sparse. Existing fallback and autumn/winter palettes retained. Transition textures not yet used; seams and browser rendering pending verification.
+
+
+## 0.7.9
+Woodland renderer loads uploaded tree and shrub PNGs, scales proportionally to 44–50 logical pixels for trees and 17 for shrubs, anchors at tile base. Existing procedural fallback and player depth passes retained. Special fruit trees, saplings and logs reserved for later mechanics. No save or map changes. Browser testing pending.

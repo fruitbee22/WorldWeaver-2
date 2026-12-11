@@ -345,3 +345,7 @@ Distinct exterior heights and architectural features for shops, barn, coop and h
 
 ## 0.7.8
 Use uploaded grass PNGs for spring/summer outdoor terrain with deterministic sparse variants. Keep existing autumn/winter and path rendering. Transition assets reserved for future autotiling. No map/save changes. Browser testing pending.
+
+
+## 0.7.9
+Illustrated seasonal woodland sprites, deterministic shrub variety, existing depth passes and collision retained. Browser visual testing pending.

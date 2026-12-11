@@ -389,3 +389,7 @@ Replacement bakery PNG cache refresh, remove temporary chalkboard backing, conne
 
 ## 0.8.2d
 Refresh bakery image URL using replacement asset revision.
+
+
+## 0.8.3
+Rearrange plaza shops, northern lane and door paths; update NPC routes and shop exits. Fountain and stalls pending.

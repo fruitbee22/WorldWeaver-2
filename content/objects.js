@@ -1,7 +1,7 @@
 import {kitchen} from "../engine/cooking.js?v=054";
 import {inspectables} from "./inspect.js?v=041";
-import {npcs} from "./npcs.js?v=056";
-import {buildings} from "./town.js?v=082c";
+import {npcs} from "./npcs.js?v=083";
+import {buildings} from "./town.js?v=083";
 export const objects={farm:[{id:"enter",name:"Farmhouse door",x:6,y:7}],house:[{id:"exit",name:"Exit farmhouse",x:5,y:9},{id:"bed",name:"Bed",x:2,y:2},{id:"chest",name:"Chest",x:7,y:1}]};
 for(const [id,bs] of Object.entries(buildings))objects[id]=bs.map(([x,y,w,h,name,id])=>({id,name,x:x+Math.floor(w/2),y:y+h-1}));
 objects.village.push(...npcs);
@@ -26,7 +26,7 @@ objects.house=objects.house.filter(o=>o.id!=="bed").map(o=>o.id==="exit"?{...o,x
 objects.house.push(kitchen);
 
 objects.storeInterior=[{id:"storeCounter",name:"Shop counter",x:7,y:3},{id:"storeExit",name:"Exit shop",x:7,y:9}];objects.smithInterior=[{id:"smithCounter",name:"Forge counter",x:7,y:3},{id:"smithExit",name:"Exit blacksmith",x:7,y:9}];
-for(const [id,x] of [["shop",10],["bakery",29],["smith",8],["tailor",32]])objects.village.find(o=>o.id===id).x=x;
+for(const [id,x] of [["shop",37],["bakery",25],["smith",8],["tailor",11]])objects.village.find(o=>o.id===id).x=x;
 
 for(const id of ["bakery","tailor"])objects[id+"Interior"]=[{id:id+"Counter",name:id==="bakery"?"Bakery counter":"Tailor counter",x:7,y:3},{id:id+"Exit",name:"Exit "+id,x:7,y:9},...(id==="bakery"?[{id:"bakeryRequests",name:"Deliver bakery requests",x:10,y:3}]:[])];
 

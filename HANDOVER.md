@@ -280,3 +280,7 @@ Bakery asset cache-busted; temporary backing removed. Door column 29, continuous
 
 ## 0.8.2d
 Bakery image cache key now matches replacement blob revision 357dbe97112c. Deployment and visual verification pending.
+
+
+## 0.8.3
+Village map 40x32; blacksmith northwest, bakery and store northeast, tailor southwest. Existing residential and park exits retained. Door and NPC coordinates updated. Fountain, stalls and decoration collision pending. Browser testing required.

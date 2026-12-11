@@ -30,11 +30,11 @@ import {weekday,marketOpen,stall,marketGoods,marketTrade} from "../engine/market
 import {renderInventory} from "./inventory.js?v=068d";
 import {npcs,tickNPC,facePlayer,syncRoutines,routine} from "../content/npcs.js?v=083";
 import {showPortrait} from "../content/portraits.js?v=018";
-import {exits} from "../content/town.js?v=083";
+import {exits} from "../content/town.js?v=083a";
 import {wallet,trade,goods,bakeryGoods,tailorGoods} from "../engine/shop.js?v=071";
 import {starter,farmAction,grow} from "../engine/farming.js?v=081a";
-import {graphical} from "../content/maps.js?v=083";import {objects,spicyObject} from "../content/objects.js?v=083";
-import {move,findPath,position,walkable} from "../engine/movement.js?v=083";import {drawWorld} from "./world.js?v=083";
+import {graphical} from "../content/maps.js?v=083a";import {objects,spicyObject} from "../content/objects.js?v=083a";
+import {move,findPath,position,walkable} from "../engine/movement.js?v=083a";import {drawWorld} from "./world.js?v=083a";
 import {demo} from "../content/dialogue-demo.js";import {start,choose} from "../engine/dialogue.js";import {renderDialogue} from "./dialogue.js";
 import {sleep} from "../engine/player.js?v=068a";
 import {formatClock,advance} from "../engine/clock.js";import {travel} from "../engine/travel.js";import {locations} from "../content/locations.js";

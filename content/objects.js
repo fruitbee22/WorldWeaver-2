@@ -1,7 +1,7 @@
 import {kitchen} from "../engine/cooking.js?v=054";
 import {inspectables} from "./inspect.js?v=041";
 import {npcs} from "./npcs.js?v=083";
-import {buildings} from "./town.js?v=083";
+import {buildings} from "./town.js?v=083a";
 export const objects={farm:[{id:"enter",name:"Farmhouse door",x:6,y:7}],house:[{id:"exit",name:"Exit farmhouse",x:5,y:9},{id:"bed",name:"Bed",x:2,y:2},{id:"chest",name:"Chest",x:7,y:1}]};
 for(const [id,bs] of Object.entries(buildings))objects[id]=bs.map(([x,y,w,h,name,id])=>({id,name,x:x+Math.floor(w/2),y:y+h-1}));
 objects.village.push(...npcs);

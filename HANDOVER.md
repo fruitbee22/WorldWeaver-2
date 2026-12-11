@@ -284,3 +284,7 @@ Bakery image cache key now matches replacement blob revision 357dbe97112c. Deplo
 
 ## 0.8.3
 Village map 40x32; blacksmith northwest, bakery and store northeast, tailor southwest. Existing residential and park exits retained. Door and NPC coordinates updated. Fountain, stalls and decoration collision pending. Browser testing required.
+
+
+## 0.8.3a
+Pond Q and vegetation T/U behind bakery/store and along plaza edge. Existing collision blocks these tiles. Pond uses existing procedural water renderer, no boardwalk. Narrow gap limits pond width; visual testing pending.

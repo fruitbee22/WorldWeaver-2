@@ -393,3 +393,7 @@ Refresh bakery image URL using replacement asset revision.
 
 ## 0.8.3
 Rearrange plaza shops, northern lane and door paths; update NPC routes and shop exits. Fountain and stalls pending.
+
+
+## 0.8.3a
+Shopping garden pond, seasonal trees and shrub clusters based on annotated screenshot; grass-only placement preserves paths and buildings.

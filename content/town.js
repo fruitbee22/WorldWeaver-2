@@ -8,3 +8,10 @@ const pave=(x1,y1,x2,y2,t="P")=>{for(let y=y1;y<=y2;y++)for(let x=x1;x<=x2;x++)g
 pave(17,1,21,30);pave(3,12,36,20);pave(1,14,38,17);pave(7,10,10,12);pave(24,10,26,12);pave(36,10,38,12);pave(33,11,38,14);pave(10,20,12,20);pave(10,27,12,28);pave(10,28,21,29);
 for(const [x,y,w,h] of buildings.village)pave(x,y,x+w-1,y+h-1,"H");
 townMaps.village=grid.map(row=>row.join(""));
+
+// Shopping garden: hand-marked pond and seasonal vegetation, grass only.
+const garden=(t,points)=>{for(const [x,y] of points)if(grid[y]?.[x]==="G")grid[y][x]=t;};
+garden("Q",[[27,2],[28,2],[29,2],[30,2],[26,3],[27,3],[28,3],[29,3],[30,3],[30,4],[30,5],[30,6],[30,7]]);
+garden("T",[[23,2],[25,2],[22,3],[20,5],[22,7],[33,2],[35,2],[37,2],[38,3]]);
+garden("U",[[26,1],[28,1],[30,1],[29,4],[30,8],[30,9],[28,11],[29,11],[30,11],[31,11]]);
+townMaps.village=grid.map(row=>row.join(""));

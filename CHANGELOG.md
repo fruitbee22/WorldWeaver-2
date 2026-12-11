@@ -373,3 +373,7 @@ Enlarge farmhouse and barn within available space, mask stray farmhouse label, e
 
 ## 0.8.2
 Illustrated four village shops and preliminary edge decorations. Existing shop locations, collision and interaction logic unchanged. Plaza relocation and fountain pending.
+
+
+## 0.8.2a
+Triple-resolution village canvas, corrected tap coordinates, player-relative building layering, temporarily hide damaged lantern sprites. Source artwork repair pending.

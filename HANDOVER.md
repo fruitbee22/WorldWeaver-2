@@ -264,3 +264,7 @@ Farmhouse width 160, barn 192, coop 88 logical px; farmhouse source label masked
 
 ## 0.8.2
 28 plaza PNGs verified in assets/buildings/market_plaza. Four shop sprites drawn at existing footprints with aspect ratio preserved; preliminary decorative sprites are visual only. Door alignment and visual testing pending. Next: relocate shops around northern residential lane, add fountain and stalls with collision.
+
+
+## 0.8.2a
+Village canvas uses 3x backing resolution with logical camera and tap coordinates preserved. Buildings in front of player render after player. NPC-specific depth sorting, damaged source art and door alignment remain pending. Weather particles may appear finer in village. Browser testing pending.

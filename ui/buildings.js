@@ -1,6 +1,6 @@
 const plazaArt={};
 if(typeof Image!=="undefined")for(const name of ["general_store","bakery","blacksmith","tailor","noticeboard","flower_planter","bench_front","street_lamp"]){const im=new Image();im.src=new URL("../assets/buildings/market_plaza/"+name+".png",import.meta.url).href;plazaArt[name]=im;}
-export function drawPlazaAsset(c,name,x,base,w){const im=plazaArt[name];if(!im?.complete||!im.naturalWidth)return false;const h=w*im.naturalHeight/im.naturalWidth;c.save();c.imageSmoothingEnabled=false;c.drawImage(im,x,base-h,w,h);c.restore();return true;}
+export function drawPlazaAsset(c,name,x,base,w){const im=plazaArt[name];if(!im?.complete||!im.naturalWidth)return false;const h=w*im.naturalHeight/im.naturalWidth;c.save();c.imageSmoothingEnabled=true;c.imageSmoothingQuality="high";c.drawImage(im,x,base-h,w,h);c.restore();return true;}
 const farmArt={};
 if(typeof Image!=="undefined")for(const name of ["farmhouse","barn","chicken_coop","well","shipping_bin"]){const im=new Image();im.src=new URL("../assets/buildings/farm/"+name+".png",import.meta.url).href;farmArt[name]=im;}
 export function drawFarmAsset(c,name,x,base,w){const im=farmArt[name];if(!im?.complete||!im.naturalWidth)return false;const h=w*im.naturalHeight/im.naturalWidth;c.save();c.imageSmoothingEnabled=false;if(name==="farmhouse"){c.beginPath();c.rect(x,base-h,w,h);c.rect(x,base-h,w*100/418,h*130/282);c.clip("evenodd");}c.drawImage(im,x,base-h,w,h);c.restore();return true;}

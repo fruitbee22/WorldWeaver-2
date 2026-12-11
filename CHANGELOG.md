@@ -297,3 +297,7 @@ Outdoor terrain art pass: deterministic seasonal grass texture, varied dirt path
 
 ## 0.7.4
 Park pond visual overhaul: textured blue water, irregular shore pixels, reeds, lily pads and south-bank wooden boardwalk on existing path. No collision or fishing changes. New rivers and crossing bridges deferred. Browser verification pending.
+
+
+## 0.7.5
+Original procedural woodland art: conifers and broadleaf trees, seasonal foliage, layered highlights, roots, shadows and small flowering undergrowth. Viewport culling for woodland rendering. Existing tile positions and collision unchanged. Browser tests pending.

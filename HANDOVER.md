@@ -188,3 +188,7 @@ Visual terrain overhaul only; no crop or sprinkler relocation. New ui/terrain.js
 
 ## 0.7.4
 New ui/water.js draws existing park pond Q tiles and boardwalk on existing P tiles. No map geometry, collision, fishing or save changes. Farm rivers and actual crossing bridges deferred until layout pass. Browser and automated tests pending.
+
+
+## 0.7.5
+Woodland renderer in ui/woodland.js replaces outdoor tree atlas pass with original seasonal pixel sprites. Existing tree tiles only; no save or collision changes. Runtime and deployment unverified. Next: farm layout planning and save backup before geometry changes.

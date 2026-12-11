@@ -1,0 +1,20 @@
+// Original pixel vegetation, deterministic and purely decorative.
+const palettes={Spring:["#294e35","#426e39","#608e43","#86ad55"],Summer:["#244a32","#365f35","#4f8239","#75a04a"],Autumn:["#69442e","#9a5830","#c48038","#e0ac52"],Winter:["#405c59","#648078","#9bb6aa","#e3ece5"]};
+export function woodland(c,map,season,ox,oy,width,height){
+ const p=palettes[season]??palettes.Spring;
+ const r=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
+ for(let y=0;y<map.length;y++)for(let x=0;x<map[y].length;x++){
+ const a=x*16,b=y*16;if(a<ox-48||a>ox+width+48||b<oy-48||b>oy+height+64)continue;
+ if(map[y][x]!=="T")continue;
+ const n=(x*17+y*31+x*y)%7;
+ r(a-5,b+10,26,4,"rgba(35,50,25,.22)");
+ r(a+6,b-9,5,24,"#65452f");r(a+7,b-8,2,22,"#a47b50");r(a+2,b+13,12,2,"#65452f");
+ if(n<3){
+ for(let i=0;i<4;i++){const z=b-37+i*9,ww=10+i*7,l=a+8-Math.floor(ww/2);r(l+3,z,ww-6,4,p[1]);r(l,z+4,ww,9,p[0]);r(l+2,z+3,ww-5,6,p[2]);r(l+4,z+3,Math.max(2,ww-12),2,p[3]);}
+ }else{
+ const lift=n%3*3;
+ for(const [u,v,ww,hh] of [[-8,-22,32,19],[-4,-32,25,23],[3,-37,15,17],[-12,-17,17,14],[14,-20,15,14]]){r(a+u,b+v-lift,ww,hh,p[0]);r(a+u+2,b+v-lift+1,ww-4,hh-5,p[1]);r(a+u+3,b+v-lift+2,ww-7,Math.max(3,hh-10),p[2]);r(a+u+5,b+v-lift+3,Math.max(2,ww-13),2,p[3]);}
+ }
+ if(n%3===0){r(a-5,b+10,10,5,p[0]);r(a-3,b+7,7,5,p[2]);if(season!=="Winter"){r(a-3,b+8,2,2,"#d6b86b");r(a+1,b+10,2,2,"#e6c8a2")}}
+ }
+}

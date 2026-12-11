@@ -303,3 +303,6 @@ Village pond uses sprite only; collision unchanged. Visual verification pending.
 
 ### 0.8.3e
 Decorative foliage anchors in ui/woodland.js; no collision changes. Browser visual validation pending.
+
+### 0.8.3f
+Village-only ground shadows and duplicate tree suppression; collision unchanged. Visual validation pending.

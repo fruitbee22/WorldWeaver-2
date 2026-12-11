@@ -412,3 +412,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.3e
 - Layered seasonal trees and overlapping fractional-tile hedges around market shops and pond.
+
+## 0.8.3f
+- Suppress duplicate grid trees behind shops in favor of depth-sorted layered foliage; add soft ground shadows.

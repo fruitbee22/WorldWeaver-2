@@ -321,3 +321,7 @@ Connect east farm dirt paths on rows 15–16; existing saved plots and sprinkler
 
 ## 0.7.6d
 Widen east connector to three tiles (rows 14–16), preserving occupied grass tiles.
+
+
+## 0.7.6e
+Replace former straight internal tree boundary with staggered woodland groves and open gaps; preserve occupied crop and sprinkler tiles.

@@ -212,3 +212,7 @@ State-aware farm connector preserves occupied grass tiles until cleared. Zoom mi
 
 ## 0.7.6d
 East connector now three tiles wide, matching bridge. Existing plot/sprinkler protection retained. Browser verification pending.
+
+
+## 0.7.6e
+Internal tree wall broken into groves around x47–51; outer boundaries unchanged, connector preserved. Occupied new tree tiles stay grass. Browser testing pending.

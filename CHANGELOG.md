@@ -460,3 +460,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.6b
 - Deeper excavation rewards: quartz, amethyst, ruby, shell fossils and ancient coins. Gems sell at the general store; artefacts update the existing journal.
+
+## 0.8.7
+- Endless descending excavation, multi-hit hardness, no time cost or swing limit, depth-based rare loot, reset on cave exit.

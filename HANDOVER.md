@@ -389,3 +389,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.9.2a: park terrain overrides x22–36 y1–16 reset once, backed up; decoration layout unchanged. Visual test pending.
 
 0.9.2b: copy layout exports current location, decorations and terrain without modifying saved data. Mobile clipboard testing pending.
+
+0.9.3: content/park-layout.js stores exact exported 39 decorations and 38 terrain overrides. Existing local layouts take precedence. Browser testing pending.

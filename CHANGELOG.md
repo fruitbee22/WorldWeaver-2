@@ -532,3 +532,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.2b
 - Copy map layout JSON to clipboard, with manual text fallback.
+
+## 0.9.3
+- Adopt Lucy's exported park layout as default; preserve existing local custom layouts.

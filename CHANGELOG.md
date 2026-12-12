@@ -544,3 +544,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.4b
 - Restore two accidental grass tiles on park paths, including existing local layouts.
+
+## 0.9.4c
+- Adopt expanded player-designed park woodland and paths as default.

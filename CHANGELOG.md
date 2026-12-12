@@ -538,3 +538,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.4
 - Bram buys all six mining minerals; Saturday mineral stall pays approximately 30% more.
+
+## 0.9.4a
+- Reduce Saturday mineral premium to 10%, rounded to whole gold.

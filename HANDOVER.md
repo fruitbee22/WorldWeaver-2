@@ -395,3 +395,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.9.4: smith mineral sales with single/all buttons; market stock extended to quartz, amethyst and ruby. Fossils and relics unchanged. Browser testing pending.
 
 0.9.4a: Saturday mineral prices rebalanced; Bram unchanged.
+
+0.9.4b: targeted one-time terrain migration for 28,15 and 33,17; other edits untouched. Browser verification pending.

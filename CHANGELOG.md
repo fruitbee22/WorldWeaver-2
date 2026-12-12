@@ -487,3 +487,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.8f
 - Move Fennick's reading bench west of the central path, clear of market stalls.
+
+## 0.8.8g
+- Permanent market-border greenery and tree decoration asset folder.

@@ -424,3 +424,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.4
 - General store 25×18 interior, textured flooring, illustrated furniture, collision and shopping interactions.
+
+## 0.8.5
+- NPC cross-map walking, obstacle-aware routing and ambient emoji conversations.

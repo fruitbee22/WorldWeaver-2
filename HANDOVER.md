@@ -315,3 +315,6 @@ Restore 0.8.3f foliage density; background pass precedes grid trees. Verify mark
 
 ### 0.8.4
 Store layout defined in content/store.js; furniture renderer ui/store.js. Existing shop inventory reused. Browser testing and sprite alignment pending.
+
+### 0.8.5
+NPC activities use destination maps and waypoint routes. Social bubbles are ambient, not canon dialogue. Browser testing pending.

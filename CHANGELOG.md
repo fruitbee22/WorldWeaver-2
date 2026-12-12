@@ -445,3 +445,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.5e
 - Bram tree snoozes and Fennick bench reading, dedicated park targets and temporary hobby poses.
+
+## 0.8.5f
+- Move reading bench off path onto grass and Bram's snooze target south of tree grove.

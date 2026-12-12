@@ -472,3 +472,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.8a
 - Integrate four uploaded market stall illustrations, 4-tile visual width, high-resolution park canvas and asset-specific cache keys.
+
+## 0.8.8b
+- Permanent southeast cobblestone market square, larger stalls, shadows, bunting and adjacent merchant placeholders.

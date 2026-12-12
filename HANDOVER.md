@@ -349,3 +349,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.8.8: market park only, Saturday 8–17. Three travelling stall placeholders plus existing Fennick stall; full NPCs and collision/visual testing pending. Provisional stock/prices.
 
 0.8.8a: verified all four PNGs on engine-dev. Existing stall interaction coordinates retained; visual overlap and collision still need browser testing.
+
+0.8.8b: market square x22–36 y19–30; visual paving only, existing walkable terrain preserved. Stalls at (24,23),(32,23),(24,29),(32,29). Merchant placeholders beside stalls, collision and visual testing pending.

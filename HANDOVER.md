@@ -367,3 +367,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.8.9: northeast lake and walkable dock tiles; market untouched. Procedural water and timber, browser and existing-position migration testing pending.
 
 0.8.9a: lake bridge uses walkable P tiles; pond art clipped to water footprint; landscaping follows annotated screenshot approximately. Browser alignment pending.
+
+0.8.9b: separate shore sprites drawn after dock; water uses interior crop of pond art. Visual alignment and crop need browser verification; collision unchanged.

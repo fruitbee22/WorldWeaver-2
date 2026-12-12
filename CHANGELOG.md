@@ -499,3 +499,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.9a
 - Lake landscaping, L-shaped crossing and clipped illustrated pond artwork.
+
+## 0.8.9b
+- Full lake water texture and separately layered shoreline rocks, raised waterfall and lilies.

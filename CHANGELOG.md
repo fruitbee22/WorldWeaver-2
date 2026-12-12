@@ -430,3 +430,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.5
 - NPC pathfinding, evening park routines, ambient paired emoji conversations and interactions outside plaza.
+
+## 0.8.5a
+- NPC personal space, separated park routes, blocked-route sidesteps, conversations near player and hidden name labels during bubbles.

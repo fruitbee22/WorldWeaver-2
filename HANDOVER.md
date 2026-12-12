@@ -321,3 +321,5 @@ NPC activities use destination maps and waypoint routes. Social bubbles are ambi
 
 ### 0.8.5
 NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. Schedule transitions currently relocate NPCs rather than simulate inter-map travel. Browser testing pending.
+
+0.8.5a: NPC movement no longer pauses for proximity alone. Two-tile Manhattan NPC spacing; fallback sidesteps; browser verification pending.

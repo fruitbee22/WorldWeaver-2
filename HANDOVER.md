@@ -337,3 +337,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.8.5g: provisional ambient hobby lines, not canonical story dialogue; no relationship rewards or time cost. Browser testing pending.
 
 0.8.6: 8x9 excavation grid, 18+6*tier blocks per cave session, 3–12 base minutes, existing stone/copper/iron items. Cave gate transition resets session; closing modal does not. Browser testing pending.
+
+0.8.6a: explicit cave exit returns to park mine entrance arrival tile (19,3), resets excavation, saves state. No extra time cost. Browser verification pending.

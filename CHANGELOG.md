@@ -454,3 +454,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.6
 - Cave excavation grid, exposed block digging, per-block time and pickaxe session limits, saved progress and ore rewards.
+
+## 0.8.6a
+- Add top close control and explicit cave exit to park from excavation and cave map.

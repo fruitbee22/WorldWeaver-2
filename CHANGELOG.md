@@ -502,3 +502,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.9b
 - Full lake water texture and separately layered shoreline rocks, raised waterfall and lilies.
+
+## 0.9.0
+- Park decoration editor with touch dragging, sprite library, transform controls, local persistence and JSON export.

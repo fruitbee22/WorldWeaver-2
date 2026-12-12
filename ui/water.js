@@ -1,3 +1,4 @@
+import {parkDock} from "../content/town.js?v=089";
 // Existing park pond footprint retained. Decorative shore and boardwalk.
 export function drawPond(c,map,park=true){
  const r=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
@@ -13,7 +14,7 @@ export function drawPond(c,map,park=true){
  if((x*17+y*31)%9===0){r(a+5,b+6,6,4,"#548c47");r(a+6,b+5,4,6,"#548c47");r(a+8,b+5,2,2,"#287eaa");if((x+y)%2===0)r(a+6,b+6,2,2,"#e9b5cf")}
  }
  // Walkable existing path along the south bank, styled as a wooden boardwalk.
- if(park)for(let x=23;x<=32;x++){if(map[14]?.[x]!=="P")continue;const a=x*16,b=14*16;r(a,b,16,16,"#9d7045");for(let i=0;i<16;i+=4){r(a,b+i,16,1,"#65492f");r(a,b+i+1,16,1,"#c29a62")}r(a,b,16,2,"#6f5034");r(a,b+14,16,2,"#6f5034");if(x%2===1){r(a+1,b-2,3,5,"#68492e");r(a+1,b+13,3,5,"#68492e")}}
+ if(park){const dock=new Set(parkDock.map(([x,y])=>x+","+y));for(const [x,y] of parkDock){const a=x*16,b=y*16;r(a,b,16,16,"#ad8051");for(let i=0;i<16;i+=4){r(a,b+i,16,1,"#705034");r(a,b+i+1,16,1,"#d1aa72");r(a+((x+y+i)%3)*5,b+i+2,1,1,"#785a3b");}for(const [dx,dy] of [[0,-1],[0,1],[-1,0],[1,0]])if(!dock.has((x+dx)+","+(y+dy))){const u=dx<0?0:dx>0?14:0,v=dy<0?0:dy>0?14:0;r(a+u,b+v,dx?2:16,dy?2:16,"#795336");if((x+y)%2===0){r(a+(dx>0?13:1),b+(dy>0?12:1),3,4,"#63452e");r(a+(dx>0?13:1),b+(dy>0?12:1),3,1,"#e0b57d");}}}}
 }
 
 export function drawFarmRiver(c,map){drawPond(c,map,false);for(let y=14;y<=16;y++){const center=55+Math.round(2*Math.sin(y/5));for(let x=center-1;x<=center+1;x++){const a=x*16,b=y*16;c.fillStyle="#9d7045";c.fillRect(a,b,16,16);for(let i=0;i<16;i+=4){c.fillStyle="#67482f";c.fillRect(a+i,b,1,16);c.fillStyle="#c39b64";c.fillRect(a+i+1,b,1,16)}if(y===14||y===16){c.fillStyle="#65482e";c.fillRect(a,b+(y===14?0:13),16,3)}}}}

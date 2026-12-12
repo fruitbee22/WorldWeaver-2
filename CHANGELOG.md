@@ -493,3 +493,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.8h
 - Tree-attached Saturday garlands using seasonal tree sprite dimensions and depth passes.
+
+## 0.8.9
+- Enlarged rounded park lake with wraparound wooden dock and shoreline fishing.

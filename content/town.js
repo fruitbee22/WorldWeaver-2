@@ -37,3 +37,6 @@ townMaps.village=grid.map(row=>row.join(""));
 // Permanent greenery in the strip north of the market square.
 export const parkDecorationTrees=[[24,18],[29,18],[34,18]];
 for(const [x,y,t] of [...parkDecorationTrees.map(([x,y])=>[x,y,"T"]),[26,18,"U"],[27,18,"U"],[31,18,"U"],[32,18,"U"],[36,18,"U"]]){const row=townMaps.park[y];if(row[x]==="G")townMaps.park[y]=row.slice(0,x)+t+row.slice(x+1);}
+
+// Lake and continuous walkable boardwalk in the northeast park quadrant.
+const lakeGrid=townMaps.park.map(row=>row.split(""));for(let y=1;y<=13;y++)for(let x=22;x<=36;x++)lakeGrid[y][x]="G";for(let y=3;y<=12;y++)for(let x=23;x<=35;x++)if(((x-29)/6.8)**2+((y-7.5)/5.2)**2<=1)lakeGrid[y][x]="Q";export const parkDock=[];for(let y=2;y<=14;y++)for(let x=22;x<=36;x++)if(lakeGrid[y][x]!=="Q"&&[-1,0,1].some(dy=>[-1,0,1].some(dx=>lakeGrid[y+dy]?.[x+dx]==="Q"))){lakeGrid[y][x]="P";parkDock.push([x,y]);}for(let x=22;x<=29;x++){lakeGrid[13][x]="P";if(!parkDock.some(([a,b])=>a===x&&b===13))parkDock.push([x,13]);}lakeGrid[14][29]="P";townMaps.park=lakeGrid.map(row=>row.join(""));

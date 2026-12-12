@@ -484,3 +484,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.8e
 - Saturday-only stall collision and wider counter interaction areas.
+
+## 0.8.8f
+- Move Fennick's reading bench west of the central path, clear of market stalls.

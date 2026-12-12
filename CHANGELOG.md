@@ -475,3 +475,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.8b
 - Permanent southeast cobblestone market square, larger stalls, shadows, bunting and adjacent merchant placeholders.
+
+## 0.8.8c
+- Correct market paving adjacency; use existing base character atlas for merchant placeholders; hide resource graphics within square.

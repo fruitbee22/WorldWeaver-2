@@ -451,3 +451,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.5g
 - Contextual hobby interaction choices: gently wake Bram or leave him sleeping; ask Fennick about his book or leave him reading.
+
+## 0.8.6
+- Cave excavation grid, exposed block digging, per-block time and pickaxe session limits, saved progress and ore rewards.

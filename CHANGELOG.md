@@ -526,3 +526,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.2
 - Curated lake shoreline rocks, reeds, waterfall and lilies; migrate local lake decoration layout once with backup.
+
+## 0.9.2a
+- Restore original lake terrain by clearing local editor overrides in lake area once.

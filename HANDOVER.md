@@ -361,3 +361,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.8.8f: reading bench and hobby destination moved to (15,19); visual check pending.
 
 0.8.8g: tree anchors (24,18),(29,18),(34,18), shrubs between; decoration sprites pending upload and alignment. Visual check pending.
+
+0.8.8h: all 12 decoration PNGs registered; pink bunting, lantern and wisteria selected for three market trees. Alignment estimated from sprite bounds; visual tuning pending.

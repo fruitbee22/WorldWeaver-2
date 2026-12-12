@@ -490,3 +490,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.8g
 - Permanent market-border greenery and tree decoration asset folder.
+
+## 0.8.8h
+- Tree-attached Saturday garlands using seasonal tree sprite dimensions and depth passes.

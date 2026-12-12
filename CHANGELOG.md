@@ -463,3 +463,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.7
 - Endless descending excavation, multi-hit hardness, no time cost or swing limit, depth-based rare loot, reset on cave exit.
+
+## 0.8.7a
+- Clustered ore veins, progressive cracks, strike and break effects, depth transition animation.

@@ -433,3 +433,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.5a
 - NPC personal space, separated park routes, blocked-route sidesteps, conversations near player and hidden name labels during bubbles.
+
+## 0.8.5b
+- Persist NPC map, position, direction and route progress in save state; autosave changed NPC snapshots and restore on load/import/slot switch.

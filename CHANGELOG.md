@@ -439,3 +439,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.5c
 - Individual NPC walking pace, leisure pauses, personality-specific emoji topics and distinct park circuits; remove duplicate NPC interaction entries.
+
+## 0.8.5d
+- Intentional NPC social meetings: approach partner, alternate emoji bubbles, resume routine; remove solitary leisure bubbles.

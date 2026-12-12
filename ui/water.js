@@ -1,4 +1,4 @@
-import {drawDecor} from "./map-editor.js?v=090a";
+import {drawDecor} from "./map-editor.js?v=090c";
 import {parkDock,parkBridge} from "../content/town.js?v=089a";
 // Existing park pond footprint retained. Decorative shore and boardwalk.
 export function drawPond(c,map,park=true){

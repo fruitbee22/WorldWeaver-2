@@ -511,3 +511,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.0b
 - Clean park water base without baked lily pads or reeds.
+
+## 0.9.0c
+- Compact editor toolbar, fullscreen with expanded-view fallback, collapsible tools and one-pixel/one-degree adjustments.

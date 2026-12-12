@@ -375,3 +375,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.9.0a: camera independent of player position in park editor; existing zoom controls retained. Browser touch testing pending.
 
 0.9.0b: removed cropped pond image and procedural park lilies/reeds; clean procedural water restored, editable decorations retained. Browser check pending.
+
+0.9.0c: editor UI only; saved layout key unchanged. Fullscreen browser support and mobile layout need visual testing.

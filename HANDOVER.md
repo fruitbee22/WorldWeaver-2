@@ -325,3 +325,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.8.5a: NPC movement no longer pauses for proximity alone. Two-tile Manhattan NPC spacing; fallback sidesteps; browser verification pending.
 
 0.8.5b: optional npcState field, schema unchanged. Old saves initialise once. NPC autosave writes current active game state to existing autosave key; manual slots remain explicit snapshots. Browser testing pending.
+
+0.8.5c: personalities registry in content/npcs.js with default profile for future NPCs. Leisure pauses are temporary, not persisted. No new sprites. Browser testing pending.

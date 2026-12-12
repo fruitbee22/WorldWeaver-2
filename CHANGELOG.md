@@ -436,3 +436,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.5b
 - Persist NPC map, position, direction and route progress in save state; autosave changed NPC snapshots and restore on load/import/slot switch.
+
+## 0.8.5c
+- Individual NPC walking pace, leisure pauses, personality-specific emoji topics and distinct park circuits; remove duplicate NPC interaction entries.

@@ -448,3 +448,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.5f
 - Move reading bench off path onto grass and Bram's snooze target south of tree grove.
+
+## 0.8.5g
+- Contextual hobby interaction choices: gently wake Bram or leave him sleeping; ask Fennick about his book or leave him reading.

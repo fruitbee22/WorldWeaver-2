@@ -371,3 +371,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.8.9b: separate shore sprites drawn after dock; water uses interior crop of pond art. Visual alignment and crop need browser verification; collision unchanged.
 
 0.9.0: editor manages lake shore sprites and new decorations only, not baked terrain, trees or stalls. Two render layers, separate localStorage, export JSON. Browser testing pending.
+
+0.9.0a: camera independent of player position in park editor; existing zoom controls retained. Browser touch testing pending.

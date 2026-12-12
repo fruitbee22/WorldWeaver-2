@@ -505,3 +505,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.0
 - Park decoration editor with touch dragging, sprite library, transform controls, local persistence and JSON export.
+
+## 0.9.0a
+- Independent editor camera with touch panning and recenter control.

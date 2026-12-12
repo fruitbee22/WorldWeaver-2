@@ -353,3 +353,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.8.8b: market square x22–36 y19–30; visual paving only, existing walkable terrain preserved. Stalls at (24,23),(32,23),(24,29),(32,29). Merchant placeholders beside stalls, collision and visual testing pending.
 
 0.8.8c: visual paving map now supplies connected P neighbors; merchant body-a uses existing character renderer. Resource interactions/collision remain unchanged; browser verification pending.
+
+0.8.8d: merchant idle cycles four standing frames at 350ms per frame using existing world redraw loop; browser verification pending.

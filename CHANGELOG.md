@@ -478,3 +478,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.8c
 - Correct market paving adjacency; use existing base character atlas for merchant placeholders; hide resource graphics within square.
+
+## 0.8.8d
+- Animate market merchant standing idle frames.

@@ -345,3 +345,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.8.7: excavation schema v2 replaces old finite sessions on next open; inventory preserved. Top-row clearance shifts grid and damage indices. Ruby depth 25+, amethyst 12+, quartz 6+. Browser tests pending.
 
 0.8.7a: 28% neighbor vein propagation when eligible; new rows only for existing sessions. Partial hits avoid full world redraw. Browser testing pending.
+
+0.8.8: market park only, Saturday 8–17. Three travelling stall placeholders plus existing Fennick stall; full NPCs and collision/visual testing pending. Provisional stock/prices.

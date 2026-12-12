@@ -466,3 +466,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.7a
 - Clustered ore veins, progressive cracks, strike and break effects, depth transition animation.
+
+## 0.8.8
+- Saturday market relocated to community park with four distinct trading stalls and temporary merchant graphics.

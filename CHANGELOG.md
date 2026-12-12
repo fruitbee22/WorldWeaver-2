@@ -457,3 +457,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.6a
 - Add top close control and explicit cave exit to park from excavation and cave map.
+
+## 0.8.6b
+- Deeper excavation rewards: quartz, amethyst, ruby, shell fossils and ancient coins. Gems sell at the general store; artefacts update the existing journal.

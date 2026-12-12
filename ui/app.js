@@ -1,4 +1,4 @@
-import {inCave,beginDig,breakBlock,exposed,blocks,width} from "../engine/excavation.js?v=086";
+import {inCave,beginDig,breakBlock,exposed,blocks,width} from "../engine/excavation.js?v=086b";
 import {exhibits,milestones,donated,museumOpen,donate} from "../engine/museum.js?v=072";
 import {artefacts,archaeologyLevel,digSites,excavate} from "../engine/archaeology.js?v=071";
 import {bouquets,flowerLevel,canArrange,arrange} from "../engine/bouquets.js?v=070";
@@ -32,7 +32,7 @@ import {renderInventory} from "./inventory.js?v=068d";
 import {npcs,tickNPC,facePlayer,syncRoutines,routine,socialise,snapshotNPCs,restoreNPCs} from "../content/npcs.js?v=085f";
 import {showPortrait} from "../content/portraits.js?v=018";
 import {exits} from "../content/town.js?v=083c";
-import {wallet,trade,goods,bakeryGoods,tailorGoods} from "../engine/shop.js?v=071";
+import {wallet,trade,goods,bakeryGoods,tailorGoods} from "../engine/shop.js?v=086b";
 import {starter,farmAction,grow} from "../engine/farming.js?v=081a";
 import {graphical} from "../content/maps.js?v=084";import {objects,spicyObject} from "../content/objects.js?v=085f";
 import {move,findPath,position,walkable} from "../engine/movement.js?v=085f";import {drawWorld} from "./world.js?v=085f";
@@ -133,7 +133,7 @@ function showHobbyChoices(n){
 el("npcchat").addEventListener("close",()=>el("hobbychoices")?.remove());
 
 function openExcavation(){stopWalk();state=beginDig(state);save(state);drawExcavation();el("excavationdialog").showModal();}
-function drawExcavation(){const d=state.excavation;el("digstatus").textContent="Pickaxe: "+d.remaining+"/"+d.limit+" blocks · "+formatClock(state.clock);const grid=el("diggrid");grid.replaceChildren();for(let i=0;i<d.cells.length;i++){const kind=d.cells[i],b=document.createElement("button"),visible=kind&&exposed(d,i);b.className="digblock "+(kind===null?"dug":visible?kind:"covered");b.disabled=!visible||!d.remaining;b.textContent=visible?({soil:"",stone:"▪",copper:"◆",iron:"◆"}[kind]):"";if(visible){b.title=blocks[kind].label+" · "+blocks[kind].minutes+" base min";b.setAttribute("aria-label",b.title);const t=document.createElement("small");t.textContent=blocks[kind].minutes+"m";b.append(t);}b.onclick=()=>{try{const old=state.inventory;state=breakBlock(state,i);const found=Object.keys(state.inventory).find(k=>state.inventory[k]>(old[k]??0));el("digresult").textContent=found?"Found "+found.replaceAll("_"," ")+"!":"Cleared dirt.";save(state);render();drawExcavation();}catch(e){el("digresult").textContent=e.message;}};grid.append(b);}if(!d.remaining)el("digresult").textContent="Pickaxe limit reached. Leave the cave and return for another session.";}
+function drawExcavation(){const d=state.excavation;el("digstatus").textContent="Pickaxe: "+d.remaining+"/"+d.limit+" blocks · "+formatClock(state.clock);const grid=el("diggrid");grid.replaceChildren();for(let i=0;i<d.cells.length;i++){const kind=d.cells[i],b=document.createElement("button"),visible=kind&&exposed(d,i);b.className="digblock "+(kind===null?"dug":visible?kind:"covered");b.disabled=!visible||!d.remaining;b.textContent=visible?({soil:"",stone:"▪",copper:"◆",iron:"◆",quartz:"◇",amethyst:"◆",ruby:"◆",fossil:"◉",relic:"✦"}[kind]):"";if(visible){b.title=blocks[kind].label+" · "+blocks[kind].minutes+" base min";b.setAttribute("aria-label",b.title);const t=document.createElement("small");t.textContent=blocks[kind].minutes+"m";b.append(t);}b.onclick=()=>{try{const old=state.inventory;state=breakBlock(state,i);const found=Object.keys(state.inventory).find(k=>state.inventory[k]>(old[k]??0));el("digresult").textContent=found?"Found "+found.replaceAll("_"," ")+"!":"Cleared dirt.";save(state);render();drawExcavation();}catch(e){el("digresult").textContent=e.message;}};grid.append(b);}if(!d.remaining)el("digresult").textContent="Pickaxe limit reached. Leave the cave and return for another session.";}
 el("digclose").onclick=()=>el("excavationdialog").close();
 function leaveCave(){if(!inCave(state))return;el("excavationdialog").close();run(()=>{state={...state,location:"park",position:{x:19,y:3},excavation:null};save(state);});}
 el("digleave").onclick=leaveCave;el("caveexit").onclick=leaveCave;

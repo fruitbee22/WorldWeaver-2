@@ -318,3 +318,6 @@ Store layout defined in content/store.js; furniture renderer ui/store.js. Existi
 
 ### 0.8.5
 NPC activities use destination maps and waypoint routes. Social bubbles are ambient, not canon dialogue. Browser testing pending.
+
+### 0.8.5
+NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. Schedule transitions currently relocate NPCs rather than simulate inter-map travel. Browser testing pending.

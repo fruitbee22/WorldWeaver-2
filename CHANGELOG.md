@@ -427,3 +427,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.5
 - NPC cross-map walking, obstacle-aware routing and ambient emoji conversations.
+
+## 0.8.5
+- NPC pathfinding, evening park routines, ambient paired emoji conversations and interactions outside plaza.

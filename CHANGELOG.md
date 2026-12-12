@@ -535,3 +535,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.3
 - Adopt Lucy's exported park layout as default; preserve existing local custom layouts.
+
+## 0.9.4
+- Bram buys all six mining minerals; Saturday mineral stall pays approximately 30% more.

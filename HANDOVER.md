@@ -383,3 +383,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.9.1a: existing terrain tile drag in sprite selection mode. Seasonal tree variant may change with coordinate. Fixed fixtures still pending.
 
 0.9.1b: select sprites mode supports deletion of interior tree/shrub/path tiles. Border protected. Select trunk/base tile, not canopy. Browser testing pending.
+
+0.9.2: replaces pond_garden decorations in lake bounds only, preserves other decorations and terrain, backs up previous park layout under ww-park-layout-backup-091b. Visual alignment untested.

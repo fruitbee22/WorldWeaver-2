@@ -523,3 +523,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.1b
 - Select and delete existing interior terrain vegetation, with selection outline.
+
+## 0.9.2
+- Curated lake shoreline rocks, reeds, waterfall and lilies; migrate local lake decoration layout once with backup.

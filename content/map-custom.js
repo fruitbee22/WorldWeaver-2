@@ -1,0 +1,1 @@
+export const edits={};try{Object.assign(edits,JSON.parse(localStorage.getItem("ww-terrain-v1")||"{}"))}catch{}export function customMap(s,map){const a=edits[s.location];if(!a)return map;return map.map((row,y)=>Array.from(row,(t,x)=>a[x+","+y]??t).join(""))}export function persistTerrain(){localStorage.setItem("ww-terrain-v1",JSON.stringify(edits))}

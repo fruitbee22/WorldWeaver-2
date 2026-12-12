@@ -514,3 +514,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.0c
 - Compact editor toolbar, fullscreen with expanded-view fallback, collapsible tools and one-pixel/one-degree adjustments.
+
+## 0.9.1
+- Per-location decoration layouts, free camera across graphical maps, tile painting and terrain export.

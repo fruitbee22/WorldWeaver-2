@@ -1,3 +1,4 @@
+import {customMap} from "./map-custom.js";
 import {storeMap} from "./store.js?v=084";
 import {townMaps} from "./town.js?v=089a";
 export const farm=["TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT","TGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGT","TGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGT","TGGHHHHHHHHGGGGGGGGGGGGGGGGGGGGT","TGGHHHHHHHHGGGGGGGGGGGGGGGGGGGGT","TGGHHHHHHHHGGGGGGGGGGGGGGGGGGGGT","TGGHHHHHHHHGGGGGGGGGGGGGGGGGGGGT","TGGHHHHHHHHGGGGGGGGGGGGGGGGGGGGT","TGGGPPPPPPGGGGGGGGGGGGGGGGGGGGGT","TGGGPPPPPPGGGGGGGGGGGGGGGGGGGGGT","TGGGPPPPPPGGGGGGGGGGGGGGGGGGGGGT","TGGGGPPPGGGGGGGGGGGGGGGGGGGGGGGT","TGGGGPPPGGGGGGGGGGGGGGGGGGGGGGGT","TGGGGPPPGGGGGGGGGGGGGGGGGGGGGGGT","TGGGGPPPPPPPPPPPPPPPPPPPPPPGGGGT","TGGGGPPPPPPPPPPPPPPPPPPPPPPGGGGT","TGGGGPPPPPPPPPPPPPPPPPPPPPPGGGGT","TGGGGGGGGGGGGGGGGGGGGGGGPPPGGGGT","TGGGGGGGGGGGGGGGGGGGGGGGPPPGGGGT","TGGGGGGGGGGGGGGGGGGGGGGGPPPGGGGT","TGGGGGGGGGGGGGGGGGGGGGGGPPPGGGGT","TGGGGGGGGGGGGGGGGGGGGGGGPPPGGGGT","TGGGGGGGGGGGGGGGGGGGGGGGPPPGGGGT","TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"];
@@ -34,5 +35,7 @@ function farmFor(s){return connectedFarm.map((row,y)=>Array.from(row,(t,x)=>{
  if((s.plots?.[k]||s.sprinklers?.[k])&&(["H","W"].includes(t)||(["T","U","P"].includes(t)&&baseFarm[y][x]==="G")))return "G";
  return t;
 }).join(""));}
-export const mapFor=s=>s.location==='storeInterior'?storeMap:['storeInterior',"bakeryInterior","tailorInterior",'smithInterior'].includes(s.location)?shopRoom:s.location==="barn"?barn:s.location==="coop"?coop:s.location==="house"?house:s.location==="upstairs"?upstairs:townMaps[s.location]??farmFor(s);export const graphical=s=>["storeInterior","bakeryInterior","tailorInterior","smithInterior","farm","house","upstairs","barn","coop","village","residential","park","mine1","mine2","mine3"].includes(s.location);
+const baseMapFor=s=>s.location==='storeInterior'?storeMap:['storeInterior',"bakeryInterior","tailorInterior",'smithInterior'].includes(s.location)?shopRoom:s.location==="barn"?barn:s.location==="coop"?coop:s.location==="house"?house:s.location==="upstairs"?upstairs:townMaps[s.location]??farmFor(s);export const graphical=s=>["storeInterior","bakeryInterior","tailorInterior","smithInterior","farm","house","upstairs","barn","coop","village","residential","park","mine1","mine2","mine3"].includes(s.location);
 const shopRoom=Array.from({length:10},(_,y)=>y===0||y===9?"WWWWWWWWWWWWWW":"WGGGGGGGGGGGGW");
+
+export const mapFor=s=>customMap(s,baseMapFor(s));

@@ -379,3 +379,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.9.0c: editor UI only; saved layout key unchanged. Fullscreen browser support and mobile layout need visual testing.
 
 0.9.1: local terrain overrides shared by mapFor and movement; protected border and existing structural tiles. Hardcoded buildings, stalls, fixtures, docks and NPC routes not yet editable. Browser tests pending.
+
+0.9.1a: existing terrain tile drag in sprite selection mode. Seasonal tree variant may change with coordinate. Fixed fixtures still pending.

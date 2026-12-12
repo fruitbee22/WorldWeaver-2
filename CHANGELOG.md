@@ -517,3 +517,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.1
 - Per-location decoration layouts, free camera across graphical maps, tile painting and terrain export.
+
+## 0.9.1a
+- Drag existing interior tree, shrub and path tiles onto grass; outer border locked. Undo/export supported.

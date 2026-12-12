@@ -469,3 +469,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.8
 - Saturday market relocated to community park with four distinct trading stalls and temporary merchant graphics.
+
+## 0.8.8a
+- Integrate four uploaded market stall illustrations, 4-tile visual width, high-resolution park canvas and asset-specific cache keys.

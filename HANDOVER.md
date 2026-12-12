@@ -347,3 +347,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.8.7a: 28% neighbor vein propagation when eligible; new rows only for existing sessions. Partial hits avoid full world redraw. Browser testing pending.
 
 0.8.8: market park only, Saturday 8–17. Three travelling stall placeholders plus existing Fennick stall; full NPCs and collision/visual testing pending. Provisional stock/prices.
+
+0.8.8a: verified all four PNGs on engine-dev. Existing stall interaction coordinates retained; visual overlap and collision still need browser testing.

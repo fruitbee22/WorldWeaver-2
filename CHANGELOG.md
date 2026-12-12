@@ -496,3 +496,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.8.9
 - Enlarged rounded park lake with wraparound wooden dock and shoreline fishing.
+
+## 0.8.9a
+- Lake landscaping, L-shaped crossing and clipped illustrated pond artwork.

@@ -1,3 +1,3 @@
-import {townMaps} from "../content/town.js?v=089";
+import {townMaps} from "../content/town.js?v=089a";
 import {gainSkill} from "./skills.js?v=035";
 import {advance} from "./clock.js";import {gainXP} from "./player.js";export function canFish(s,p){return (s.location==="village"&&p.y===9&&p.x>=42&&p.x<=50)||s.location==="park"&&townMaps.park[p.y]?.[p.x]!=="Q"&&[[1,0],[-1,0],[0,1],[0,-1]].some(([dx,dy])=>townMaps.park[p.y+dy]?.[p.x+dx]==="Q")}export function finishFishing(s,hit,roll){const next={...s,clock:advance(s.clock,10)};if(!hit)return next;const id=roll<.65?"pond_carp":roll<.93?"perch":"golden_carp";return gainSkill(gainXP({...next,fishJournal:{...s.fishJournal,[id]:(s.fishJournal?.[id]??0)+1},inventory:{...next.inventory,[id]:(next.inventory[id]??0)+1}},10),"Fishing",10)}

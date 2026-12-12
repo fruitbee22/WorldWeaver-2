@@ -508,3 +508,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.0a
 - Independent editor camera with touch panning and recenter control.
+
+## 0.9.0b
+- Clean park water base without baked lily pads or reeds.

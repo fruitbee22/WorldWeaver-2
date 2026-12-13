@@ -419,3 +419,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.9.8: Venus v2 uses 48px canvas matching Rowan, legacy fallback retained. Hoe, plant, water and harvest show 850ms action poses. Other expressions and activities not wired yet. Browser verification pending.
 
 0.9.8a: Venus canvas 36 world pixels, Rowan unchanged; visual verification pending.
+
+0.9.8b: repaired sprite upload present, cache keys refreshed; visual verification pending. Scale unchanged.

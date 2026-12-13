@@ -1,4 +1,4 @@
-import {drawVenus} from "./venus-animation.js?v=098a";
+import {drawVenus} from "./venus-animation.js?v=098b";
 import {drawRowan} from "./merchant-animations.js?v=097a";
 import {drawDecor,editorCamera} from "./map-editor.js?v=096";
 import {storeGround,storeFurniture} from "./store.js?v=084";

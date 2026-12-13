@@ -415,3 +415,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.9.7: Rowan, deer-kin, 29, gentle patient absent-minded; merchant sprite renderer uses uploaded frames. Walking and dialogue not wired yet; browser animation and alignment testing pending.
 
 0.9.7a: Rowan enlarged 50%, same bottom anchor; visual verification pending.
+
+0.9.8: Venus v2 uses 48px canvas matching Rowan, legacy fallback retained. Hoe, plant, water and harvest show 850ms action poses. Other expressions and activities not wired yet. Browser verification pending.

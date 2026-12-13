@@ -571,3 +571,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.7a
 - Increase Rowan sprite rendering from 32 to 48 pixels.
+
+## 0.9.8
+- Venus v2 directional idle/walk sprites and successful farming action poses.

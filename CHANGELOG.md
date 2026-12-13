@@ -550,3 +550,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.5
 - Unlock interior terrain painting, selection and movement while preserving outer border.
+
+## 0.9.5a
+- Clear central northwest park grove while retaining surrounding woodland.

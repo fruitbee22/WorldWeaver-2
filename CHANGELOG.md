@@ -562,3 +562,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.5c
 - Remove seven fixed collectible gathering clusters from community park.
+
+## 0.9.6
+- Preserve permanent cobbled event square and add perimeter benches; adopt latest park terrain export.

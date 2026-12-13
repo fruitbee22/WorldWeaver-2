@@ -8,7 +8,7 @@ import {covered} from "../engine/sprinklers.js?v=066";
 import {atmosphere,outdoor,seasonalGrass} from "./atmosphere.js?v=063";import {calendar} from "../engine/clock.js";import {rainy} from "../engine/weather.js?v=062";
 import {spicy} from "../engine/animals.js?v=040a";
 import {cropOf} from "../content/crops.js?v=038";
-import {nodes,ready} from "../engine/gathering.js?v=031";
+import {nodes,ready} from "../engine/gathering.js?v=095c";
 import {rocks,rockReady} from "../engine/mining.js?v=032";
 import {marketOpen,marketStalls} from "../engine/market.js?v=088e";
 import {drawBuilding,drawFarmAsset,drawPlazaAsset} from "./buildings.js?v=082d";import {npcs,parkLeisure} from "../content/npcs.js?v=088f";

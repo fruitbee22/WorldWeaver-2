@@ -556,3 +556,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.5b
 - Refresh cached terrain modules so central grove removal takes effect.
+
+## 0.9.5c
+- Remove all seven fixed park gathering clusters.

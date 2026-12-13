@@ -574,3 +574,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.8
 - Venus v2 directional idle/walk sprites and successful farming action poses.
+
+## 0.9.8a
+- Reduce Venus sprite scale by 25%, preserving foot anchor.

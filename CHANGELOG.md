@@ -565,3 +565,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.6
 - Preserve permanent cobbled event square and add perimeter benches; adopt latest park terrain export.
+
+## 0.9.7
+- Rowan Mosswick replaces seed stall placeholder, with idle and rotating activity poses.

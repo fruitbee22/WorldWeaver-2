@@ -411,3 +411,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.9.5c: park wood, berry and herb nodes removed; no replacement gathering locations added. Fishing, insects and archaeology unchanged. Browser testing pending.
 
 0.9.6: cobbled square already rendered permanently; four perimeter decorative benches added, no event scheduling or bench interactions yet. Existing local layouts retained. Browser testing pending.
+
+0.9.7: Rowan, deer-kin, 29, gentle patient absent-minded; merchant sprite renderer uses uploaded frames. Walking and dialogue not wired yet; browser animation and alignment testing pending.

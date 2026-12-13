@@ -568,3 +568,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.7
 - Rowan Mosswick replaces seed stall placeholder, with idle and rotating activity poses.
+
+## 0.9.7a
+- Increase Rowan sprite rendering from 32 to 48 pixels.

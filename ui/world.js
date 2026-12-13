@@ -1,4 +1,4 @@
-import {drawRowan} from "./merchant-animations.js?v=097";
+import {drawRowan} from "./merchant-animations.js?v=097a";
 import {drawDecor,editorCamera} from "./map-editor.js?v=096";
 import {storeGround,storeFurniture} from "./store.js?v=084";
 import {gardenGround,gardenBenches} from "./pond-garden.js?v=083c";

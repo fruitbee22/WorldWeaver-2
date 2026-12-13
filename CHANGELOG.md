@@ -547,3 +547,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.4c
 - Adopt expanded player-designed park woodland and paths as default.
+
+## 0.9.5
+- Unlock interior terrain painting, selection and movement while preserving outer border.

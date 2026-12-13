@@ -399,3 +399,5 @@ NPC socialTick uses local NPC pairs and cooldowns. Park routines 17:00–19:00. 
 0.9.4b: targeted one-time terrain migration for 28,15 and 33,17; other edits untouched. Browser verification pending.
 
 0.9.4c: updated park default terrain from latest export; local layouts preserved. Browser testing pending.
+
+0.9.5: all interior terrain types editable; fixed rendered buildings, scripted objects and dock geometry remain separate. Painting under player remains blocked. Browser testing pending.

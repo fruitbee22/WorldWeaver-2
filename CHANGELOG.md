@@ -559,3 +559,6 @@ Shopping garden pond, seasonal trees and shrub clusters based on annotated scree
 
 ## 0.9.5c
 - Remove all seven fixed park gathering clusters.
+
+## 0.9.5c
+- Remove seven fixed collectible gathering clusters from community park.
